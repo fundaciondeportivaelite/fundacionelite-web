@@ -16,7 +16,7 @@ window.ELITE_PRODUCTS = [
     categoria: "cumplimiento",
     etiqueta: "Servicio Profesional · 48 h",
     precio: 79.00,
-    imagen: "prod-normativo.jpg",
+    imagen: "prod-auditoria-url.jpg",
     resumen: "Diagnóstico externo no intrusivo de cabeceras de seguridad, SSL, aviso de privacidad y brechas bajo LOFC 2026 y LOPDP.",
     impacto: "Sostiene equipamiento de escuelas formativas."
   },
@@ -26,7 +26,7 @@ window.ELITE_PRODUCTS = [
     categoria: "cumplimiento",
     etiqueta: "Digital · PDF Actualizado",
     precio: 19.00,
-    imagen: "prod-normativo.jpg",
+    imagen: "prod-guia-sri.jpg",
     resumen: "Resumen operativo de la Res. NAC-DGERCGC26-00000028 (0% / 1% transporte comercial) y tabla práctica de retenciones vigentes.",
     impacto: "Aporta a talleres técnicos juveniles."
   },
@@ -36,7 +36,7 @@ window.ELITE_PRODUCTS = [
     categoria: "deporte",
     etiqueta: "Físico · Tallas S a XL",
     precio: 25.00,
-    imagen: "revista-catalogo-blanco.jpg",
+    imagen: "prod-camiseta.jpg",
     resumen: "Tela técnica respirable en blanco puro con costuras en azul institucional, diseñada para entrenamiento en altura en Quito.",
     impacto: "Aporte directo al Proyecto Integral FÉ."
   },
@@ -46,7 +46,7 @@ window.ELITE_PRODUCTS = [
     categoria: "deporte",
     etiqueta: "Físico · Frío 24 h / Calor 12 h",
     precio: 22.00,
-    imagen: "revista-catalogo-blanco.jpg",
+    imagen: "prod-termo.jpg",
     resumen: "Acero inoxidable grado alimenticio doble pared en acabado blanco mate con tapa azul real, libre de BPA.",
     impacto: "Apoya hidratación en torneos barriales."
   },
@@ -56,7 +56,7 @@ window.ELITE_PRODUCTS = [
     categoria: "deporte",
     etiqueta: "Físico · Protección UV",
     precio: 16.00,
-    imagen: "revista-catalogo-blanco.jpg",
+    imagen: "prod-gorra.jpg",
     resumen: "Diseño ergonómico de secado rápido ideal para caminatas, ciclismo y entrenamientos al aire libre.",
     impacto: "Impulsa rutas seguras de senderismo."
   },
