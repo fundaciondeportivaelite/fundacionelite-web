@@ -1,4 +1,4 @@
-// MOTOR DE CARRITO Y CATALOGO OFICIAL - FUNDACION DEPORTIVA ELITE
+// MOTOR DE CARRITO Y CATALOGO OFICIAL (BLANCO Y AZUL) - FUNDACION DEPORTIVA ELITE
 window.ELITE_PRODUCTS = [
   {
     id: "kit-spdp-0055",
@@ -31,14 +31,14 @@ window.ELITE_PRODUCTS = [
     impacto: "Aporta a talleres técnicos juveniles."
   },
   {
-    id: "camiseta-dryfit",
-    nombre: "Camiseta Oficial Dry-Fit Élite (Edición Quito)",
+    id: "camiseta-dryfit-blanca",
+    nombre: "Camiseta Oficial Dry-Fit Élite (Blanco / Azul)",
     categoria: "deporte",
     etiqueta: "Físico · Tallas S a XL",
     precio: 25.00,
-    imagen: "assets/prod-deporte.jpg",
-    resumen: "Tela técnica respirable azul marino con detalles dorados, diseñada para entrenamiento en altura y uso diario.",
-    impacto: "Incluye aporte directo al Proyecto Integral FÉ."
+    imagen: "assets/revista-catalogo-blanco.jpg",
+    resumen: "Tela técnica respirable en blanco puro con costuras en azul institucional, diseñada para entrenamiento en altura en Quito.",
+    impacto: "Aporte directo al Proyecto Integral FÉ."
   },
   {
     id: "termo-acero-750",
@@ -46,18 +46,18 @@ window.ELITE_PRODUCTS = [
     categoria: "deporte",
     etiqueta: "Físico · Frío 24 h / Calor 12 h",
     precio: 22.00,
-    imagen: "assets/prod-deporte.jpg",
-    resumen: "Acero inoxidable grado alimenticio doble pared en acabado mate azul marino, libre de BPA y tapa hermética deportiva.",
-    impacto: "Apoya hidratación en torneos comunitarios."
+    imagen: "assets/revista-catalogo-blanco.jpg",
+    resumen: "Acero inoxidable grado alimenticio doble pared en acabado blanco mate con tapa azul real, libre de BPA.",
+    impacto: "Apoya hidratación en torneos barriales."
   },
   {
     id: "gorra-ultraligera",
-    nombre: "Gorra Deportiva Ultraligera Élite",
+    nombre: "Gorra Deportiva Ultraligera Azul Marino",
     categoria: "deporte",
     etiqueta: "Físico · Protección UV",
     precio: 16.00,
-    imagen: "assets/prod-deporte.jpg",
-    resumen: "Diseño ergonómico de secado rápido ideal para caminatas, ciclismo y entrenamientos al aire libre en Quito.",
+    imagen: "assets/revista-catalogo-blanco.jpg",
+    resumen: "Diseño ergonómico de secado rápido ideal para caminatas, ciclismo y entrenamientos al aire libre.",
     impacto: "Impulsa rutas seguras de senderismo."
   },
   {
@@ -66,7 +66,7 @@ window.ELITE_PRODUCTS = [
     categoria: "deporte",
     etiqueta: "Combo Ahorro · Envío Ecuador",
     precio: 54.00,
-    imagen: "assets/prod-deporte.jpg",
+    imagen: "assets/revista-catalogo-blanco.jpg",
     resumen: "Paquete completo con Camiseta Dry-Fit, Termo Térmico 750 ml y Guía Digital de Nutrición Deportiva en Altura.",
     impacto: "Equipa con indumentaria a un joven atleta."
   },
@@ -82,7 +82,7 @@ window.ELITE_PRODUCTS = [
   }
 ];
 
-const CART_KEY = "fde_carrito_v2";
+const CART_KEY = "fde_carrito_v3";
 
 function getCart() {
   try { return JSON.parse(localStorage.getItem(CART_KEY) || "[]"); }
@@ -114,9 +114,7 @@ function changeQty(productId, delta) {
   saveCart(cart);
 }
 
-function clearCart() {
-  saveCart([]);
-}
+function clearCart() { saveCart([]); }
 
 function getOrderCode() {
   const d = new Date();
@@ -138,7 +136,6 @@ function updateCartUI() {
   const totalEl = document.getElementById("cart-total-value");
   const emptyEl = document.getElementById("cart-empty-state");
   const checkoutArea = document.getElementById("cart-checkout-area");
-
   if (!listEl) return;
 
   if (cart.length === 0) {
@@ -149,16 +146,16 @@ function updateCartUI() {
     if (emptyEl) emptyEl.classList.add("hidden");
     if (checkoutArea) checkoutArea.classList.remove("hidden");
     listEl.innerHTML = cart.map(item => `
-      <div class="flex items-center gap-3 p-3 rounded-xl bg-slate-800/70 border border-slate-700/80">
-        <img src="${item.imagen}" alt="${item.nombre}" class="w-14 h-14 rounded-lg object-cover border border-amber-400/30">
+      <div class="flex items-center gap-3 p-3 rounded-2xl bg-[#F5F8FC] border border-blue-100">
+        <img src="${item.imagen}" alt="${item.nombre}" class="w-16 h-16 rounded-xl object-cover border border-blue-200">
         <div class="flex-1 min-w-0">
-          <div class="text-sm font-semibold text-white truncate">${item.nombre}</div>
-          <div class="text-xs text-amber-300 font-medium">$${item.precio.toFixed(2)} USD</div>
+          <div class="text-sm font-semibold text-[#0D1F3C] truncate">${item.nombre}</div>
+          <div class="text-xs text-[#2563EB] font-bold">$${item.precio.toFixed(2)} USD</div>
         </div>
         <div class="flex items-center gap-1.5">
-          <button onclick="changeQty('${item.id}', -1)" class="w-7 h-7 rounded-lg bg-slate-700 hover:bg-slate-600 text-white font-bold">-</button>
-          <span class="w-6 text-center text-sm font-semibold text-white">${item.qty}</span>
-          <button onclick="changeQty('${item.id}', 1)" class="w-7 h-7 rounded-lg bg-amber-500/20 hover:bg-amber-500/30 text-amber-300 font-bold">+</button>
+          <button onclick="changeQty('${item.id}', -1)" class="w-7 h-7 rounded-lg bg-white border border-slate-200 hover:bg-blue-50 text-[#0D1F3C] font-bold">-</button>
+          <span class="w-6 text-center text-sm font-bold text-[#0D1F3C]">${item.qty}</span>
+          <button onclick="changeQty('${item.id}', 1)" class="w-7 h-7 rounded-lg bg-[#1B3B6F] hover:bg-[#0D1F3C] text-white font-bold">+</button>
         </div>
       </div>
     `).join("");
@@ -168,18 +165,14 @@ function updateCartUI() {
 }
 
 function openCartDrawer() {
-  const drawer = document.getElementById("cart-drawer");
-  const backdrop = document.getElementById("cart-backdrop");
-  if (drawer) drawer.classList.remove("translate-x-full");
-  if (backdrop) backdrop.classList.remove("hidden");
+  document.getElementById("cart-drawer")?.classList.remove("translate-x-full");
+  document.getElementById("cart-backdrop")?.classList.remove("hidden");
   updateCartUI();
 }
 
 function closeCartDrawer() {
-  const drawer = document.getElementById("cart-drawer");
-  const backdrop = document.getElementById("cart-backdrop");
-  if (drawer) drawer.classList.add("translate-x-full");
-  if (backdrop) backdrop.classList.add("hidden");
+  document.getElementById("cart-drawer")?.classList.add("translate-x-full");
+  document.getElementById("cart-backdrop")?.classList.add("hidden");
 }
 
 function submitCheckout(method) {
@@ -198,36 +191,34 @@ function submitCheckout(method) {
   const total = cart.reduce((acc, i) => acc + i.precio * i.qty, 0);
   const orden = getOrderCode();
   const detalle = cart.map(i => `- ${i.qty}x ${i.nombre} ($${(i.precio * i.qty).toFixed(2)})`).join("\n");
-
   const statusBox = document.getElementById("checkout-status");
   const cfg = window.ELITE_CONFIG || {};
 
   if (method === "payphone") {
     if (cfg.payphone && cfg.payphone.activo && cfg.payphone.token && cfg.payphone.storeId) {
-      statusBox.innerHTML = `<div class="p-3 rounded-xl bg-emerald-500/15 border border-emerald-400/40 text-emerald-200 text-xs">Redirigiendo a PayPhone Ecuador para la orden <strong>${orden}</strong> por <strong>$${total.toFixed(2)} USD</strong> (Visa, Mastercard, Diners, Discover y diferidos 3-12 meses)...</div>`;
+      statusBox.innerHTML = `<div class="p-3.5 rounded-xl bg-blue-50 border border-blue-200 text-[#0D1F3C] text-xs">Conectando con PayPhone Ecuador para la orden <strong>${orden}</strong> por <strong>$${total.toFixed(2)} USD</strong>...</div>`;
       statusBox.classList.remove("hidden");
       return;
     }
-    statusBox.innerHTML = `<div class="p-3 rounded-xl bg-amber-500/15 border border-amber-400/40 text-amber-100 text-xs leading-relaxed">
-      <strong>Orden ${orden} lista para cobro con tarjeta (PayPhone):</strong><br>
-      Total: <strong>$${total.toFixed(2)} USD</strong>. Para activar el botón automático con tarjeta, pega tu <code>token</code> y <code>storeId</code> de PayPhone Business en <code>payphone-config.js</code>. Mientras tanto puedes cobrar enviando el link de pago desde tu app PayPhone o cerrar por WhatsApp.
+    statusBox.innerHTML = `<div class="p-3.5 rounded-xl bg-[#F5F8FC] border border-blue-200 text-[#0D1F3C] text-xs leading-relaxed">
+      <strong>Orden ${orden} lista para PayPhone ($${total.toFixed(2)} USD):</strong><br>
+      Cuando actives tu cuenta en PayPhone Business, pega tu <code>token</code> y <code>storeId</code> en <code>payphone-config.js</code> y cambia <code>activo: true</code> para habilitar cobros automáticos con tarjeta y diferidos de 3 a 12 meses.
     </div>`;
     statusBox.classList.remove("hidden");
     return;
   }
 
   if (method === "transferencia") {
-    statusBox.innerHTML = `<div class="p-3 rounded-xl bg-sky-500/15 border border-sky-400/40 text-sky-100 text-xs leading-relaxed">
+    statusBox.innerHTML = `<div class="p-3.5 rounded-xl bg-blue-50 border border-blue-200 text-[#0D1F3C] text-xs leading-relaxed">
       <strong>Transferencia Bancaria Directa (0% comisión) · Orden ${orden}</strong><br>
       Titular: <strong>${cfg.banco?.titular || "FUNDACIÓN DEPORTIVA ÉLITE"}</strong> · RUC: <strong>${cfg.ruc || "1793226045001"}</strong><br>
       Monto exacto: <strong>$${total.toFixed(2)} USD</strong><br>
-      Envía el comprobante con tu código <strong>${orden}</strong> al correo <strong>${cfg.correoOficial}</strong> o por WhatsApp para emitir tu factura electrónica SRI y liberar tu entrega.
+      Envía el comprobante con tu código <strong>${orden}</strong> a <strong>${cfg.correoOficial}</strong> para emitir tu factura electrónica SRI y liberar tu entrega.
     </div>`;
     statusBox.classList.remove("hidden");
     return;
   }
 
-  // WhatsApp HITL
   const msg = encodeURIComponent(
     `Hola Fundación Deportiva Élite, deseo confirmar mi pedido ${orden}:\n${detalle}\nTotal: $${total.toFixed(2)} USD\nNombre/Razón Social: ${nombre}\nCédula/RUC: ${ruc}\nCorreo para factura SRI: ${correo}\nAutorizo el tratamiento de datos bajo LOPDP. Fé y Deporte.`
   );
