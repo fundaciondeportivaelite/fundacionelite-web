@@ -1,0 +1,189 @@
+
+:root {
+  --navy: #0D1F3C;
+  --navy-dark: #09162B;
+  --gold: #C5A045;
+  --gold-light: #E2C675;
+  --bg: #FAFBFD;
+  --text: #1A2433;
+  --muted: #526175;
+  --border: #D5DCE6;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Georgia, 'Times New Roman', serif;
+  color: var(--text);
+  background: var(--bg);
+  line-height: 1.65;
+}
+header {
+  background: linear-gradient(155deg, var(--navy-dark) 0%, var(--navy) 100%);
+  color: #fff;
+  padding: 20px 24px 64px;
+}
+nav {
+  max-width: 1080px;
+  margin: 0 auto 44px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-family: Arial, sans-serif;
+}
+.brand {
+  font-family: Georgia, serif;
+  font-size: 1.35rem;
+  letter-spacing: 1px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+.brand span { color: var(--gold-light); }
+.nav-links { display: flex; gap: 22px; flex-wrap: wrap; }
+.nav-links a {
+  color: #E6EDF7;
+  text-decoration: none;
+  font-size: 0.94rem;
+  font-weight: 600;
+}
+.nav-links a:hover { color: var(--gold-light); }
+.hero {
+  max-width: 880px;
+  margin: 0 auto;
+  text-align: center;
+}
+.eyebrow {
+  font-family: Arial, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 2.5px;
+  font-size: 0.82rem;
+  color: var(--gold-light);
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+h1 {
+  font-size: 2.45rem;
+  margin: 0 0 16px;
+  line-height: 1.2;
+}
+.hero p {
+  font-size: 1.1rem;
+  color: #DCE5F2;
+  max-width: 740px;
+  margin: 0 auto 28px;
+}
+.btn-group { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+.btn {
+  display: inline-block;
+  padding: 13px 26px;
+  border-radius: 4px;
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  font-size: 0.95rem;
+  text-decoration: none;
+  cursor: pointer;
+  border: none;
+}
+.btn-gold { background: var(--gold); color: var(--navy-dark); }
+.btn-gold:hover { background: var(--gold-light); }
+.btn-outline { border: 1.5px solid #fff; color: #fff; background: transparent; }
+.btn-outline:hover { background: rgba(255,255,255,0.12); }
+.btn-navy { background: var(--navy); color: #fff; }
+.btn-navy:hover { background: #16325C; }
+main { max-width: 1080px; margin: 0 auto; padding: 48px 24px; }
+section { margin-bottom: 56px; }
+h2 {
+  text-align: center;
+  color: var(--navy);
+  font-size: 1.85rem;
+  margin: 0 0 12px;
+}
+.section-sub {
+  text-align: center;
+  color: var(--muted);
+  max-width: 720px;
+  margin: 0 auto 30px;
+  font-family: Arial, sans-serif;
+  font-size: 0.98rem;
+}
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 22px;
+}
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 22px;
+}
+.card {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--navy);
+  border-radius: 5px;
+  padding: 24px;
+}
+.card.gold { border-top-color: var(--gold); background: #FCFBF7; }
+.card h3 {
+  margin: 0 0 10px;
+  color: var(--navy);
+  font-size: 1.18rem;
+  text-align: center;
+}
+.card p { margin: 0 0 12px; text-align: justify; font-size: 0.97rem; }
+.price {
+  font-family: Arial, sans-serif;
+  font-size: 1.45rem;
+  font-weight: bold;
+  color: var(--navy);
+  text-align: center;
+  margin: 14px 0;
+}
+.badge {
+  display: inline-block;
+  font-family: Arial, sans-serif;
+  font-size: 0.76rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 4px 10px;
+  border-radius: 3px;
+  background: #EEF3FA;
+  color: var(--navy);
+  margin-bottom: 10px;
+}
+.faith-banner {
+  background: var(--navy);
+  color: #fff;
+  padding: 36px 28px;
+  border-radius: 6px;
+  text-align: center;
+  border-left: 5px solid var(--gold);
+}
+.faith-banner p {
+  max-width: 760px;
+  margin: 10px auto 0;
+  color: #E2EAF5;
+  font-style: italic;
+  font-size: 1.06rem;
+}
+.legal-box {
+  background: #F4F7FB;
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--navy);
+  padding: 20px 24px;
+  border-radius: 4px;
+  font-family: Arial, sans-serif;
+  font-size: 0.92rem;
+}
+footer {
+  background: var(--navy-dark);
+  color: #CBD5E1;
+  padding: 36px 24px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  font-size: 0.9rem;
+}
+footer strong { color: var(--gold-light); }
