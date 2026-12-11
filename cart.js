@@ -36,7 +36,7 @@ window.ELITE_PRODUCTS = [
     categoria: "deporte",
     etiqueta: "Físico · Tallas S a XL",
     precio: 25.00,
-    imagen: "prod-camiseta.jpg",
+    imagen: "prod-camiseta.jpg?v=6",
     resumen: "Tela técnica respirable en blanco puro con costuras en azul institucional, diseñada para entrenamiento en altura en Quito.",
     impacto: "Aporte directo al Proyecto Integral FÉ."
   },
@@ -46,7 +46,7 @@ window.ELITE_PRODUCTS = [
     categoria: "deporte",
     etiqueta: "Físico · Frío 24 h / Calor 12 h",
     precio: 22.00,
-    imagen: "prod-termo.jpg",
+    imagen: "prod-termo.jpg?v=6",
     resumen: "Acero inoxidable grado alimenticio doble pared en acabado blanco mate con tapa azul real, libre de BPA.",
     impacto: "Apoya hidratación en torneos barriales."
   },
@@ -56,7 +56,7 @@ window.ELITE_PRODUCTS = [
     categoria: "deporte",
     etiqueta: "Físico · Protección UV",
     precio: 16.00,
-    imagen: "prod-gorra.jpg",
+    imagen: "prod-gorra.jpg?v=6",
     resumen: "Diseño ergonómico de secado rápido ideal para caminatas, ciclismo y entrenamientos al aire libre.",
     impacto: "Impulsa rutas seguras de senderismo."
   },
