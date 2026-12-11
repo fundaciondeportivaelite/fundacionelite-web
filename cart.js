@@ -6,7 +6,7 @@ window.ELITE_PRODUCTS = [
     categoria: "cumplimiento",
     etiqueta: "Digital · Entrega inmediata",
     precio: 49.00,
-    imagen: "assets/prod-normativo.jpg",
+    imagen: "prod-normativo.jpg",
     resumen: "Guía práctica, matriz de riesgos y plantillas listas para cumplir la Resolución SPDP-SPD-2026-0055-R en clínicas, clubes y gimnasios.",
     impacto: "Financia 2 becas deportivas comunitarias en Quito."
   },
@@ -16,7 +16,7 @@ window.ELITE_PRODUCTS = [
     categoria: "cumplimiento",
     etiqueta: "Servicio Profesional · 48 h",
     precio: 79.00,
-    imagen: "assets/prod-normativo.jpg",
+    imagen: "prod-normativo.jpg",
     resumen: "Diagnóstico externo no intrusivo de cabeceras de seguridad, SSL, aviso de privacidad y brechas bajo LOFC 2026 y LOPDP.",
     impacto: "Sostiene equipamiento de escuelas formativas."
   },
@@ -26,7 +26,7 @@ window.ELITE_PRODUCTS = [
     categoria: "cumplimiento",
     etiqueta: "Digital · PDF Actualizado",
     precio: 19.00,
-    imagen: "assets/prod-normativo.jpg",
+    imagen: "prod-normativo.jpg",
     resumen: "Resumen operativo de la Res. NAC-DGERCGC26-00000028 (0% / 1% transporte comercial) y tabla práctica de retenciones vigentes.",
     impacto: "Aporta a talleres técnicos juveniles."
   },
@@ -36,7 +36,7 @@ window.ELITE_PRODUCTS = [
     categoria: "deporte",
     etiqueta: "Físico · Tallas S a XL",
     precio: 25.00,
-    imagen: "assets/revista-catalogo-blanco.jpg",
+    imagen: "revista-catalogo-blanco.jpg",
     resumen: "Tela técnica respirable en blanco puro con costuras en azul institucional, diseñada para entrenamiento en altura en Quito.",
     impacto: "Aporte directo al Proyecto Integral FÉ."
   },
@@ -46,7 +46,7 @@ window.ELITE_PRODUCTS = [
     categoria: "deporte",
     etiqueta: "Físico · Frío 24 h / Calor 12 h",
     precio: 22.00,
-    imagen: "assets/revista-catalogo-blanco.jpg",
+    imagen: "revista-catalogo-blanco.jpg",
     resumen: "Acero inoxidable grado alimenticio doble pared en acabado blanco mate con tapa azul real, libre de BPA.",
     impacto: "Apoya hidratación en torneos barriales."
   },
@@ -56,7 +56,7 @@ window.ELITE_PRODUCTS = [
     categoria: "deporte",
     etiqueta: "Físico · Protección UV",
     precio: 16.00,
-    imagen: "assets/revista-catalogo-blanco.jpg",
+    imagen: "revista-catalogo-blanco.jpg",
     resumen: "Diseño ergonómico de secado rápido ideal para caminatas, ciclismo y entrenamientos al aire libre.",
     impacto: "Impulsa rutas seguras de senderismo."
   },
@@ -66,7 +66,7 @@ window.ELITE_PRODUCTS = [
     categoria: "deporte",
     etiqueta: "Combo Ahorro · Envío Ecuador",
     precio: 54.00,
-    imagen: "assets/revista-catalogo-blanco.jpg",
+    imagen: "revista-catalogo-blanco.jpg",
     resumen: "Paquete completo con Camiseta Dry-Fit, Termo Térmico 750 ml y Guía Digital de Nutrición Deportiva en Altura.",
     impacto: "Equipa con indumentaria a un joven atleta."
   },
@@ -76,7 +76,7 @@ window.ELITE_PRODUCTS = [
     categoria: "fe",
     etiqueta: "Digital / Imprimible · Familia",
     precio: 12.00,
-    imagen: "assets/prod-devocional.jpg",
+    imagen: "prod-devocional.jpg",
     resumen: "Lecturas diarias de esperanza, disciplina y valores cristianos aplicadas al deporte para niños, jóvenes y familias.",
     impacto: "Financia entregas gratuitas de Biblias en barrios."
   }
