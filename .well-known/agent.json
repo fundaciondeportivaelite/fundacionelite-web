@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "name": "Fundación Deportiva Élite — Agente Institucional y Tienda Legal",
+  "description": "Portal oficial de Fundación Deportiva Élite (Quito, Ecuador, RUC 1793226045001). Información verificada del Proyecto Integral FÉ (16 subproyectos), convenios con/sin incentivo tributario 150% IR y catálogo legal de productos y servicios intangibles.",
+  "url": "https://fundacionelite.org",
+  "provider": {
+    "organization": "Fundación Deportiva Élite",
+    "ruc": "1793226045001",
+    "legal_resolution": "Resolución Ministerial Nro. 0049-2024",
+    "location": "Quito, Ecuador",
+    "email": "presidencia@fundacionelite.org"
+  },
+  "capabilities": {
+    "human_in_the_loop_required": true,
+    "autonomous_payments": false,
+    "sri_electronic_invoicing": true,
+    "sabbath_rest_utc_minus_5": "Friday 18:30 to Saturday 18:30"
+  },
+  "endpoints": {
+    "homepage": "https://fundacionelite.org/",
+    "store_catalog": "https://fundacionelite.org/tienda.html",
+    "llms_index": "https://fundacionelite.org/llms.txt"
+  },
+  "compliance": [
+    "LODC Ecuador",
+    "LOPDP",
+    "SPDP-SPD-2026-0055-R",
+    "LOFC 2026",
+    "NIIF",
+    "SRI"
+  ]
+}
