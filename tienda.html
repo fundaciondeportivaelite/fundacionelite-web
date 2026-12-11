@@ -1,120 +1,181 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="utf-8">
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Tienda Oficial Legal | Fundación Deportiva Élite</title>
-  <meta name="description" content="Tienda Oficial de Fundación Deportiva Élite: kits legales de cumplimiento SPDP/LOFC, guías tributarias SRI, auditorías éticas defensivas y material deportivo/devocional con facturación SRI.">
-  <link rel="stylesheet" href="styles.css">
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Store",
-    "name": "Tienda Oficial Fundación Deportiva Élite",
-    "url": "https://fundacionelite.org/tienda.html",
-    "priceRange": "$12 - $79",
-    "currenciesAccepted": "USD",
-    "paymentAccepted": "Transferencia Bancaria, Depósito Trazable",
-    "address": { "@type": "PostalAddress", "addressLocality": "Quito", "addressCountry": "EC" }
-  }
-  </script>
+  <title>Tienda Oficial | Fundación Deportiva Élite · Ecuador</title>
+  <meta name="description" content="Tienda Oficial de Fundación Deportiva Élite: kits normativos SPDP-0055-R y SRI 2027, indumentaria Dry-Fit, termos y devocionales deportivos con facturación electrónica SRI.">
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', sans-serif; background-color: #071226; color: #F8FAFC; }
+    .font-serif-elite { font-family: 'Playfair Display', serif; }
+    .glass-card { background: rgba(13, 31, 60, 0.75); backdrop-filter: blur(12px); border: 1px solid rgba(197, 160, 69, 0.24); }
+  </style>
 </head>
-<body>
-  <header style="padding-bottom:44px;">
-    <nav>
-      <a class="brand" href="index.html">ÉLITE <span>FUNDACIÓN</span></a>
-      <div class="nav-links">
-        <a href="index.html">Inicio</a>
-        <a href="#catalogo">Catálogo Legal</a>
-        <a href="#como-comprar">Cómo Comprar (SRI)</a>
-        <a href="#politicas">Políticas LODC y LOPDP</a>
+<body class="antialiased">
+
+  <header class="sticky top-0 z-30 bg-[#071226]/90 backdrop-blur-md border-b border-amber-400/15">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3">
+        <img src="assets/logo-blanco.png" alt="Fundación Deportiva Élite" class="h-11 w-auto">
+        <div>
+          <div class="text-sm font-extrabold text-white">TIENDA OFICIAL ÉLITE</div>
+          <div class="text-[11px] text-amber-300">Factura electrónica SRI · Ecuador</div>
+        </div>
+      </a>
+
+      <div class="flex items-center gap-3">
+        <a href="index.html" class="px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-xs font-semibold text-slate-200">← Volver al Inicio</a>
+        <button onclick="openCartDrawer()" class="flex items-center gap-2 px-4 py-2 rounded-xl bg-amber-500 text-slate-950 font-extrabold text-sm hover:bg-amber-400 shadow-lg">
+          <span>Ver Carrito</span>
+          <span data-cart-count class="hidden px-2 py-0.5 rounded-full bg-slate-950 text-amber-300 text-xs font-black">0</span>
+        </button>
       </div>
-    </nav>
-    <div class="hero">
-      <div class="eyebrow">100% Legal · Facturación Electrónica SRI · Reinversión Social en el Proyecto Integral FÉ</div>
-      <h1>Tienda Oficial Élite</h1>
-      <p>Productos digitales, servicios técnicos defensivos y materiales deportivos-devocionales. Cada compra cuenta con comprobante verificado, factura electrónica autorizada por el SRI y respaldo transparente.</p>
     </div>
   </header>
 
-  <main>
-    <section id="catalogo">
-      <h2>Catálogo Activo de Alta Demanda</h2>
-      <p class="section-sub">Exclusivamente contenido lícito, verificado y conforme a la normativa vigente del Ecuador.</p>
-      <div class="grid-2">
-        <div class="card gold">
-          <span class="badge">Novedad Dic. 2026 · SPDP-0055-R</span>
-          <h3>Kit Exprés de Cumplimiento SPDP-SPD-2026-0055-R (Datos de Salud)</h3>
-          <p>Dirigido a clubes deportivos, gimnasios, centros médicos y escuelas deportivas en Ecuador. Incluye plantillas de consentimiento informado (adultos y NNA), política de ciclo de vida del dato de salud y lista de verificación ante la SPDP.</p>
-          <div class="price">USD 49,00 <span style="font-size:0.8rem; color:#526175; font-weight:normal;">(entrega digital en 24 h hábiles)</span></div>
-          <div style="text-align:center;">
-            <a class="btn btn-navy" href="https://wa.me/593998769339?text=Hola%20Fundaci%C3%B3n%20Deportiva%20%C3%89lite%2C%20deseo%20adquirir%20el%20Kit%20Expr%C3%A9s%20SPDP-0055-R%20(USD%2049)%20con%20factura%20SRI.">Solicitar por WhatsApp Oficial</a>
-          </div>
-        </div>
-
-        <div class="card">
-          <span class="badge">Ciberseguridad Defensiva · LOFC 2026</span>
-          <h3>Auditoría Ética Defensiva por URL + Protocolo LOFC 72h / LOPDP</h3>
-          <p>Revisión técnica no intrusiva y 100% autorizada del sitio web de su empresa (cabeceras de seguridad, TLS, exposición pública) más guía práctica de notificación de incidentes (72 h CSIRT / 5 días SPDP).</p>
-          <div class="price">USD 79,00 <span style="font-size:0.8rem; color:#526175; font-weight:normal;">(informe PDF en 48 h hábiles)</span></div>
-          <div style="text-align:center;">
-            <a class="btn btn-navy" href="https://wa.me/593998769339?text=Hola%20Fundaci%C3%B3n%20Deportiva%20%C3%89lite%2C%20deseo%20solicitar%20la%20Auditor%C3%ADa%20%C3%89tica%20Defensiva%20por%20URL%20(USD%2079)%20con%20factura%20SRI.">Solicitar por WhatsApp Oficial</a>
-          </div>
-        </div>
-
-        <div class="card">
-          <span class="badge">Actualización Tributaria 2027</span>
-          <h3>Guía Práctica SRI 2027: Retenciones en Transporte Comercial y Publicidad</h3>
-          <p>Manual claro y actualizado con la Resolución NAC-DGERCGC26-00000028 (vigente desde el 1 de enero de 2027) y tabla de retenciones Renta/IVA para cooperativas, agencias y empresas contratantes.</p>
-          <div class="price">USD 19,00 <span style="font-size:0.8rem; color:#526175; font-weight:normal;">(descarga PDF tras verificación)</span></div>
-          <div style="text-align:center;">
-            <a class="btn btn-navy" href="https://wa.me/593998769339?text=Hola%20Fundaci%C3%B3n%20Deportiva%20%C3%89lite%2C%20deseo%20la%20Gu%C3%ADa%20Pr%C3%A1ctica%20SRI%202027%20Transporte%20(USD%2019)%20con%20factura%20SRI.">Solicitar por WhatsApp Oficial</a>
-          </div>
-        </div>
-
-        <div class="card gold">
-          <span class="badge">Fe y Deporte · Familias</span>
-          <h3>Devocional y Biblia Deportiva para Pintar (Edición Digital FÉ)</h3>
-          <p>Material ilustrado para niños, familias y escuelas deportivas que combina valores, disciplina deportiva y mensajes bíblicos de esperanza. El 100% del aporte se reinvierte en el Proyecto Integral FÉ.</p>
-          <div class="price">USD 12,00 <span style="font-size:0.8rem; color:#526175; font-weight:normal;">(archivo PDF imprimible)</span></div>
-          <div style="text-align:center;">
-            <a class="btn btn-navy" href="https://wa.me/593998769339?text=Hola%20Fundaci%C3%B3n%20Deportiva%20%C3%89lite%2C%20deseo%20el%20Devocional%20y%20Biblia%20Deportiva%20para%20Pintar%20(USD%2012).">Solicitar por WhatsApp Oficial</a>
-          </div>
-        </div>
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-10">
+    <section class="glass-card rounded-3xl p-8 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+      <div class="max-w-2xl">
+        <span class="text-xs font-bold uppercase tracking-widest text-amber-400">Compra con propósito real</span>
+        <h1 class="font-serif-elite text-3xl sm:text-4xl font-bold text-white mt-2">Catálogo Oficial: Cumplimiento, Deporte y Fe</h1>
+        <p class="text-sm text-slate-300 mt-3 leading-relaxed">Precios finales transparentes en dólares estadounidenses (USD). Paga con tarjeta (PayPhone), transferencia bancaria sin comisión o pedido asistido por WhatsApp. Cada compra respalda el Proyecto Integral FÉ.</p>
+      </div>
+      <div class="flex flex-wrap gap-2" id="store-filters">
+        <button data-cat="todos" class="cat-btn px-4 py-2 rounded-xl text-xs font-bold bg-amber-500 text-slate-950">Todos (8)</button>
+        <button data-cat="cumplimiento" class="cat-btn px-4 py-2 rounded-xl text-xs font-bold bg-slate-800 text-slate-200 hover:bg-slate-700">Cumplimiento y Empresas</button>
+        <button data-cat="deporte" class="cat-btn px-4 py-2 rounded-xl text-xs font-bold bg-slate-800 text-slate-200 hover:bg-slate-700">Indumentaria Deportiva</button>
+        <button data-cat="fe" class="cat-btn px-4 py-2 rounded-xl text-xs font-bold bg-slate-800 text-slate-200 hover:bg-slate-700">Guías y Fe</button>
       </div>
     </section>
 
-    <section id="como-comprar">
-      <h2>Proceso Transparente de Compra y Facturación SRI</h2>
-      <div class="grid-3">
-        <div class="card">
-          <h3>Paso 1 · Pedido y Datos</h3>
-          <p>Seleccione su producto y envíe sus datos de facturación (nombre/razón social, cédula o RUC y correo electrónico) por WhatsApp o correo oficial.</p>
-        </div>
-        <div class="card">
-          <h3>Paso 2 · Pago Trazable</h3>
-          <p>Realice la transferencia bancaria a la cuenta oficial de Fundación Deportiva Élite y envíe el comprobante para validación humana inmediata.</p>
-        </div>
-        <div class="card gold">
-          <h3>Paso 3 · Factura SRI y Entrega</h3>
-          <p>Nuestro equipo emite la factura electrónica desde el aplicativo oficial del SRI y le entrega su producto digital o informe dentro del plazo ofrecido.</p>
-        </div>
-      </div>
-    </section>
+    <section id="catalog-grid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6"></section>
 
-    <section id="politicas">
-      <h2>Políticas de Transparencia, Garantía y Protección de Datos (LODC / LOPDP)</h2>
-      <div class="legal-box">
-        <p><strong>Licitud y Claridad (LODC):</strong> Todos los precios publicados incluyen desglose transparente antes del pago. Fundación Deportiva Élite no comercializa artículos prohibidos ni realiza cobros automáticos sin confirmación previa.</p>
-        <p><strong>Garantía y Resolución Ágil:</strong> Si un producto digital presenta falla técnica o no corresponde a la descripción publicada, garantizamos corrección inmediata o reembolso documentado dentro de 5 días hábiles tras solicitud a <strong>presidencia@fundacionelite.org</strong>.</p>
-        <p><strong>Protección de Datos (LOPDP):</strong> Los datos proporcionados se utilizan exclusivamente para emitir su factura electrónica SRI y entregar el pedido. Nunca vendemos ni cedemos bases de datos a terceros.</p>
-        <p><strong>Horario de Atención:</strong> Domingo a jueves de 08:00 a 18:00 y viernes de 08:00 a 18:00 (hora de Quito). En respeto al Reposo Sabático, los pedidos recibidos desde el viernes 18:30 hasta el sábado 18:30 se atienden a primera hora del domingo.</p>
+    <section class="grid md:grid-cols-3 gap-6 pt-4">
+      <div class="glass-card rounded-2xl p-5">
+        <h3 class="text-sm font-bold text-amber-300">1. Pago seguro en Ecuador</h3>
+        <p class="text-xs text-slate-300 mt-2 leading-relaxed">Aceptamos tarjetas Visa, Mastercard, Diners y Discover (con diferidos de 3 a 12 meses desde USD 50 mediante PayPhone) y transferencias directas.</p>
+      </div>
+      <div class="glass-card rounded-2xl p-5">
+        <h3 class="text-sm font-bold text-amber-300">2. Factura electrónica SRI</h3>
+        <p class="text-xs text-slate-300 mt-2 leading-relaxed">Verificamos tu acreditación y emitimos factura legal a nombre de Fundación Deportiva Élite (RUC 1793226045001) en USD.</p>
+      </div>
+      <div class="glass-card rounded-2xl p-5">
+        <h3 class="text-sm font-bold text-amber-300">3. Garantía y Soporte LODC</h3>
+        <p class="text-xs text-slate-300 mt-2 leading-relaxed">Entrega digital rápida tras confirmación y garantía directa en artículos físicos conforme a la Ley Orgánica de Defensa del Consumidor.</p>
       </div>
     </section>
   </main>
 
-  <footer>
-    <p><strong>Fé y Deporte.</strong> Quito, Ecuador · Fundación Deportiva Élite · RUC 1793226045001</p>
+  <footer class="border-t border-slate-800 py-8 text-center text-xs text-slate-400">
+    Fundación Deportiva Élite · RUC 1793226045001 · Quito, Ecuador · <strong class="text-white">Fé y Deporte.</strong>
   </footer>
+
+  
+<!-- CARRITO DE COMPRAS DESLIZABLE -->
+<div id="cart-backdrop" onclick="closeCartDrawer()" class="hidden fixed inset-0 bg-slate-950/75 backdrop-blur-sm z-40"></div>
+<aside id="cart-drawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-[#0B172E] border-l border-amber-400/25 shadow-2xl z-50 transform translate-x-full transition-transform duration-300 flex flex-col">
+  <div class="flex items-center justify-between px-6 py-5 border-b border-slate-800">
+    <div>
+      <h3 class="text-lg font-bold text-white">Tu Carrito Oficial</h3>
+      <p class="text-xs text-slate-400">Facturación electrónica SRI · Ecuador</p>
+    </div>
+    <button onclick="closeCartDrawer()" class="p-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300" aria-label="Cerrar carrito">✕</button>
+  </div>
+
+  <div class="flex-1 overflow-y-auto p-6 space-y-4">
+    <div id="cart-empty-state" class="text-center py-12">
+      <p class="text-slate-300 font-medium mb-2">Tu carrito está vacío</p>
+      <p class="text-xs text-slate-400 mb-5">Cada compra impulsa directamente los 16 subproyectos del Proyecto Integral FÉ.</p>
+      <a href="tienda.html" class="inline-block px-5 py-2.5 rounded-xl bg-amber-500 text-slate-950 font-bold text-sm hover:bg-amber-400">Explorar Tienda Oficial</a>
+    </div>
+
+    <div id="cart-items-list" class="space-y-3"></div>
+
+    <div id="cart-checkout-area" class="hidden pt-4 border-t border-slate-800 space-y-4">
+      <div class="flex items-center justify-between text-base font-bold text-white">
+        <span>Total a pagar</span>
+        <span id="cart-total-value" class="text-amber-400 text-xl">$0.00 USD</span>
+      </div>
+
+      <div class="space-y-2.5 bg-slate-900/80 p-4 rounded-xl border border-slate-800">
+        <p class="text-xs font-semibold uppercase tracking-wider text-amber-300">Datos para tu Factura SRI</p>
+        <input id="buyer-name" type="text" placeholder="Nombre completo o Razón Social" class="w-full px-3 py-2 rounded-lg bg-slate-800 border border-slate-700 text-sm text-white placeholder-slate-400 focus:outline-none focus:border-amber-400">
+        <div class="grid grid-cols-2 gap-2">
+          <input id="buyer-ruc" type="text" placeholder="Cédula o RUC" class="px-3 py-2 rounded-lg bg-slate-800 border border-slate-700 text-sm text-white placeholder-slate-400 focus:outline-none focus:border-amber-400">
+          <input id="buyer-email" type="email" placeholder="Correo electrónico" class="px-3 py-2 rounded-lg bg-slate-800 border border-slate-700 text-sm text-white placeholder-slate-400 focus:outline-none focus:border-amber-400">
+        </div>
+        <label class="flex items-start gap-2 text-xs text-slate-300 cursor-pointer pt-1">
+          <input id="lopdp-consent" type="checkbox" checked class="mt-0.5 accent-amber-500">
+          <span>Autorizo el uso de estos datos exclusivamente para facturación SRI y entrega de mi pedido (LOPDP Ecuador).</span>
+        </label>
+      </div>
+
+      <div class="space-y-2.5">
+        <button onclick="submitCheckout('payphone')" class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-amber-500 to-yellow-400 text-slate-950 font-extrabold text-sm hover:brightness-105 transition shadow-lg">
+          Pagar con Tarjeta (PayPhone · Diferidos 3-12m)
+        </button>
+        <button onclick="submitCheckout('transferencia')" class="w-full py-2.5 px-4 rounded-xl bg-slate-800 hover:bg-slate-700 text-white border border-slate-700 font-semibold text-sm transition">
+          Transferencia Bancaria Directa (0% comisión)
+        </button>
+        <button onclick="submitCheckout('whatsapp')" class="w-full py-2.5 px-4 rounded-xl bg-emerald-600/20 hover:bg-emerald-600/30 text-emerald-300 border border-emerald-500/40 font-semibold text-sm transition">
+          Confirmar Pedido por WhatsApp Oficial
+        </button>
+      </div>
+
+      <div id="checkout-status" class="hidden"></div>
+
+      <button onclick="clearCart()" class="w-full text-xs text-slate-400 hover:text-rose-300 pt-1">Vaciar carrito</button>
+    </div>
+  </div>
+</aside>
+
+
+  <script src="payphone-config.js"></script>
+  <script src="cart.js"></script>
+  <script>
+    function renderCatalog(cat) {
+      const grid = document.getElementById("catalog-grid");
+      const items = cat === "todos" ? window.ELITE_PRODUCTS : window.ELITE_PRODUCTS.filter(p => p.categoria === cat);
+      grid.innerHTML = items.map(p => `
+        <article class="glass-card rounded-3xl overflow-hidden flex flex-col justify-between group hover:border-amber-400/70 transition">
+          <div>
+            <div class="relative h-48 overflow-hidden">
+              <img src="${p.imagen}" alt="${p.nombre}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-slate-950/85 text-amber-300 text-[10px] font-bold">${p.etiqueta}</span>
+            </div>
+            <div class="p-5 space-y-2.5">
+              <h2 class="text-base font-bold text-white leading-snug">${p.nombre}</h2>
+              <p class="text-xs text-slate-300 leading-relaxed">${p.resumen}</p>
+              <div class="text-[11px] text-emerald-300/90 bg-emerald-500/10 border border-emerald-500/20 rounded-xl px-3 py-1.5">
+                Impacto: ${p.impacto}
+              </div>
+            </div>
+          </div>
+          <div class="px-5 pb-5 pt-2 flex items-center justify-between border-t border-slate-800/70">
+            <div>
+              <div class="text-[10px] text-slate-400 uppercase">Precio final</div>
+              <div class="text-xl font-extrabold text-amber-400">$${p.precio.toFixed(2)}</div>
+            </div>
+            <button onclick="addToCart('${p.id}')" class="px-4 py-2.5 rounded-xl bg-amber-500 text-slate-950 text-xs font-extrabold hover:bg-amber-400 transition shadow">
+              Agregar al carrito
+            </button>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    document.querySelectorAll(".cat-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".cat-btn").forEach(b => {
+          b.className = "cat-btn px-4 py-2 rounded-xl text-xs font-bold bg-slate-800 text-slate-200 hover:bg-slate-700";
+        });
+        btn.className = "cat-btn px-4 py-2 rounded-xl text-xs font-bold bg-amber-500 text-slate-950";
+        renderCatalog(btn.dataset.cat);
+      });
+    });
+    renderCatalog("todos");
+  </script>
 </body>
 </html>
