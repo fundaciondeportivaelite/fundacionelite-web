@@ -1,22 +1,21 @@
-// CONFIGURACION DE PAGOS Y CONTACTO - FUNDACION DEPORTIVA ELITE
-// Edita estos campos una sola vez (directo en GitHub con el icono del lapiz) para activar PayPhone y WhatsApp.
+// CONFIGURACION DE COBROS Y BASE DE DATOS - FUNDACION DEPORTIVA ELITE (v14)
+// Para conectar la tienda con tu Google Sheet 24/7 ($0.00):
+// Pega abajo la URL "https://script.google.com/macros/s/.../exec" que te da Apps Script.
+
 window.ELITE_CONFIG = {
-  organizacion: "Fundación Deportiva Élite",
   ruc: "1793226045001",
-  ciudad: "Quito, Ecuador",
-  whatsappNumero: "593999999999", // Reemplazar con el WhatsApp oficial cuando esté activo
-  correoOficial: "fundaciondeportivaelite@gmail.com",
+  correoOficial: "presidencia@fundacionelite.org",
+  whatsappNumero: "593999999999", // Reemplazar al activar el chip oficial
+  googleSheetsWebhookUrl: "",     // <-- PEGA AQUI TU URL DE APPS SCRIPT PARA GUARDAR PEDIDOS 24/7
   banco: {
-    entidad: "Cuenta Oficial Fundación Deportiva Élite",
-    tipo: "Cuenta Corriente / Ahorros",
-    numero: "Se envía por correo oficial al confirmar orden",
     titular: "FUNDACIÓN DEPORTIVA ÉLITE",
-    ruc: "1793226045001"
+    entidad: "Cuenta Institucional Fundación Deportiva Élite",
+    tipo: "Corriente / Ahorros",
+    numero: "Se envía al confirmar la orden"
   },
   payphone: {
     activo: false,
     token: "",
-    storeId: "",
-    enlacePagoRapido: "https://payphone.app/soluciones/boton-de-pago"
+    storeId: ""
   }
 };

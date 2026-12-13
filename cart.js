@@ -1,4 +1,4 @@
-// MOTOR DE CARRITO Y CATALOGO OFICIAL v13 (SOLO INTANGIBLES REALES Y MERCHANDISING) - FUNDACION DEPORTIVA ELITE
+// MOTOR DE CARRITO Y CATALOGO OFICIAL v14 (SOLO INTANGIBLES REALES Y MERCHANDISING) - FUNDACION DEPORTIVA ELITE
 // Regla operativa y tributaria: se muestran unicamente productos intangibles reales y merchandising oficial
 // que la Fundacion puede entregar con respaldo verificable. Todos quedan en estado "Proximamente (SRI)"
 // hasta completar la actualizacion de las 3 actividades CIIU complementarias ante el SRI esta semana.
@@ -12,7 +12,7 @@ window.ELITE_PRODUCTS = [
     etiqueta: "Intangible · Próximamente (CIIU M70200401)",
     precio: 49.00,
     disponible: false,
-    imagen: "prod-normativo.jpg?v=13",
+    imagen: "prod-normativo.jpg?v=14",
     resumen: "Guía práctica, matriz de riesgos y plantillas listas para cumplir la Res. SPDP-SPD-2026-0055-R en centros médicos y deportivos. Habilitación inmediata tras actualizar el RUC.",
     impacto: "Financiará becas deportivas comunitarias en Quito."
   },
@@ -23,7 +23,7 @@ window.ELITE_PRODUCTS = [
     etiqueta: "Intangible · Próximamente (CIIU M70200401)",
     precio: 79.00,
     disponible: false,
-    imagen: "prod-auditoria-url.jpg?v=13",
+    imagen: "prod-auditoria-url.jpg?v=14",
     resumen: "Diagnóstico externo no intrusivo de cabeceras de seguridad, certificado SSL y brechas LOFC/LOPDP con informe ejecutivo en PDF. Disponible tras actualizar el RUC.",
     impacto: "Sostendrá equipamiento de escuelas formativas."
   },
@@ -34,7 +34,7 @@ window.ELITE_PRODUCTS = [
     etiqueta: "Intangible · Próximamente (CIIU M70200401)",
     precio: 29.00,
     disponible: false,
-    imagen: "prod-guia-sri.jpg?v=13",
+    imagen: "prod-guia-sri.jpg?v=14",
     resumen: "Manual ejecutivo y plantilla de cálculo para empresas que aplican la deducción adicional del 150% en Impuesto a la Renta en Ecuador. Disponible tras actualizar el RUC.",
     impacto: "Impulsará la gestión de alianzas del Proyecto Integral FÉ."
   },
@@ -45,7 +45,7 @@ window.ELITE_PRODUCTS = [
     etiqueta: "Intangible / Editorial · Próximamente (CIIU G47910001)",
     precio: 12.00,
     disponible: false,
-    imagen: "prod-devocional.jpg?v=13",
+    imagen: "prod-devocional.jpg?v=14",
     resumen: "Lecturas diarias de esperanza, disciplina y valores cristianos aplicadas al deporte para familias, entrenadores y atletas. Disponible tras actualizar el RUC.",
     impacto: "Financiará entregas gratuitas de Biblias en barrios de Quito."
   },
@@ -56,7 +56,7 @@ window.ELITE_PRODUCTS = [
     etiqueta: "Merchandising · Próximamente (CIIU G47910001)",
     precio: 25.00,
     disponible: false,
-    imagen: "prod-camiseta.jpg?v=13",
+    imagen: "prod-camiseta.jpg?v=14",
     resumen: "Tela técnica respirable en blanco puro y azul marino institucional con logotipo oficial de Fundación Deportiva Élite. Disponible tras actualizar el RUC.",
     impacto: "Aporte directo al Proyecto Integral FÉ."
   },
@@ -67,7 +67,7 @@ window.ELITE_PRODUCTS = [
     etiqueta: "Merchandising · Próximamente (CIIU G47910001)",
     precio: 22.00,
     disponible: false,
-    imagen: "prod-termo.jpg?v=13",
+    imagen: "prod-termo.jpg?v=14",
     resumen: "Acero inoxidable grado alimenticio doble pared en acabado blanco mate y azul marino, libre de BPA. Disponible tras actualizar el RUC.",
     impacto: "Apoyará hidratación en torneos barriales."
   },
@@ -78,13 +78,13 @@ window.ELITE_PRODUCTS = [
     etiqueta: "Merchandising · Próximamente (CIIU G47910001)",
     precio: 18.00,
     disponible: false,
-    imagen: "prod-gorra.jpg?v=13",
+    imagen: "prod-gorra.jpg?v=14",
     resumen: "Gorra deportiva estructurada de secado rápido en azul marino sobrio con bordado blanco oficial. Disponible tras actualizar el RUC.",
     impacto: "Sostendrá indumentaria para atletas juveniles."
   }
 ];
 
-const CART_KEY = "fde_carrito_v13";
+const CART_KEY = "fde_carrito_v14";
 
 function getCart() {
   try { return JSON.parse(localStorage.getItem(CART_KEY) || "[]"); }
@@ -177,6 +177,20 @@ function closeCartDrawer() {
   document.getElementById("cart-backdrop")?.classList.add("hidden");
 }
 
+
+function sendOrderToGoogleSheets(orderPayload) {
+  const url = (window.ELITE_CONFIG && window.ELITE_CONFIG.googleSheetsWebhookUrl || "").trim();
+  if (!url) return;
+  try {
+    fetch(url, {
+      method: "POST",
+      mode: "no-cors",
+      headers: { "Content-Type": "text/plain;charset=utf-8" },
+      body: JSON.stringify(orderPayload)
+    }).catch(() => {});
+  } catch (e) {}
+}
+
 function submitCheckout(method) {
   const cart = getCart();
   if (cart.length === 0) return;
@@ -195,6 +209,16 @@ function submitCheckout(method) {
   const detalle = cart.map(i => `- ${i.qty}x ${i.nombre} ($${(i.precio * i.qty).toFixed(2)})`).join("\n");
   const statusBox = document.getElementById("checkout-status");
   const cfg = window.ELITE_CONFIG || {};
+  sendOrderToGoogleSheets({
+    orden,
+    cliente: nombre,
+    ruc,
+    correo,
+    detalle: detalle.replace(/\n/g, " | "),
+    total: Number(total.toFixed(2)),
+    metodo: method,
+    lopdp: "SI"
+  });
 
   if (method === "payphone") {
     if (cfg.payphone && cfg.payphone.activo && cfg.payphone.token && cfg.payphone.storeId) {
