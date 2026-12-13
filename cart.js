@@ -1,90 +1,90 @@
-// MOTOR DE CARRITO Y CATALOGO OFICIAL v11 (CUMPLIMIENTO RUC SRI) - FUNDACION DEPORTIVA ELITE
-// Regla tributaria activa: mientras el RUC 1793226045001 mantenga unicamente P85410901 y R93110301,
-// solo se habilita cobro/facturacion para ensenanza deportiva y competencias deportivas.
-// Los demas articulos quedan en estado "Proximamente" hasta completar la actualizacion CIIU en el SRI.
-// Kit SPDP-0052-R: en suspenso (HITL). Pestana Comida: solo con convenios escritos.
+// MOTOR DE CARRITO Y CATALOGO OFICIAL v13 (SOLO INTANGIBLES REALES Y MERCHANDISING) - FUNDACION DEPORTIVA ELITE
+// Regla operativa y tributaria: se muestran unicamente productos intangibles reales y merchandising oficial
+// que la Fundacion puede entregar con respaldo verificable. Todos quedan en estado "Proximamente (SRI)"
+// hasta completar la actualizacion de las 3 actividades CIIU complementarias ante el SRI esta semana.
+// Kit SPDP-0052-R: en suspenso (HITL). Pestana Comida: excluida hasta contar con convenios escritos.
 
 window.ELITE_PRODUCTS = [
-  {
-    id: "taller-defensa-personal",
-    nombre: "Taller Formativo de Defensa Personal y Acondicionamiento Físico",
-    categoria: "formacion",
-    etiqueta: "Disponible hoy · CIIU P85410901",
-    precio: 25.00,
-    disponible: true,
-    imagen: "portada-tiro-olimpico.jpg",
-    resumen: "Ciclo mensual de enseñanza deportiva, acondicionamiento físico y defensa personal formativa con instructores certificados en Quito.",
-    impacto: "Financia cupos gratuitos para niñas, niños y adultos mayores del Proyecto Integral FÉ."
-  },
-  {
-    id: "inscripcion-copa-elite",
-    nombre: "Inscripción Oficial Copa y Circuito Deportivo Élite Quito",
-    categoria: "formacion",
-    etiqueta: "Disponible hoy · CIIU R93110301",
-    precio: 20.00,
-    disponible: true,
-    imagen: "banner-alianzas.jpg",
-    resumen: "Participación oficial en torneos comunitarios, circuitos de ruta y competencias recreativas organizadas por Fundación Deportiva Élite.",
-    impacto: "Sostiene logística, arbitraje y premiación inclusiva del calendario deportivo."
-  },
   {
     id: "kit-spdp-0055",
     nombre: "Kit Exprés SPDP-0055-R (Datos de Salud Ecuador)",
     categoria: "cumplimiento",
-    etiqueta: "Próximamente · Habilitación CIIU M70200401",
+    etiqueta: "Intangible · Próximamente (CIIU M70200401)",
     precio: 49.00,
     disponible: false,
-    imagen: "banner-publicaciones.jpg",
-    resumen: "Guía práctica, matriz de riesgos y plantillas para cumplir la Res. SPDP-SPD-2026-0055-R. Se habilitará al finalizar la actualización de actividades en el RUC.",
+    imagen: "prod-normativo.jpg?v=13",
+    resumen: "Guía práctica, matriz de riesgos y plantillas listas para cumplir la Res. SPDP-SPD-2026-0055-R en centros médicos y deportivos. Habilitación inmediata tras actualizar el RUC.",
     impacto: "Financiará becas deportivas comunitarias en Quito."
   },
   {
     id: "auditoria-url-lofc",
     nombre: "Auditoría Ética Defensiva por URL (LOFC + LOPDP)",
     categoria: "cumplimiento",
-    etiqueta: "Próximamente · Habilitación CIIU M70200401",
+    etiqueta: "Intangible · Próximamente (CIIU M70200401)",
     precio: 79.00,
     disponible: false,
-    imagen: "banner-master-club.jpg",
-    resumen: "Diagnóstico externo no intrusivo de cabeceras de seguridad, SSL y brechas LOFC/LOPDP. Disponible tras actualización CIIU ante el SRI.",
+    imagen: "prod-auditoria-url.jpg?v=13",
+    resumen: "Diagnóstico externo no intrusivo de cabeceras de seguridad, certificado SSL y brechas LOFC/LOPDP con informe ejecutivo en PDF. Disponible tras actualizar el RUC.",
     impacto: "Sostendrá equipamiento de escuelas formativas."
+  },
+  {
+    id: "guia-tributaria-sri-2027",
+    nombre: "Guía Práctica Incentivo Tributario Deportivo 150% (SRI / UNIT)",
+    categoria: "cumplimiento",
+    etiqueta: "Intangible · Próximamente (CIIU M70200401)",
+    precio: 29.00,
+    disponible: false,
+    imagen: "prod-guia-sri.jpg?v=13",
+    resumen: "Manual ejecutivo y plantilla de cálculo para empresas que aplican la deducción adicional del 150% en Impuesto a la Renta en Ecuador. Disponible tras actualizar el RUC.",
+    impacto: "Impulsará la gestión de alianzas del Proyecto Integral FÉ."
+  },
+  {
+    id: "devocional-fe-deporte",
+    nombre: "Biblia y Devocional Deportivo Ilustrado (Fé y Deporte)",
+    categoria: "fe",
+    etiqueta: "Intangible / Editorial · Próximamente (CIIU G47910001)",
+    precio: 12.00,
+    disponible: false,
+    imagen: "prod-devocional.jpg?v=13",
+    resumen: "Lecturas diarias de esperanza, disciplina y valores cristianos aplicadas al deporte para familias, entrenadores y atletas. Disponible tras actualizar el RUC.",
+    impacto: "Financiará entregas gratuitas de Biblias en barrios de Quito."
   },
   {
     id: "camiseta-dryfit-blanca",
     nombre: "Camiseta Oficial Dry-Fit Élite (Blanco / Azul Marino)",
     categoria: "deporte",
-    etiqueta: "Próximamente · Habilitación CIIU G47910001",
+    etiqueta: "Merchandising · Próximamente (CIIU G47910001)",
     precio: 25.00,
     disponible: false,
-    imagen: "portada-tiro-olimpico.jpg",
-    resumen: "Tela técnica respirable en blanco puro y azul marino institucional con logotipo oficial. Disponible tras actualización CIIU en el SRI.",
+    imagen: "prod-camiseta.jpg?v=13",
+    resumen: "Tela técnica respirable en blanco puro y azul marino institucional con logotipo oficial de Fundación Deportiva Élite. Disponible tras actualizar el RUC.",
     impacto: "Aporte directo al Proyecto Integral FÉ."
   },
   {
     id: "termo-acero-750",
     nombre: "Termo Térmico Acero Inoxidable Élite 750 ml",
     categoria: "deporte",
-    etiqueta: "Próximamente · Habilitación CIIU G47910001",
+    etiqueta: "Merchandising · Próximamente (CIIU G47910001)",
     precio: 22.00,
     disponible: false,
-    imagen: "banner-master-club.jpg",
-    resumen: "Acero inoxidable grado alimenticio doble pared en acabado blanco mate y azul marino, libre de BPA. Disponible tras actualización CIIU en el SRI.",
+    imagen: "prod-termo.jpg?v=13",
+    resumen: "Acero inoxidable grado alimenticio doble pared en acabado blanco mate y azul marino, libre de BPA. Disponible tras actualizar el RUC.",
     impacto: "Apoyará hidratación en torneos barriales."
   },
   {
-    id: "devocional-fe-deporte",
-    nombre: "Biblia y Devocional Deportivo Ilustrado (Fé y Deporte)",
-    categoria: "fe",
-    etiqueta: "Próximamente · Habilitación CIIU G47910001",
-    precio: 12.00,
+    id: "gorra-oficial-elite",
+    nombre: "Gorra Deportiva Oficial Élite (Azul Marino)",
+    categoria: "deporte",
+    etiqueta: "Merchandising · Próximamente (CIIU G47910001)",
+    precio: 18.00,
     disponible: false,
-    imagen: "banner-publicaciones.jpg",
-    resumen: "Lecturas diarias de esperanza, disciplina y valores cristianos aplicadas al deporte para familias y atletas. Disponible tras actualización CIIU en el SRI.",
-    impacto: "Financiará entregas gratuitas de Biblias en barrios."
+    imagen: "prod-gorra.jpg?v=13",
+    resumen: "Gorra deportiva estructurada de secado rápido en azul marino sobrio con bordado blanco oficial. Disponible tras actualizar el RUC.",
+    impacto: "Sostendrá indumentaria para atletas juveniles."
   }
 ];
 
-const CART_KEY = "fde_carrito_v11";
+const CART_KEY = "fde_carrito_v13";
 
 function getCart() {
   try { return JSON.parse(localStorage.getItem(CART_KEY) || "[]"); }
@@ -222,7 +222,7 @@ function submitCheckout(method) {
   }
 
   const msg = encodeURIComponent(
-    `Hola Fundación Deportiva Élite, deseo confirmar mi inscripción/pedido ${orden}:\n${detalle}\nTotal: $${total.toFixed(2)} USD\nNombre/Razón Social: ${nombre}\nCédula/RUC: ${ruc}\nCorreo para factura SRI: ${correo}\nAutorizo el tratamiento de datos bajo LOPDP. Fé y Deporte.`
+    `Hola Fundación Deportiva Élite, deseo confirmar mi pedido ${orden}:\n${detalle}\nTotal: $${total.toFixed(2)} USD\nNombre/Razón Social: ${nombre}\nCédula/RUC: ${ruc}\nCorreo para factura SRI: ${correo}\nAutorizo el tratamiento de datos bajo LOPDP. Fé y Deporte.`
   );
   const wa = (cfg.whatsappNumero || "593999999999").replace(/[^0-9]/g, "");
   window.open(`https://wa.me/${wa}?text=${msg}`, "_blank", "noopener");
