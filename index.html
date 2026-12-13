@@ -22,65 +22,65 @@
   }
   </script>
   <style>
-    body { font-family: 'Inter', sans-serif; background-color: #FFFFFF; color: #0D1F3C; }
+    body { font-family: 'Inter', sans-serif; background-color: #FFFFFF; color: #0B1B34; }
     .font-serif-elite { font-family: 'Playfair Display', serif; }
     #hero-3d-canvas { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; }
     .editorial-shadow { box-shadow: 0 22px 54px -22px rgba(13, 31, 60, 0.13); }
   </style>
 </head>
-<body class="antialiased selection:bg-blue-100 selection:text-[#0D1F3C]">
+<body class="antialiased selection:bg-blue-100 selection:text-[#0B1B34]">
 
   <!-- BARRA SUPERIOR DOBLE ENTRADA (PERSONAS / EMPRESAS - ESTILO DINERS + CRISFE) -->
-  <div class="bg-[#F4F6F9] border-b border-blue-100 text-xs">
+  <div class="bg-[#F4F6FA] border-b border-[#D6DFEC] text-xs">
     <div class="max-w-7xl mx-auto px-5 sm:px-8 h-9 flex items-center justify-between">
       <div class="flex items-center gap-5 font-semibold">
-        <button onclick="switchAudience('personas')" id="top-tab-personas" class="text-[#1B3B6F] border-b-2 border-[#1B3B6F] h-9 flex items-center">Personas y Familias</button>
-        <button onclick="switchAudience('empresas')" id="top-tab-empresas" class="text-slate-500 hover:text-[#1B3B6F] h-9 flex items-center">Empresas y Convenios 150%</button>
+        <button onclick="switchAudience('personas')" id="top-tab-personas" class="text-[#163056] border-b-2 border-[#163056] h-9 flex items-center">Personas y Familias</button>
+        <button onclick="switchAudience('empresas')" id="top-tab-empresas" class="text-slate-500 hover:text-[#163056] h-9 flex items-center">Empresas y Convenios 150%</button>
       </div>
       <div class="hidden sm:flex items-center gap-4 text-slate-500">
         <span>RUC 1793226045001 · Res. 0049-2024</span>
-        <a href="#transparencia" class="text-[#1B3B6F] font-semibold hover:underline">Transparencia</a>
+        <a href="#transparencia" class="text-[#163056] font-semibold hover:underline">Transparencia</a>
       </div>
     </div>
   </div>
 
   <!-- NAVEGACION PRINCIPAL BLANCA LIMPIA -->
-  <header class="sticky top-0 z-30 bg-white/95 backdrop-blur-md border-b border-blue-100">
+  <header class="sticky top-0 z-30 bg-white/95 backdrop-blur-md border-b border-[#D6DFEC]">
     <div class="max-w-7xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between">
       <a href="index.html" class="flex items-center gap-3">
         <img src="logo-azul.png" alt="Fundación Deportiva Élite" class="h-11 w-auto">
         <div class="hidden sm:block">
-          <div class="text-sm font-extrabold tracking-wide text-[#0D1F3C] leading-tight">FUNDACIÓN DEPORTIVA ÉLITE</div>
-          <div class="text-[11px] text-[#2563EB] font-semibold tracking-widest uppercase">Quito, Ecuador · Fé y Deporte</div>
+          <div class="text-sm font-extrabold tracking-wide text-[#0B1B34] leading-tight">FUNDACIÓN DEPORTIVA ÉLITE</div>
+          <div class="text-[11px] text-[#3B5B8A] font-semibold tracking-widest uppercase">Quito, Ecuador · Fé y Deporte</div>
         </div>
       </a>
 
       <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-600">
-        <a href="#proyecto-fe" class="hover:text-[#1B3B6F] transition">16 Subproyectos</a>
-        <a href="#master-club" class="hover:text-[#1B3B6F] transition">Master Club Élite</a>
-        <a href="#empresas" class="hover:text-[#1B3B6F] transition">Incentivo 150%</a>
-        <a href="#publicaciones" class="hover:text-[#1B3B6F] transition">Publicaciones</a>
-        <a href="tienda.html" class="hover:text-[#1B3B6F] transition">Tienda Oficial</a>
+        <a href="#proyecto-fe" class="hover:text-[#163056] transition">16 Subproyectos</a>
+        <a href="#master-club" class="hover:text-[#163056] transition">Master Club Élite</a>
+        <a href="#empresas" class="hover:text-[#163056] transition">Incentivo 150%</a>
+        <a href="#publicaciones" class="hover:text-[#163056] transition">Publicaciones</a>
+        <a href="tienda.html" class="hover:text-[#163056] transition">Tienda Oficial</a>
       </nav>
 
       <div class="flex items-center gap-2.5">
-        <a href="tienda.html" class="hidden sm:inline-flex px-4 py-2 rounded-full border border-blue-200 text-[#1B3B6F] text-xs font-bold hover:bg-[#F4F6F9] transition">Tienda</a>
-        <button onclick="openCartDrawer()" class="flex items-center gap-2 px-4 sm:px-5 py-2.5 rounded-full bg-[#1B3B6F] text-white font-semibold text-sm hover:bg-[#0D1F3C] transition shadow-sm">
+        <a href="tienda.html" class="hidden sm:inline-flex px-4 py-2 rounded-full border border-[#D6DFEC] text-[#163056] text-xs font-bold hover:bg-[#F4F6FA] transition">Tienda</a>
+        <button onclick="openCartDrawer()" class="flex items-center gap-2 px-4 sm:px-5 py-2.5 rounded-full bg-[#163056] text-white font-semibold text-sm hover:bg-[#0B1B34] transition shadow-sm">
           <span>Carrito</span>
-          <span data-cart-count class="hidden px-2 py-0.5 rounded-full bg-white text-[#1B3B6F] text-xs font-black">0</span>
+          <span data-cart-count class="hidden px-2 py-0.5 rounded-full bg-white text-[#163056] text-xs font-black">0</span>
         </button>
-        <button id="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Abrir menú de navegación" aria-expanded="false" class="lg:hidden w-10 h-10 rounded-full border border-blue-200 text-[#1B3B6F] hover:bg-[#F4F6F9] flex items-center justify-center transition">
+        <button id="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Abrir menú de navegación" aria-expanded="false" class="lg:hidden w-10 h-10 rounded-full border border-[#D6DFEC] text-[#163056] hover:bg-[#F4F6FA] flex items-center justify-center transition">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
         </button>
       </div>
     </div>
-    <nav id="mobile-menu" class="hidden lg:hidden bg-white border-t border-blue-100 px-5 py-4 space-y-2 text-sm font-semibold text-[#0D1F3C] shadow-md">
-      <a href="#proyecto-fe" onclick="toggleMobileMenu()" class="block py-2 px-3 rounded-xl hover:bg-[#F4F6F9] text-[#0D1F3C]">16 Subproyectos</a>
-      <a href="#master-club" onclick="toggleMobileMenu()" class="block py-2 px-3 rounded-xl hover:bg-[#F4F6F9] text-[#0D1F3C]">Master Club Élite</a>
-      <a href="#empresas" onclick="toggleMobileMenu()" class="block py-2 px-3 rounded-xl hover:bg-[#F4F6F9] text-[#0D1F3C]">Incentivo Tributario 150%</a>
-      <a href="#publicaciones" onclick="toggleMobileMenu()" class="block py-2 px-3 rounded-xl hover:bg-[#F4F6F9] text-[#0D1F3C]">Publicaciones y Revista</a>
-      <a href="tienda.html" class="block py-2 px-3 rounded-xl hover:bg-[#F4F6F9] text-[#1B3B6F]">Tienda Oficial</a>
-      <a href="#transparencia" onclick="toggleMobileMenu()" class="block py-2 px-3 rounded-xl hover:bg-[#F4F6F9] text-[#0D1F3C]">Transparencia y Contacto</a>
+    <nav id="mobile-menu" class="hidden lg:hidden bg-white border-t border-[#D6DFEC] px-5 py-4 space-y-2 text-sm font-semibold text-[#0B1B34] shadow-md">
+      <a href="#proyecto-fe" onclick="toggleMobileMenu()" class="block py-2 px-3 rounded-xl hover:bg-[#F4F6FA] text-[#0B1B34]">16 Subproyectos</a>
+      <a href="#master-club" onclick="toggleMobileMenu()" class="block py-2 px-3 rounded-xl hover:bg-[#F4F6FA] text-[#0B1B34]">Master Club Élite</a>
+      <a href="#empresas" onclick="toggleMobileMenu()" class="block py-2 px-3 rounded-xl hover:bg-[#F4F6FA] text-[#0B1B34]">Incentivo Tributario 150%</a>
+      <a href="#publicaciones" onclick="toggleMobileMenu()" class="block py-2 px-3 rounded-xl hover:bg-[#F4F6FA] text-[#0B1B34]">Publicaciones y Revista</a>
+      <a href="tienda.html" class="block py-2 px-3 rounded-xl hover:bg-[#F4F6FA] text-[#163056]">Tienda Oficial</a>
+      <a href="#transparencia" onclick="toggleMobileMenu()" class="block py-2 px-3 rounded-xl hover:bg-[#F4F6FA] text-[#0B1B34]">Transparencia y Contacto</a>
     </nav>
   </header>
 
@@ -90,53 +90,53 @@
 
     <div class="relative z-10 max-w-7xl mx-auto px-5 sm:px-8">
       <div class="max-w-4xl mx-auto text-center space-y-6" data-aos="fade-up">
-        <div class="inline-flex items-center p-1 rounded-full bg-[#F4F6F9] border border-blue-100">
-          <button onclick="switchAudience('personas')" id="hero-pill-personas" class="px-5 py-1.5 rounded-full text-xs font-bold bg-[#1B3B6F] text-white transition">Soy Persona o Familia</button>
-          <button onclick="switchAudience('empresas')" id="hero-pill-empresas" class="px-5 py-1.5 rounded-full text-xs font-bold text-slate-600 hover:text-[#1B3B6F] transition">Soy Empresa o Aliado</button>
+        <div class="inline-flex items-center p-1 rounded-full bg-[#F4F6FA] border border-[#D6DFEC]">
+          <button onclick="switchAudience('personas')" id="hero-pill-personas" class="px-5 py-1.5 rounded-full text-xs font-bold bg-[#163056] text-white transition">Soy Persona o Familia</button>
+          <button onclick="switchAudience('empresas')" id="hero-pill-empresas" class="px-5 py-1.5 rounded-full text-xs font-bold text-slate-600 hover:text-[#163056] transition">Soy Empresa o Aliado</button>
         </div>
 
-        <h1 id="hero-title" class="font-serif-elite text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.12] text-[#0D1F3C]">
-          Deporte, salud y <span class="text-[#2563EB]">esperanza activa</span> para cada etapa de la vida.
+        <h1 id="hero-title" class="font-serif-elite text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.12] text-[#0B1B34]">
+          Deporte, salud y <span class="text-[#3B5B8A]">esperanza activa</span> para cada etapa de la vida.
         </h1>
 
         <p id="hero-subtitle" class="text-base sm:text-lg text-slate-600 max-w-2xl mx-auto leading-relaxed">
-          Impulsamos el <strong class="text-[#0D1F3C]">Proyecto Integral FÉ (2027–2030)</strong>: 16 subproyectos en Quito que unen deporte formativo, salud preventiva, formación técnica y comunidad con transparencia verificable.
+          Impulsamos el <strong class="text-[#0B1B34]">Proyecto Integral FÉ (2027–2030)</strong>: 16 subproyectos en Quito que unen deporte formativo, salud preventiva, formación técnica y comunidad con transparencia verificable.
         </p>
 
         <div id="hero-ctas" class="flex flex-wrap justify-center gap-3 pt-2">
-          <a href="#proyecto-fe" class="px-7 py-3.5 rounded-full bg-[#1B3B6F] text-white font-semibold text-sm hover:bg-[#0D1F3C] transition shadow-md">Explorar los 16 Subproyectos</a>
-          <a href="tienda.html" class="px-7 py-3.5 rounded-full bg-white border border-blue-200 text-[#0D1F3C] font-semibold text-sm hover:bg-[#F4F6F9] transition">Ir a la Tienda Oficial</a>
-          <a href="#master-club" class="px-7 py-3.5 rounded-full bg-[#EBF2FA] text-[#1B3B6F] font-semibold text-sm hover:bg-blue-100 transition">Descubrir Master Club Élite</a>
+          <a href="#proyecto-fe" class="px-7 py-3.5 rounded-full bg-[#163056] text-white font-semibold text-sm hover:bg-[#0B1B34] transition shadow-md">Explorar los 16 Subproyectos</a>
+          <a href="tienda.html" class="px-7 py-3.5 rounded-full bg-white border border-[#D6DFEC] text-[#0B1B34] font-semibold text-sm hover:bg-[#F4F6FA] transition">Ir a la Tienda Oficial</a>
+          <a href="#master-club" class="px-7 py-3.5 rounded-full bg-[#EDF1F7] text-[#163056] font-semibold text-sm hover:bg-blue-100 transition">Descubrir Master Club Élite</a>
         </div>
       </div>
 
       <!-- FOTOGRAFIA PANORAMICA GIGANTE ESTILO REVISTA -->
       <div class="mt-12 lg:mt-14" data-aos="fade-up" data-aos-delay="90">
-        <div class="relative rounded-[2rem] overflow-hidden editorial-shadow border border-blue-100">
-          <img src="portada-atletas-quito.jpg?v=6" alt="Atletas y niños con el uniforme oficial de Fundación Deportiva Élite en Quito" class="w-full h-[340px] sm:h-[480px] lg:h-[580px] object-cover">
-          <div class="absolute bottom-5 left-5 right-5 sm:left-8 sm:right-auto sm:max-w-md bg-white/95 backdrop-blur-md rounded-2xl p-5 border border-blue-100 shadow-lg">
-            <div class="text-[11px] font-bold uppercase tracking-widest text-[#2563EB]">Proyecto Integral FÉ · Quito, Ecuador</div>
-            <p class="text-sm text-[#0D1F3C] font-medium mt-1 leading-snug">Cinco etapas de vida, 16 subproyectos auditados y una misión clara: transformar el deporte en bienestar y oportunidades reales.</p>
+        <div class="relative rounded-xl overflow-hidden editorial-shadow border border-[#D6DFEC]">
+          <img src="portada-tiro-olimpico.jpg?v=10" alt="Atletas y niños con el uniforme oficial de Fundación Deportiva Élite en Quito" class="w-full h-[340px] sm:h-[480px] lg:h-[580px] object-cover">
+          <div class="absolute bottom-5 left-5 right-5 sm:left-8 sm:right-auto sm:max-w-md bg-white/95 backdrop-blur-md rounded-lg p-5 border border-[#D6DFEC] shadow-lg">
+            <div class="text-[11px] font-bold uppercase tracking-widest text-[#3B5B8A]">Proyecto Integral FÉ · Quito, Ecuador</div>
+            <p class="text-sm text-[#0B1B34] font-medium mt-1 leading-snug">Cinco etapas de vida, 16 subproyectos auditados y una misión clara: transformar el deporte en bienestar y oportunidades reales.</p>
           </div>
         </div>
       </div>
 
       <!-- IMPACTO Y METAS 2027-2030 (ESTILO CRISFE / TRANSPARENCIA) -->
       <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 mt-10">
-        <div class="p-5 rounded-2xl bg-[#F4F6F9] border border-blue-100 text-center">
-          <div class="text-2xl sm:text-3xl font-extrabold text-[#1B3B6F]">16</div>
+        <div class="p-5 rounded-lg bg-[#F4F6FA] border border-[#D6DFEC] text-center">
+          <div class="text-2xl sm:text-3xl font-extrabold text-[#163056]">16</div>
           <div class="text-xs text-slate-600 mt-1">Subproyectos en 5 etapas</div>
         </div>
-        <div class="p-5 rounded-2xl bg-[#F4F6F9] border border-blue-100 text-center">
-          <div class="text-2xl sm:text-3xl font-extrabold text-[#1B3B6F]">2027–2030</div>
+        <div class="p-5 rounded-lg bg-[#F4F6FA] border border-[#D6DFEC] text-center">
+          <div class="text-2xl sm:text-3xl font-extrabold text-[#163056]">2027–2030</div>
           <div class="text-xs text-slate-600 mt-1">Horizonte de ejecución</div>
         </div>
-        <div class="p-5 rounded-2xl bg-[#F4F6F9] border border-blue-100 text-center">
-          <div class="text-2xl sm:text-3xl font-extrabold text-[#2563EB]">150% IR</div>
+        <div class="p-5 rounded-lg bg-[#F4F6FA] border border-[#D6DFEC] text-center">
+          <div class="text-2xl sm:text-3xl font-extrabold text-[#3B5B8A]">150% IR</div>
           <div class="text-xs text-slate-600 mt-1">Deducción adicional elegible</div>
         </div>
-        <div class="p-5 rounded-2xl bg-[#F4F6F9] border border-blue-100 text-center">
-          <div class="text-2xl sm:text-3xl font-extrabold text-[#1B3B6F]">100% NIIF</div>
+        <div class="p-5 rounded-lg bg-[#F4F6FA] border border-[#D6DFEC] text-center">
+          <div class="text-2xl sm:text-3xl font-extrabold text-[#163056]">100% NIIF</div>
           <div class="text-xs text-slate-600 mt-1">Facturación SRI y control</div>
         </div>
       </div>
@@ -144,58 +144,58 @@
   </section>
 
   <!-- MASTER CLUB ELITE (EXPERIENCIAS Y BENEFICIOS - ESTILO DINERS CLUB EN BLANCO Y AZUL) -->
-  <section id="master-club" class="py-20 bg-[#F4F6F9] border-y border-blue-100">
+  <section id="master-club" class="py-20 bg-[#F4F6FA] border-y border-[#D6DFEC]">
     <div class="max-w-7xl mx-auto px-5 sm:px-8">
       <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12" data-aos="fade-up">
         <div class="max-w-2xl">
-          <span class="text-xs font-bold uppercase tracking-widest text-[#2563EB]">Comunidad y Beneficios</span>
-          <h2 class="font-serif-elite text-3xl sm:text-4xl font-bold text-[#0D1F3C] mt-2">Master Club Élite: beneficios reales con impacto social</h2>
+          <span class="text-xs font-bold uppercase tracking-widest text-[#3B5B8A]">Comunidad y Beneficios</span>
+          <h2 class="font-serif-elite text-3xl sm:text-4xl font-bold text-[#0B1B34] mt-2">Master Club Élite: beneficios reales con impacto social</h2>
           <p class="text-slate-600 mt-3 text-sm sm:text-base">Una red de alianzas en salud, deporte, formación y comercios verificados en Ecuador cuyos excedentes financian directamente nuestras escuelas comunitarias.</p>
         </div>
-        <a href="mailto:fundaciondeportivaelite@gmail.com?subject=Informacion%20Master%20Club%20Elite" class="inline-flex px-6 py-3 rounded-full bg-[#1B3B6F] text-white text-xs font-bold hover:bg-[#0D1F3C] transition self-start lg:self-auto">
+        <a href="mailto:fundaciondeportivaelite@gmail.com?subject=Informacion%20Master%20Club%20Elite" class="inline-flex px-6 py-3 rounded-full bg-[#163056] text-white text-xs font-bold hover:bg-[#0B1B34] transition self-start lg:self-auto">
           Solicitar información del Club →
         </a>
       </div>
 
-      <div class="mb-10 rounded-[2rem] overflow-hidden border border-blue-100 editorial-shadow bg-white" data-aos="fade-up">
-        <img src="banner-master-club.jpg?v=6" alt="Bienestar deportivo y salud integral Master Club Élite" class="w-full h-[260px] sm:h-[400px] object-cover">
+      <div class="mb-10 rounded-xl overflow-hidden border border-[#D6DFEC] editorial-shadow bg-white" data-aos="fade-up">
+        <img src="banner-master-club.jpg?v=10" alt="Bienestar deportivo y salud integral Master Club Élite" class="w-full h-[260px] sm:h-[400px] object-cover">
       </div>
 
       <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-        <div class="bg-white rounded-3xl p-7 border border-blue-100 editorial-shadow flex flex-col justify-between" data-aos="fade-up">
+        <div class="bg-white rounded-xl p-7 border border-[#D6DFEC] editorial-shadow flex flex-col justify-between" data-aos="fade-up">
           <div>
-            <div class="text-xs font-bold uppercase tracking-wider text-[#2563EB] mb-3">01 · Salud y Deporte</div>
-            <h3 class="text-lg font-bold text-[#0D1F3C]">Bienestar y Prevención</h3>
+            <div class="text-xs font-bold uppercase tracking-wider text-[#3B5B8A] mb-3">01 · Salud y Deporte</div>
+            <h3 class="text-lg font-bold text-[#0B1B34]">Bienestar y Prevención</h3>
             <p class="text-xs text-slate-600 mt-2.5 leading-relaxed">Convenios con centros de fisioterapia, evaluación deportiva, nutrición y espacios de entrenamiento en Quito.</p>
           </div>
-          <a href="#empresas" class="mt-6 text-xs font-bold text-[#1B3B6F] hover:text-[#2563EB]">Descubrir la experiencia →</a>
+          <a href="#empresas" class="mt-6 text-xs font-bold text-[#163056] hover:text-[#3B5B8A]">Descubrir la experiencia →</a>
         </div>
 
-        <div class="bg-white rounded-3xl p-7 border border-blue-100 editorial-shadow flex flex-col justify-between" data-aos="fade-up" data-aos-delay="70">
+        <div class="bg-white rounded-xl p-7 border border-[#D6DFEC] editorial-shadow flex flex-col justify-between" data-aos="fade-up" data-aos-delay="70">
           <div>
-            <div class="text-xs font-bold uppercase tracking-wider text-[#2563EB] mb-3">02 · Familia y Protección</div>
-            <h3 class="text-lg font-bold text-[#0D1F3C]">Asistencias y Tranquilidad</h3>
+            <div class="text-xs font-bold uppercase tracking-wider text-[#3B5B8A] mb-3">02 · Familia y Protección</div>
+            <h3 class="text-lg font-bold text-[#0B1B34]">Asistencias y Tranquilidad</h3>
             <p class="text-xs text-slate-600 mt-2.5 leading-relaxed">Alianzas con aseguradoras y medicina prepagada autorizadas en Ecuador, pensadas para el cuidado integral de la familia.</p>
           </div>
-          <a href="#empresas" class="mt-6 text-xs font-bold text-[#1B3B6F] hover:text-[#2563EB]">Conocer convenios →</a>
+          <a href="#empresas" class="mt-6 text-xs font-bold text-[#163056] hover:text-[#3B5B8A]">Conocer convenios →</a>
         </div>
 
-        <div class="bg-white rounded-3xl p-7 border border-blue-100 editorial-shadow flex flex-col justify-between" data-aos="fade-up" data-aos-delay="140">
+        <div class="bg-white rounded-xl p-7 border border-[#D6DFEC] editorial-shadow flex flex-col justify-between" data-aos="fade-up" data-aos-delay="140">
           <div>
-            <div class="text-xs font-bold uppercase tracking-wider text-[#2563EB] mb-3">03 · Comercios Aliados</div>
-            <h3 class="text-lg font-bold text-[#0D1F3C]">Red Local con Propósito</h3>
+            <div class="text-xs font-bold uppercase tracking-wider text-[#3B5B8A] mb-3">03 · Comercios Aliados</div>
+            <h3 class="text-lg font-bold text-[#0B1B34]">Red Local con Propósito</h3>
             <p class="text-xs text-slate-600 mt-2.5 leading-relaxed">Descuentos y experiencias preferenciales en gastronomía, indumentaria deportiva, movilidad y servicios profesionales.</p>
           </div>
-          <a href="tienda.html" class="mt-6 text-xs font-bold text-[#1B3B6F] hover:text-[#2563EB]">Ver Tienda Oficial →</a>
+          <a href="tienda.html" class="mt-6 text-xs font-bold text-[#163056] hover:text-[#3B5B8A]">Ver Tienda Oficial →</a>
         </div>
 
-        <div class="bg-white rounded-3xl p-7 border border-blue-100 editorial-shadow flex flex-col justify-between" data-aos="fade-up" data-aos-delay="210">
+        <div class="bg-white rounded-xl p-7 border border-[#D6DFEC] editorial-shadow flex flex-col justify-between" data-aos="fade-up" data-aos-delay="210">
           <div>
-            <div class="text-xs font-bold uppercase tracking-wider text-[#2563EB] mb-3">04 · Impacto Directo</div>
-            <h3 class="text-lg font-bold text-[#0D1F3C]">Cada Aporte Transforma</h3>
+            <div class="text-xs font-bold uppercase tracking-wider text-[#3B5B8A] mb-3">04 · Impacto Directo</div>
+            <h3 class="text-lg font-bold text-[#0B1B34]">Cada Aporte Transforma</h3>
             <p class="text-xs text-slate-600 mt-2.5 leading-relaxed">Sin letras pequeñas: los excedentes sostienen becas deportivas, nutrición y formación técnica para jóvenes en Quito.</p>
           </div>
-          <a href="#proyecto-fe" class="mt-6 text-xs font-bold text-[#1B3B6F] hover:text-[#2563EB]">Ver los 16 Subproyectos →</a>
+          <a href="#proyecto-fe" class="mt-6 text-xs font-bold text-[#163056] hover:text-[#3B5B8A]">Ver los 16 Subproyectos →</a>
         </div>
       </div>
     </div>
@@ -204,11 +204,11 @@
   <!-- SEPARADOR FOTOGRAFICO GRANDE ESTILO REVISTA -->
   <section class="py-16 bg-white">
     <div class="max-w-7xl mx-auto px-5 sm:px-8" data-aos="fade-up">
-      <div class="relative rounded-[2rem] overflow-hidden border border-blue-100 editorial-shadow">
+      <div class="relative rounded-xl overflow-hidden border border-[#D6DFEC] editorial-shadow">
         <img src="revista-complejo-azul.jpg" alt="Complejo deportivo moderno blanco y azul en Quito" class="w-full h-[300px] sm:h-[450px] object-cover">
-        <div class="absolute inset-0 bg-gradient-to-t from-[#0D1F3C]/78 via-[#0D1F3C]/12 to-transparent flex items-end p-7 sm:p-12">
+        <div class="absolute inset-0 bg-gradient-to-t from-[#0B1B34]/78 via-[#0B1B34]/12 to-transparent flex items-end p-7 sm:p-12">
           <div class="max-w-2xl text-white">
-            <span class="text-xs font-bold uppercase tracking-widest text-blue-200">Infraestructura, Educación y Deporte</span>
+            <span class="text-xs font-bold uppercase tracking-widest text-[#E2E8F0]">Infraestructura, Educación y Deporte</span>
             <h2 class="font-serif-elite text-2xl sm:text-4xl font-bold mt-2 leading-tight">Un circuito completo que acompaña a cada persona desde los primeros 1.000 días hasta el adulto mayor.</h2>
           </div>
         </div>
@@ -221,16 +221,16 @@
     <div class="max-w-7xl mx-auto px-5 sm:px-8">
       <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
         <div>
-          <span class="text-xs font-bold uppercase tracking-widest text-[#2563EB]">Proyecto Integral FÉ</span>
-          <h2 class="font-serif-elite text-3xl sm:text-4xl font-bold text-[#0D1F3C] mt-2">Los 16 Subproyectos por Ciclo de Vida</h2>
+          <span class="text-xs font-bold uppercase tracking-widest text-[#3B5B8A]">Proyecto Integral FÉ</span>
+          <h2 class="font-serif-elite text-3xl sm:text-4xl font-bold text-[#0B1B34] mt-2">Los 16 Subproyectos por Ciclo de Vida</h2>
           <p class="text-slate-600 mt-2 text-sm max-w-2xl">Filtra por modalidad para identificar proyectos elegibles al Incentivo Tributario 150%, convenios directos o esquemas mixtos.</p>
         </div>
 
         <div class="flex flex-wrap gap-2" id="subproject-filters">
-          <button data-filter="todos" class="filter-btn px-4 py-2 rounded-full text-xs font-bold bg-[#1B3B6F] text-white">Todos (16)</button>
-          <button data-filter="incentivo" class="filter-btn px-4 py-2 rounded-full text-xs font-bold bg-[#F4F6F9] text-[#0D1F3C] border border-blue-100 hover:bg-blue-50">Con Incentivo 150%</button>
-          <button data-filter="directo" class="filter-btn px-4 py-2 rounded-full text-xs font-bold bg-[#F4F6F9] text-[#0D1F3C] border border-blue-100 hover:bg-blue-50">Convenio Directo</button>
-          <button data-filter="mixto" class="filter-btn px-4 py-2 rounded-full text-xs font-bold bg-[#F4F6F9] text-[#0D1F3C] border border-blue-100 hover:bg-blue-50">Esquema Mixto</button>
+          <button data-filter="todos" class="filter-btn px-4 py-2 rounded-full text-xs font-bold bg-[#163056] text-white">Todos (16)</button>
+          <button data-filter="incentivo" class="filter-btn px-4 py-2 rounded-full text-xs font-bold bg-[#F4F6FA] text-[#0B1B34] border border-[#D6DFEC] hover:bg-[#EDF1F7]">Con Incentivo 150%</button>
+          <button data-filter="directo" class="filter-btn px-4 py-2 rounded-full text-xs font-bold bg-[#F4F6FA] text-[#0B1B34] border border-[#D6DFEC] hover:bg-[#EDF1F7]">Convenio Directo</button>
+          <button data-filter="mixto" class="filter-btn px-4 py-2 rounded-full text-xs font-bold bg-[#F4F6FA] text-[#0B1B34] border border-[#D6DFEC] hover:bg-[#EDF1F7]">Esquema Mixto</button>
         </div>
       </div>
 
@@ -238,15 +238,15 @@
         <div class="lg:col-span-8 grid sm:grid-cols-2 gap-4" id="subprojects-grid"></div>
 
         <div class="lg:col-span-4 space-y-6">
-          <div class="bg-[#F4F6F9] rounded-3xl p-6 border border-blue-100">
-            <h3 class="text-base font-bold text-[#0D1F3C] mb-1">Distribución por Etapa de Vida</h3>
+          <div class="bg-[#F4F6FA] rounded-xl p-6 border border-[#D6DFEC]">
+            <h3 class="text-base font-bold text-[#0B1B34] mb-1">Distribución por Etapa de Vida</h3>
             <p class="text-xs text-slate-500 mb-4">Cobertura equilibrada de las 5 etapas.</p>
             <canvas id="lifecycleChart" height="230"></canvas>
           </div>
 
-          <div class="bg-white rounded-3xl p-6 border border-blue-200 editorial-shadow space-y-3">
-            <div class="inline-block px-3 py-1 rounded-full bg-[#EBF2FA] text-[11px] font-bold text-[#2563EB]">Nuevo · Subproyecto 16</div>
-            <h3 class="text-lg font-bold text-[#0D1F3C]">Escuelas Deportivas FÉ</h3>
+          <div class="bg-white rounded-xl p-6 border border-[#D6DFEC] editorial-shadow space-y-3">
+            <div class="inline-block px-3 py-1 rounded-full bg-[#EDF1F7] text-[11px] font-bold text-[#3B5B8A]">Nuevo · Subproyecto 16</div>
+            <h3 class="text-lg font-bold text-[#0B1B34]">Escuelas Deportivas FÉ</h3>
             <p class="text-xs text-slate-600 leading-relaxed">Modelo barrial sostenible: la Fundación entrega la base semilla (implementos, metodología y protección NNA) y desde el mes 4 opera con Triple Motor de Sostenibilidad (40% patrocinios, 35% subsidio cruzado solidario y 25% autogestión).</p>
           </div>
         </div>
@@ -255,64 +255,64 @@
   </section>
 
   <!-- EMPRESAS + CALCULADORA INCENTIVO 150% -->
-  <section id="empresas" class="py-20 bg-[#F4F6F9] border-y border-blue-100">
+  <section id="empresas" class="py-20 bg-[#F4F6FA] border-y border-[#D6DFEC]">
     <div class="max-w-7xl mx-auto px-5 sm:px-8 mb-12" data-aos="fade-up">
-      <div class="rounded-[2rem] overflow-hidden border border-blue-100 editorial-shadow bg-white">
-        <img src="banner-alianzas.jpg?v=6" alt="Alianzas corporativas y convenios Fundación Deportiva Élite en Quito" class="w-full h-[260px] sm:h-[390px] object-cover">
+      <div class="rounded-xl overflow-hidden border border-[#D6DFEC] editorial-shadow bg-white">
+        <img src="banner-alianzas.jpg?v=10" alt="Alianzas corporativas y convenios Fundación Deportiva Élite en Quito" class="w-full h-[260px] sm:h-[390px] object-cover">
       </div>
     </div>
     <div class="max-w-7xl mx-auto px-5 sm:px-8 grid lg:grid-cols-12 gap-10 items-center">
       <div class="lg:col-span-6 space-y-5" data-aos="fade-up">
-        <span class="text-xs font-bold uppercase tracking-widest text-[#2563EB]">Alianzas Corporativas · Ecuador</span>
-        <h2 class="font-serif-elite text-3xl sm:text-4xl font-bold text-[#0D1F3C]">Tres modalidades claras de convenio</h2>
+        <span class="text-xs font-bold uppercase tracking-widest text-[#3B5B8A]">Alianzas Corporativas · Ecuador</span>
+        <h2 class="font-serif-elite text-3xl sm:text-4xl font-bold text-[#0B1B34]">Tres modalidades claras de convenio</h2>
         <p class="text-sm sm:text-base text-slate-600 leading-relaxed">Sin categorías rígidas: estructuramos acuerdos a medida con total respaldo jurídico, contabilidad NIIF y reportes de impacto.</p>
 
         <div class="space-y-3 pt-2">
-          <div class="bg-white rounded-2xl p-5 border border-blue-100">
-            <div class="font-bold text-[#1B3B6F] text-sm">1. Convenio con Incentivo Tributario (150% adicional IR)</div>
+          <div class="bg-white rounded-lg p-5 border border-[#D6DFEC]">
+            <div class="font-bold text-[#163056] text-sm">1. Convenio con Incentivo Tributario (150% adicional IR)</div>
             <p class="text-xs text-slate-600 mt-1">Para proyectos deportivos calificados en la plataforma UNIT del Ministerio del Deporte conforme a la LORTI.</p>
           </div>
-          <div class="bg-white rounded-2xl p-5 border border-blue-100">
-            <div class="font-bold text-[#1B3B6F] text-sm">2. Convenio Directo (Ejecución inmediata)</div>
+          <div class="bg-white rounded-lg p-5 border border-[#D6DFEC]">
+            <div class="font-bold text-[#163056] text-sm">2. Convenio Directo (Ejecución inmediata)</div>
             <p class="text-xs text-slate-600 mt-1">Ideal para equipamiento ágil, becas inmediatas, centros de salud, educación dual y nutrición comunitaria.</p>
           </div>
-          <div class="bg-white rounded-2xl p-5 border border-blue-100">
-            <div class="font-bold text-[#1B3B6F] text-sm">3. Convenio Mixto (Impacto Integral)</div>
+          <div class="bg-white rounded-lg p-5 border border-[#D6DFEC]">
+            <div class="font-bold text-[#163056] text-sm">3. Convenio Mixto (Impacto Integral)</div>
             <p class="text-xs text-slate-600 mt-1">Combina patrocinio deportivo calificado con apoyo directo a infraestructura social y formación técnica.</p>
           </div>
         </div>
       </div>
 
       <div class="lg:col-span-6" data-aos="fade-up" data-aos-delay="90">
-        <div class="bg-white rounded-3xl p-8 border border-blue-100 editorial-shadow space-y-6">
+        <div class="bg-white rounded-xl p-8 border border-[#D6DFEC] editorial-shadow space-y-6">
           <div>
-            <span class="text-xs font-bold uppercase tracking-wider text-[#2563EB]">Simulador referencial LORTI</span>
-            <h3 class="text-2xl font-bold text-[#0D1F3C] mt-1">Calculadora de Incentivo Tributario 150%</h3>
+            <span class="text-xs font-bold uppercase tracking-wider text-[#3B5B8A]">Simulador referencial LORTI</span>
+            <h3 class="text-2xl font-bold text-[#0B1B34] mt-1">Calculadora de Incentivo Tributario 150%</h3>
           </div>
 
           <div>
             <div class="flex justify-between text-sm mb-2">
               <span class="text-slate-600">Aporte corporativo estimado:</span>
-              <span id="calc-amount-label" class="font-extrabold text-[#1B3B6F] text-lg">$25,000 USD</span>
+              <span id="calc-amount-label" class="font-extrabold text-[#163056] text-lg">$25,000 USD</span>
             </div>
-            <input id="calc-slider" type="range" min="5000" max="200000" step="5000" value="25000" class="w-full accent-[#1B3B6F] cursor-pointer">
+            <input id="calc-slider" type="range" min="5000" max="200000" step="5000" value="25000" class="w-full accent-[#163056] cursor-pointer">
             <div class="flex justify-between text-[11px] text-slate-400 mt-1"><span>$5,000</span><span>$100,000</span><span>$200,000</span></div>
           </div>
 
           <div class="grid sm:grid-cols-2 gap-4">
-            <div class="p-4 rounded-2xl bg-[#F4F6F9] border border-blue-100">
+            <div class="p-4 rounded-lg bg-[#F4F6FA] border border-[#D6DFEC]">
               <div class="text-xs text-slate-500">Deducción total en IR (250%)</div>
-              <div id="calc-deduction" class="text-2xl font-extrabold text-[#0D1F3C] mt-1">$62,500 USD</div>
+              <div id="calc-deduction" class="text-2xl font-extrabold text-[#0B1B34] mt-1">$62,500 USD</div>
             </div>
-            <div class="p-4 rounded-2xl bg-[#EBF2FA] border border-blue-200">
-              <div class="text-xs text-[#1B3B6F] font-semibold">Ahorro fiscal estimado (25% IR)</div>
-              <div id="calc-saving" class="text-2xl font-extrabold text-[#2563EB] mt-1">$15,625 USD</div>
+            <div class="p-4 rounded-lg bg-[#EDF1F7] border border-[#D6DFEC]">
+              <div class="text-xs text-[#163056] font-semibold">Ahorro fiscal estimado (25% IR)</div>
+              <div id="calc-saving" class="text-2xl font-extrabold text-[#3B5B8A] mt-1">$15,625 USD</div>
             </div>
           </div>
 
           <p class="text-[11px] text-slate-500 leading-relaxed">Cálculo referencial informativo sujeto a calificación del proyecto en la plataforma UNIT del Ministerio del Deporte y validación de tu equipo tributario.</p>
 
-          <a href="mailto:fundaciondeportivaelite@gmail.com?subject=Solicitud%20de%20Reunion%2015%20min%20-%20Proyecto%20Integral%20FE" class="block w-full text-center py-3.5 rounded-full bg-[#1B3B6F] text-white font-bold text-sm hover:bg-[#0D1F3C] transition shadow-md">
+          <a href="mailto:fundaciondeportivaelite@gmail.com?subject=Solicitud%20de%20Reunion%2015%20min%20-%20Proyecto%20Integral%20FE" class="block w-full text-center py-3.5 rounded-full bg-[#163056] text-white font-bold text-sm hover:bg-[#0B1B34] transition shadow-md">
             Agendar reunión ejecutiva de 15 minutos
           </a>
         </div>
@@ -324,58 +324,58 @@
   <section id="publicaciones" class="py-20 bg-white">
     <div class="max-w-7xl mx-auto px-5 sm:px-8">
       <div class="max-w-2xl mb-12" data-aos="fade-up">
-        <span class="text-xs font-bold uppercase tracking-widest text-[#2563EB]">Conocimiento Abierto y Rendición</span>
-        <h2 class="font-serif-elite text-3xl sm:text-4xl font-bold text-[#0D1F3C] mt-2">Publicaciones, Revista e Investigación Técnica</h2>
+        <span class="text-xs font-bold uppercase tracking-widest text-[#3B5B8A]">Conocimiento Abierto y Rendición</span>
+        <h2 class="font-serif-elite text-3xl sm:text-4xl font-bold text-[#0B1B34] mt-2">Publicaciones, Revista e Investigación Técnica</h2>
         <p class="text-slate-600 mt-3 text-sm sm:text-base">Compartimos datos verificables, normativa actualizada y resultados de nuestros proyectos para servir al país con rigor técnico.</p>
       </div>
 
-      <div class="mb-10 rounded-[2rem] overflow-hidden border border-blue-100 editorial-shadow bg-white" data-aos="fade-up">
-        <img src="banner-publicaciones.jpg?v=6" alt="Revista Institucional y publicaciones técnicas Fundación Deportiva Élite" class="w-full h-[260px] sm:h-[380px] object-cover">
+      <div class="mb-10 rounded-xl overflow-hidden border border-[#D6DFEC] editorial-shadow bg-white" data-aos="fade-up">
+        <img src="banner-publicaciones.jpg?v=10" alt="Revista Institucional y publicaciones técnicas Fundación Deportiva Élite" class="w-full h-[260px] sm:h-[380px] object-cover">
       </div>
 
       <div class="grid md:grid-cols-3 gap-6">
-        <div class="bg-[#F4F6F9] rounded-3xl p-7 border border-blue-100 flex flex-col justify-between" data-aos="fade-up">
+        <div class="bg-[#F4F6FA] rounded-xl p-7 border border-[#D6DFEC] flex flex-col justify-between" data-aos="fade-up">
           <div>
-            <span class="inline-block px-3 py-1 rounded-full bg-white text-[#1B3B6F] text-[11px] font-bold border border-blue-100 mb-4">Edición Institucional</span>
-            <h3 class="text-lg font-bold text-[#0D1F3C]">Revista Proyecto Integral FÉ</h3>
+            <span class="inline-block px-3 py-1 rounded-full bg-white text-[#163056] text-[11px] font-bold border border-[#D6DFEC] mb-4">Edición Institucional</span>
+            <h3 class="text-lg font-bold text-[#0B1B34]">Revista Proyecto Integral FÉ</h3>
             <p class="text-xs text-slate-600 mt-2 leading-relaxed">Edición editorial completa con nuestra misión, visión, los 16 subproyectos y la hoja de ruta 2027–2030 para aliados y comunidad.</p>
           </div>
-          <a href="Revista_Institucional_Proyecto_Integral_FE_Blanco_y_Azul.pdf" target="_blank" rel="noopener" class="mt-6 inline-flex items-center gap-1 text-xs font-bold text-[#1B3B6F] hover:text-[#2563EB]">Descargar Revista PDF (Blanco y Azul) →</a>
+          <a href="Revista_Institucional_Proyecto_Integral_FE_Blanco_y_Azul.pdf" target="_blank" rel="noopener" class="mt-6 inline-flex items-center gap-1 text-xs font-bold text-[#163056] hover:text-[#3B5B8A]">Descargar Revista PDF (Blanco y Azul) →</a>
         </div>
 
-        <div class="bg-[#F4F6F9] rounded-3xl p-7 border border-blue-100 flex flex-col justify-between" data-aos="fade-up" data-aos-delay="80">
+        <div class="bg-[#F4F6FA] rounded-xl p-7 border border-[#D6DFEC] flex flex-col justify-between" data-aos="fade-up" data-aos-delay="80">
           <div>
-            <span class="inline-block px-3 py-1 rounded-full bg-white text-[#1B3B6F] text-[11px] font-bold border border-blue-100 mb-4">Ciencia Abierta · GitHub</span>
-            <h3 class="text-lg font-bold text-[#0D1F3C]">Repositorio Técnico de Estudios</h3>
+            <span class="inline-block px-3 py-1 rounded-full bg-white text-[#163056] text-[11px] font-bold border border-[#D6DFEC] mb-4">Ciencia Abierta · GitHub</span>
+            <h3 class="text-lg font-bold text-[#0B1B34]">Repositorio Técnico de Estudios</h3>
             <p class="text-xs text-slate-600 mt-2 leading-relaxed">Investigaciones abiertas sobre economía deportiva, salud en altura, gestión pública y sostenibilidad bajo estándares académicos.</p>
           </div>
-          <a href="https://github.com/fundaciondeportivaelite/elite-open-research" target="_blank" rel="noopener" class="mt-6 text-xs font-bold text-[#1B3B6F] hover:text-[#2563EB]">Visitar repositorio público →</a>
+          <a href="https://github.com/fundaciondeportivaelite/elite-open-research" target="_blank" rel="noopener" class="mt-6 text-xs font-bold text-[#163056] hover:text-[#3B5B8A]">Visitar repositorio público →</a>
         </div>
 
-        <div class="bg-[#F4F6F9] rounded-3xl p-7 border border-blue-100 flex flex-col justify-between" data-aos="fade-up" data-aos-delay="160">
+        <div class="bg-[#F4F6FA] rounded-xl p-7 border border-[#D6DFEC] flex flex-col justify-between" data-aos="fade-up" data-aos-delay="160">
           <div>
-            <span class="inline-block px-3 py-1 rounded-full bg-white text-[#1B3B6F] text-[11px] font-bold border border-blue-100 mb-4">Cumplimiento Ecuador 2026</span>
-            <h3 class="text-lg font-bold text-[#0D1F3C]">Kits Normativos y Guías SRI</h3>
+            <span class="inline-block px-3 py-1 rounded-full bg-white text-[#163056] text-[11px] font-bold border border-[#D6DFEC] mb-4">Cumplimiento Ecuador 2026</span>
+            <h3 class="text-lg font-bold text-[#0B1B34]">Kits Normativos y Guías SRI</h3>
             <p class="text-xs text-slate-600 mt-2 leading-relaxed">Herramientas prácticas sobre protección de datos de salud (SPDP-0055-R), ciberseguridad (LOFC) y retenciones tributarias vigentes.</p>
           </div>
-          <a href="tienda.html" class="mt-6 text-xs font-bold text-[#1B3B6F] hover:text-[#2563EB]">Ver guías en la Tienda →</a>
+          <a href="tienda.html" class="mt-6 text-xs font-bold text-[#163056] hover:text-[#3B5B8A]">Ver guías en la Tienda →</a>
         </div>
       </div>
     </div>
   </section>
 
   <!-- VISTA PREVIA DE TIENDA OFICIAL CON BANNER EDITORIAL BLANCO -->
-  <section class="py-20 bg-[#F4F6F9] border-t border-blue-100">
+  <section class="py-20 bg-[#F4F6FA] border-t border-[#D6DFEC]">
     <div class="max-w-7xl mx-auto px-5 sm:px-8 space-y-10">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
         <div>
-          <span class="text-xs font-bold uppercase tracking-widest text-[#2563EB]">Tienda Oficial · Factura SRI</span>
-          <h2 class="font-serif-elite text-3xl sm:text-4xl font-bold text-[#0D1F3C] mt-2">Productos con propósito real</h2>
+          <span class="text-xs font-bold uppercase tracking-widest text-[#3B5B8A]">Tienda Oficial · Factura SRI</span>
+          <h2 class="font-serif-elite text-3xl sm:text-4xl font-bold text-[#0B1B34] mt-2">Productos con propósito real</h2>
         </div>
-        <a href="tienda.html" class="text-sm font-bold text-[#1B3B6F] hover:text-[#2563EB]">Ver los 8 productos del catálogo →</a>
+        <a href="tienda.html" class="text-sm font-bold text-[#163056] hover:text-[#3B5B8A]">Ver los 8 productos del catálogo →</a>
       </div>
 
-      <div class="rounded-[2rem] overflow-hidden border border-blue-100 editorial-shadow bg-white" data-aos="fade-up">
+      <div class="rounded-xl overflow-hidden border border-[#D6DFEC] editorial-shadow bg-white" data-aos="fade-up">
         <img src="revista-catalogo-blanco.jpg" alt="Catálogo deportivo blanco y azul Fundación Deportiva Élite" class="w-full h-[260px] sm:h-[380px] object-cover">
       </div>
 
@@ -384,95 +384,95 @@
   </section>
 
   <!-- PIE EDITORIAL LIMPIO (BLANCO PURO + TRANSPARENCIA + FE) -->
-  <footer id="transparencia" class="bg-white border-t border-blue-100 py-16">
+  <footer id="transparencia" class="bg-white border-t border-[#D6DFEC] py-16">
     <div class="max-w-7xl mx-auto px-5 sm:px-8 grid md:grid-cols-3 gap-10">
       <div class="space-y-4">
         <img src="logo-azul.png" alt="Fundación Deportiva Élite" class="h-12 w-auto">
         <p class="text-xs text-slate-600 leading-relaxed">Organización sin fines de lucro constituida legalmente en Ecuador mediante Resolución Ministerial Nro. 0049-2024. RUC: 1793226045001.</p>
 
         <div class="flex flex-wrap items-center gap-2.5 pt-2">
-          <a href="https://www.instagram.com/elitefundacionec/" target="_blank" rel="noopener" aria-label="Instagram Fundación Deportiva Élite" title="Instagram @elitefundacionec" class="w-9 h-9 rounded-full bg-[#F4F6F9] border border-blue-100 text-[#1B3B6F] hover:bg-[#1B3B6F] hover:text-white transition flex items-center justify-center">
+          <a href="https://www.instagram.com/elitefundacionec/" target="_blank" rel="noopener" aria-label="Instagram Fundación Deportiva Élite" title="Instagram @elitefundacionec" class="w-9 h-9 rounded-full bg-[#F4F6FA] border border-[#D6DFEC] text-[#163056] hover:bg-[#163056] hover:text-white transition flex items-center justify-center">
             <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
           </a>
-          <a href="https://www.tiktok.com/@elitefundacionec" target="_blank" rel="noopener" aria-label="TikTok Fundación Deportiva Élite" title="TikTok @elitefundacionec" class="w-9 h-9 rounded-full bg-[#F4F6F9] border border-blue-100 text-[#1B3B6F] hover:bg-[#1B3B6F] hover:text-white transition flex items-center justify-center">
+          <a href="https://www.tiktok.com/@elitefundacionec" target="_blank" rel="noopener" aria-label="TikTok Fundación Deportiva Élite" title="TikTok @elitefundacionec" class="w-9 h-9 rounded-full bg-[#F4F6FA] border border-[#D6DFEC] text-[#163056] hover:bg-[#163056] hover:text-white transition flex items-center justify-center">
             <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
           </a>
-          <a href="https://www.facebook.com/elitefundacionec" target="_blank" rel="noopener" aria-label="Facebook Fundación Deportiva Élite" title="Facebook @elitefundacionec" class="w-9 h-9 rounded-full bg-[#F4F6F9] border border-blue-100 text-[#1B3B6F] hover:bg-[#1B3B6F] hover:text-white transition flex items-center justify-center">
+          <a href="https://www.facebook.com/elitefundacionec" target="_blank" rel="noopener" aria-label="Facebook Fundación Deportiva Élite" title="Facebook @elitefundacionec" class="w-9 h-9 rounded-full bg-[#F4F6FA] border border-[#D6DFEC] text-[#163056] hover:bg-[#163056] hover:text-white transition flex items-center justify-center">
             <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z"/></svg>
           </a>
-          <a href="https://www.youtube.com/@elitefundacionec" target="_blank" rel="noopener" aria-label="YouTube Fundación Deportiva Élite" title="YouTube @elitefundacionec" class="w-9 h-9 rounded-full bg-[#F4F6F9] border border-blue-100 text-[#1B3B6F] hover:bg-[#1B3B6F] hover:text-white transition flex items-center justify-center">
+          <a href="https://www.youtube.com/@elitefundacionec" target="_blank" rel="noopener" aria-label="YouTube Fundación Deportiva Élite" title="YouTube @elitefundacionec" class="w-9 h-9 rounded-full bg-[#F4F6FA] border border-[#D6DFEC] text-[#163056] hover:bg-[#163056] hover:text-white transition flex items-center justify-center">
             <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
           </a>
-          <a href="https://github.com/fundaciondeportivaelite" target="_blank" rel="noopener" aria-label="GitHub Fundación Deportiva Élite" title="GitHub fundaciondeportivaelite" class="w-9 h-9 rounded-full bg-[#F4F6F9] border border-blue-100 text-[#1B3B6F] hover:bg-[#1B3B6F] hover:text-white transition flex items-center justify-center">
+          <a href="https://github.com/fundaciondeportivaelite" target="_blank" rel="noopener" aria-label="GitHub Fundación Deportiva Élite" title="GitHub fundaciondeportivaelite" class="w-9 h-9 rounded-full bg-[#F4F6FA] border border-[#D6DFEC] text-[#163056] hover:bg-[#163056] hover:text-white transition flex items-center justify-center">
             <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
           </a>
         </div>
       </div>
 
       <div class="space-y-2 text-xs text-slate-600">
-        <div class="text-sm font-bold text-[#0D1F3C] mb-2">Transparencia y Cumplimiento</div>
+        <div class="text-sm font-bold text-[#0B1B34] mb-2">Transparencia y Cumplimiento</div>
         <div>• Contabilidad NIIF y facturación electrónica SRI</div>
         <div>• Protección de datos personales (LOPDP / SPDP-0055-R)</div>
         <div>• Ciberseguridad defensiva (LOFC Ecuador 2026)</div>
-        <div>• Contacto oficial: <a href="mailto:fundaciondeportivaelite@gmail.com" class="text-[#1B3B6F] font-semibold hover:text-[#2563EB] underline">fundaciondeportivaelite@gmail.com</a></div>
+        <div>• Contacto oficial: <a href="mailto:fundaciondeportivaelite@gmail.com" class="text-[#163056] font-semibold hover:text-[#3B5B8A] underline">fundaciondeportivaelite@gmail.com</a></div>
       </div>
 
       <div class="space-y-2 text-xs text-slate-600">
-        <div class="text-sm font-bold text-[#0D1F3C] mb-2">Nuestro Fundamento</div>
+        <div class="text-sm font-bold text-[#0B1B34] mb-2">Nuestro Fundamento</div>
         <p class="italic text-slate-700 leading-relaxed">«Porque de tal manera amó Dios al mundo, que ha dado a su Hijo unigénito, para que todo aquel que en él cree, no se pierda, mas tenga vida eterna.» — Juan 3:16</p>
-        <div class="pt-3 text-sm font-extrabold text-[#1B3B6F]">Fé y Deporte. · Quito, Ecuador</div>
+        <div class="pt-3 text-sm font-extrabold text-[#163056]">Fé y Deporte. · Quito, Ecuador</div>
       </div>
     </div>
   </footer>
 
   
 <!-- CARRITO DE COMPRAS LUMINOSO (BLANCO Y AZUL) -->
-<div id="cart-backdrop" onclick="closeCartDrawer()" class="hidden fixed inset-0 bg-[#0D1F3C]/40 backdrop-blur-sm z-40"></div>
-<aside id="cart-drawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-white border-l border-blue-100 shadow-2xl z-50 transform translate-x-full transition-transform duration-300 flex flex-col">
-  <div class="flex items-center justify-between px-6 py-5 border-b border-blue-100 bg-[#F4F6F9]">
+<div id="cart-backdrop" onclick="closeCartDrawer()" class="hidden fixed inset-0 bg-[#0B1B34]/40 backdrop-blur-sm z-40"></div>
+<aside id="cart-drawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-white border-l border-[#D6DFEC] shadow-2xl z-50 transform translate-x-full transition-transform duration-300 flex flex-col">
+  <div class="flex items-center justify-between px-6 py-5 border-b border-[#D6DFEC] bg-[#F4F6FA]">
     <div>
-      <h3 class="text-lg font-bold text-[#0D1F3C]">Tu Carrito Oficial</h3>
+      <h3 class="text-lg font-bold text-[#0B1B34]">Tu Carrito Oficial</h3>
       <p class="text-xs text-slate-500">Facturación electrónica SRI · Ecuador</p>
     </div>
-    <button onclick="closeCartDrawer()" class="w-9 h-9 rounded-full bg-white border border-blue-100 hover:bg-blue-50 text-[#0D1F3C] font-bold" aria-label="Cerrar carrito">✕</button>
+    <button onclick="closeCartDrawer()" class="w-9 h-9 rounded-full bg-white border border-[#D6DFEC] hover:bg-[#EDF1F7] text-[#0B1B34] font-bold" aria-label="Cerrar carrito">✕</button>
   </div>
 
   <div class="flex-1 overflow-y-auto p-6 space-y-4">
     <div id="cart-empty-state" class="text-center py-14">
-      <p class="text-[#0D1F3C] font-bold mb-2">Tu carrito está vacío</p>
+      <p class="text-[#0B1B34] font-bold mb-2">Tu carrito está vacío</p>
       <p class="text-xs text-slate-500 mb-6">Cada compra respalda directamente los 16 subproyectos del Proyecto Integral FÉ.</p>
-      <a href="tienda.html" class="inline-block px-6 py-3 rounded-full bg-[#1B3B6F] text-white font-semibold text-sm hover:bg-[#0D1F3C] transition">Explorar Tienda Oficial</a>
+      <a href="tienda.html" class="inline-block px-6 py-3 rounded-full bg-[#163056] text-white font-semibold text-sm hover:bg-[#0B1B34] transition">Explorar Tienda Oficial</a>
     </div>
 
     <div id="cart-items-list" class="space-y-3"></div>
 
-    <div id="cart-checkout-area" class="hidden pt-4 border-t border-blue-100 space-y-4">
-      <div class="flex items-center justify-between text-base font-bold text-[#0D1F3C]">
+    <div id="cart-checkout-area" class="hidden pt-4 border-t border-[#D6DFEC] space-y-4">
+      <div class="flex items-center justify-between text-base font-bold text-[#0B1B34]">
         <span>Total a pagar</span>
-        <span id="cart-total-value" class="text-[#2563EB] text-xl font-extrabold">$0.00 USD</span>
+        <span id="cart-total-value" class="text-[#3B5B8A] text-xl font-extrabold">$0.00 USD</span>
       </div>
 
-      <div class="space-y-2.5 bg-[#F4F6F9] p-4 rounded-2xl border border-blue-100">
-        <p class="text-xs font-bold uppercase tracking-wider text-[#1B3B6F]">Datos para tu Factura SRI</p>
-        <input id="buyer-name" type="text" placeholder="Nombre completo o Razón Social" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-blue-100 text-sm text-[#0D1F3C] placeholder-slate-400 focus:outline-none focus:border-[#2563EB]">
+      <div class="space-y-2.5 bg-[#F4F6FA] p-4 rounded-lg border border-[#D6DFEC]">
+        <p class="text-xs font-bold uppercase tracking-wider text-[#163056]">Datos para tu Factura SRI</p>
+        <input id="buyer-name" type="text" placeholder="Nombre completo o Razón Social" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[#D6DFEC] text-sm text-[#0B1B34] placeholder-slate-400 focus:outline-none focus:border-[#3B5B8A]">
         <div class="grid grid-cols-2 gap-2">
-          <input id="buyer-ruc" type="text" placeholder="Cédula o RUC" class="px-3.5 py-2.5 rounded-xl bg-white border border-blue-100 text-sm text-[#0D1F3C] placeholder-slate-400 focus:outline-none focus:border-[#2563EB]">
-          <input id="buyer-email" type="email" placeholder="Correo electrónico" class="px-3.5 py-2.5 rounded-xl bg-white border border-blue-100 text-sm text-[#0D1F3C] placeholder-slate-400 focus:outline-none focus:border-[#2563EB]">
+          <input id="buyer-ruc" type="text" placeholder="Cédula o RUC" class="px-3.5 py-2.5 rounded-xl bg-white border border-[#D6DFEC] text-sm text-[#0B1B34] placeholder-slate-400 focus:outline-none focus:border-[#3B5B8A]">
+          <input id="buyer-email" type="email" placeholder="Correo electrónico" class="px-3.5 py-2.5 rounded-xl bg-white border border-[#D6DFEC] text-sm text-[#0B1B34] placeholder-slate-400 focus:outline-none focus:border-[#3B5B8A]">
         </div>
         <label class="flex items-start gap-2 text-xs text-slate-600 cursor-pointer pt-1">
-          <input id="lopdp-consent" type="checkbox" checked class="mt-0.5 accent-[#1B3B6F]">
+          <input id="lopdp-consent" type="checkbox" checked class="mt-0.5 accent-[#163056]">
           <span>Autorizo el uso de estos datos exclusivamente para facturación SRI y entrega de mi pedido (LOPDP Ecuador).</span>
         </label>
       </div>
 
       <div class="space-y-2.5">
-        <button onclick="submitCheckout('payphone')" class="w-full py-3.5 px-4 rounded-full bg-[#1B3B6F] hover:bg-[#0D1F3C] text-white font-bold text-sm transition shadow-md">
+        <button onclick="submitCheckout('payphone')" class="w-full py-3.5 px-4 rounded-full bg-[#163056] hover:bg-[#0B1B34] text-white font-bold text-sm transition shadow-md">
           Pagar con Tarjeta (PayPhone · Diferidos 3–12m)
         </button>
-        <button onclick="submitCheckout('transferencia')" class="w-full py-3 px-4 rounded-full bg-[#EBF2FA] hover:bg-blue-100 text-[#0D1F3C] font-semibold text-sm transition">
+        <button onclick="submitCheckout('transferencia')" class="w-full py-3 px-4 rounded-full bg-[#EDF1F7] hover:bg-blue-100 text-[#0B1B34] font-semibold text-sm transition">
           Transferencia Bancaria Directa (0% comisión)
         </button>
-        <button onclick="submitCheckout('whatsapp')" class="w-full py-3 px-4 rounded-full bg-white hover:bg-[#F4F6F9] text-[#1B3B6F] border border-blue-200 font-semibold text-sm transition">
+        <button onclick="submitCheckout('whatsapp')" class="w-full py-3 px-4 rounded-full bg-white hover:bg-[#F4F6FA] text-[#163056] border border-[#D6DFEC] font-semibold text-sm transition">
           Confirmar Pedido por WhatsApp Oficial
         </button>
       </div>
@@ -486,8 +486,8 @@
 
 
   <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
-  <script src="payphone-config.js?v=7"></script>
-  <script src="cart.js?v=7"></script>
+  <script src="payphone-config.js?v=10"></script>
+  <script src="cart.js?v=10"></script>
   <script>
     if (typeof AOS !== "undefined") AOS.init({ duration: 650, once: true });
 
@@ -502,28 +502,28 @@
       const ctas = document.getElementById("hero-ctas");
 
       if (mode === "empresas") {
-        topE.className = "text-[#1B3B6F] border-b-2 border-[#1B3B6F] h-9 flex items-center";
-        topP.className = "text-slate-500 hover:text-[#1B3B6F] h-9 flex items-center";
-        pillE.className = "px-5 py-1.5 rounded-full text-xs font-bold bg-[#1B3B6F] text-white transition";
-        pillP.className = "px-5 py-1.5 rounded-full text-xs font-bold text-slate-600 hover:text-[#1B3B6F] transition";
-        title.innerHTML = 'Alianzas con <span class="text-[#2563EB]">impacto medible</span> y hasta 150% de deducción adicional.';
-        sub.innerHTML = 'Participa en el <strong class="text-[#0D1F3C]">Proyecto Integral FÉ (2027–2030)</strong> mediante convenios con Incentivo Tributario UNIT, convenios directos o esquemas mixtos con total transparencia NIIF.';
+        topE.className = "text-[#163056] border-b-2 border-[#163056] h-9 flex items-center";
+        topP.className = "text-slate-500 hover:text-[#163056] h-9 flex items-center";
+        pillE.className = "px-5 py-1.5 rounded-full text-xs font-bold bg-[#163056] text-white transition";
+        pillP.className = "px-5 py-1.5 rounded-full text-xs font-bold text-slate-600 hover:text-[#163056] transition";
+        title.innerHTML = 'Alianzas con <span class="text-[#3B5B8A]">impacto medible</span> y hasta 150% de deducción adicional.';
+        sub.innerHTML = 'Participa en el <strong class="text-[#0B1B34]">Proyecto Integral FÉ (2027–2030)</strong> mediante convenios con Incentivo Tributario UNIT, convenios directos o esquemas mixtos con total transparencia NIIF.';
         ctas.innerHTML = `
-          <a href="#empresas" class="px-7 py-3.5 rounded-full bg-[#1B3B6F] text-white font-semibold text-sm hover:bg-[#0D1F3C] transition shadow-md">Calcular Incentivo 150% IR</a>
-          <a href="#publicaciones" class="px-7 py-3.5 rounded-full bg-white border border-blue-200 text-[#0D1F3C] font-semibold text-sm hover:bg-[#F4F6F9] transition">Ver Revista y Transparencia</a>
-          <a href="tienda.html" class="px-7 py-3.5 rounded-full bg-[#EBF2FA] text-[#1B3B6F] font-semibold text-sm hover:bg-blue-100 transition">Kits Normativos B2B</a>
+          <a href="#empresas" class="px-7 py-3.5 rounded-full bg-[#163056] text-white font-semibold text-sm hover:bg-[#0B1B34] transition shadow-md">Calcular Incentivo 150% IR</a>
+          <a href="#publicaciones" class="px-7 py-3.5 rounded-full bg-white border border-[#D6DFEC] text-[#0B1B34] font-semibold text-sm hover:bg-[#F4F6FA] transition">Ver Revista y Transparencia</a>
+          <a href="tienda.html" class="px-7 py-3.5 rounded-full bg-[#EDF1F7] text-[#163056] font-semibold text-sm hover:bg-blue-100 transition">Kits Normativos B2B</a>
         `;
       } else {
-        topP.className = "text-[#1B3B6F] border-b-2 border-[#1B3B6F] h-9 flex items-center";
-        topE.className = "text-slate-500 hover:text-[#1B3B6F] h-9 flex items-center";
-        pillP.className = "px-5 py-1.5 rounded-full text-xs font-bold bg-[#1B3B6F] text-white transition";
-        pillE.className = "px-5 py-1.5 rounded-full text-xs font-bold text-slate-600 hover:text-[#1B3B6F] transition";
-        title.innerHTML = 'Deporte, salud y <span class="text-[#2563EB]">esperanza activa</span> para cada etapa de la vida.';
-        sub.innerHTML = 'Impulsamos el <strong class="text-[#0D1F3C]">Proyecto Integral FÉ (2027–2030)</strong>: 16 subproyectos en Quito que unen deporte formativo, salud preventiva, formación técnica y comunidad con transparencia verificable.';
+        topP.className = "text-[#163056] border-b-2 border-[#163056] h-9 flex items-center";
+        topE.className = "text-slate-500 hover:text-[#163056] h-9 flex items-center";
+        pillP.className = "px-5 py-1.5 rounded-full text-xs font-bold bg-[#163056] text-white transition";
+        pillE.className = "px-5 py-1.5 rounded-full text-xs font-bold text-slate-600 hover:text-[#163056] transition";
+        title.innerHTML = 'Deporte, salud y <span class="text-[#3B5B8A]">esperanza activa</span> para cada etapa de la vida.';
+        sub.innerHTML = 'Impulsamos el <strong class="text-[#0B1B34]">Proyecto Integral FÉ (2027–2030)</strong>: 16 subproyectos en Quito que unen deporte formativo, salud preventiva, formación técnica y comunidad con transparencia verificable.';
         ctas.innerHTML = `
-          <a href="#proyecto-fe" class="px-7 py-3.5 rounded-full bg-[#1B3B6F] text-white font-semibold text-sm hover:bg-[#0D1F3C] transition shadow-md">Explorar los 16 Subproyectos</a>
-          <a href="tienda.html" class="px-7 py-3.5 rounded-full bg-white border border-blue-200 text-[#0D1F3C] font-semibold text-sm hover:bg-[#F4F6F9] transition">Ir a la Tienda Oficial</a>
-          <a href="#master-club" class="px-7 py-3.5 rounded-full bg-[#EBF2FA] text-[#1B3B6F] font-semibold text-sm hover:bg-blue-100 transition">Descubrir Master Club Élite</a>
+          <a href="#proyecto-fe" class="px-7 py-3.5 rounded-full bg-[#163056] text-white font-semibold text-sm hover:bg-[#0B1B34] transition shadow-md">Explorar los 16 Subproyectos</a>
+          <a href="tienda.html" class="px-7 py-3.5 rounded-full bg-white border border-[#D6DFEC] text-[#0B1B34] font-semibold text-sm hover:bg-[#F4F6FA] transition">Ir a la Tienda Oficial</a>
+          <a href="#master-club" class="px-7 py-3.5 rounded-full bg-[#EDF1F7] text-[#163056] font-semibold text-sm hover:bg-blue-100 transition">Descubrir Master Club Élite</a>
         `;
       }
     }
@@ -603,23 +603,23 @@
     ];
 
     function badgeMod(mod) {
-      if (mod === "incentivo") return '<span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-[#1B3B6F] text-white">Incentivo 150%</span>';
-      if (mod === "directo") return '<span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-[#EBF2FA] text-[#1B3B6F] border border-blue-200">Convenio Directo</span>';
-      return '<span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-blue-100 text-[#2563EB]">Mixto</span>';
+      if (mod === "incentivo") return '<span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-[#163056] text-white">Incentivo 150%</span>';
+      if (mod === "directo") return '<span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-[#EDF1F7] text-[#163056] border border-[#D6DFEC]">Convenio Directo</span>';
+      return '<span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-blue-100 text-[#3B5B8A]">Mixto</span>';
     }
 
     function renderSubprojects(filter) {
       const grid = document.getElementById("subprojects-grid");
       const items = filter === "todos" ? SUBPROJECTS : SUBPROJECTS.filter(s => s.mod === filter);
       grid.innerHTML = items.map(s => `
-        <div class="bg-[#F4F6F9] rounded-2xl p-5 border border-blue-100 hover:border-[#2563EB] hover:bg-white transition">
+        <div class="bg-[#F4F6FA] rounded-lg p-5 border border-[#D6DFEC] hover:border-[#3B5B8A] hover:bg-white transition">
           <div class="flex items-center justify-between gap-2 mb-2">
-            <span class="text-xs font-extrabold text-[#2563EB]">#${String(s.n).padStart(2, '0')} · ${s.etapa}</span>
+            <span class="text-xs font-extrabold text-[#3B5B8A]">#${String(s.n).padStart(2, '0')} · ${s.etapa}</span>
             ${badgeMod(s.mod)}
           </div>
-          <h4 class="text-sm font-bold text-[#0D1F3C]">${s.nombre}</h4>
+          <h4 class="text-sm font-bold text-[#0B1B34]">${s.nombre}</h4>
           <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">${s.desc}</p>
-          <a href="mailto:fundaciondeportivaelite@gmail.com?subject=${encodeURIComponent('Apoyar Subproyecto #' + String(s.n).padStart(2, '0') + ' - ' + s.nombre)}" class="inline-flex items-center gap-1 mt-3 text-[11px] font-bold text-[#1B3B6F] hover:text-[#2563EB] transition">Apoyar este subproyecto →</a>
+          <a href="mailto:fundaciondeportivaelite@gmail.com?subject=${encodeURIComponent('Apoyar Subproyecto #' + String(s.n).padStart(2, '0') + ' - ' + s.nombre)}" class="inline-flex items-center gap-1 mt-3 text-[11px] font-bold text-[#163056] hover:text-[#3B5B8A] transition">Apoyar este subproyecto →</a>
         </div>
       `).join("");
     }
@@ -627,9 +627,9 @@
     document.querySelectorAll(".filter-btn").forEach(btn => {
       btn.addEventListener("click", () => {
         document.querySelectorAll(".filter-btn").forEach(b => {
-          b.className = "filter-btn px-4 py-2 rounded-full text-xs font-bold bg-[#F4F6F9] text-[#0D1F3C] border border-blue-100 hover:bg-blue-50";
+          b.className = "filter-btn px-4 py-2 rounded-full text-xs font-bold bg-[#F4F6FA] text-[#0B1B34] border border-[#D6DFEC] hover:bg-[#EDF1F7]";
         });
-        btn.className = "filter-btn px-4 py-2 rounded-full text-xs font-bold bg-[#1B3B6F] text-white";
+        btn.className = "filter-btn px-4 py-2 rounded-full text-xs font-bold bg-[#163056] text-white";
         renderSubprojects(btn.dataset.filter);
       });
     });
@@ -640,7 +640,7 @@
         type: "doughnut",
         data: {
           labels: ["Primeros 1.000 Días", "Niñez y Adolescencia", "Juventud y Oficio", "Adultez Activa", "Adulto Mayor"],
-          datasets: [{ data: [2, 5, 4, 3, 2], backgroundColor: ["#0D1F3C", "#1B3B6F", "#2563EB", "#60A5FA", "#BFDBFE"], borderColor: "#FFFFFF", borderWidth: 3 }]
+          datasets: [{ data: [2, 5, 4, 3, 2], backgroundColor: ["#0B1B34", "#163056", "#3B5B8A", "#6482AD", "#BFDBFE"], borderColor: "#FFFFFF", borderWidth: 3 }]
         },
         options: { plugins: { legend: { position: "bottom", labels: { color: "#334155", font: { size: 11 } } } } }
       });
@@ -661,20 +661,20 @@
     const featured = document.getElementById("featured-store-grid");
     if (featured && window.ELITE_PRODUCTS) {
       featured.innerHTML = window.ELITE_PRODUCTS.slice(0, 4).map(p => `
-        <div class="bg-white rounded-3xl overflow-hidden border border-blue-100 editorial-shadow flex flex-col justify-between group">
+        <div class="bg-white rounded-xl overflow-hidden border border-[#D6DFEC] editorial-shadow flex flex-col justify-between group">
           <div>
-            <div class="relative h-52 overflow-hidden bg-[#F4F6F9]">
+            <div class="relative h-52 overflow-hidden bg-[#F4F6FA]">
               <img src="${p.imagen}" alt="${p.nombre}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-white/95 text-[#1B3B6F] text-[10px] font-bold shadow-sm">${p.etiqueta}</span>
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-white/95 text-[#163056] text-[10px] font-bold shadow-sm">${p.etiqueta}</span>
             </div>
             <div class="p-5">
-              <h3 class="text-sm font-bold text-[#0D1F3C] leading-snug">${p.nombre}</h3>
+              <h3 class="text-sm font-bold text-[#0B1B34] leading-snug">${p.nombre}</h3>
               <p class="text-xs text-slate-600 mt-2 line-clamp-2">${p.resumen}</p>
             </div>
           </div>
           <div class="px-5 pb-5 flex items-center justify-between">
-            <span class="text-lg font-extrabold text-[#1B3B6F]">$${p.precio.toFixed(2)}</span>
-            <button onclick="addToCart('${p.id}')" class="px-4 py-2 rounded-full bg-[#1B3B6F] text-white text-xs font-bold hover:bg-[#0D1F3C] transition">+ Carrito</button>
+            <span class="text-lg font-extrabold text-[#163056]">$${p.precio.toFixed(2)}</span>
+            <button onclick="addToCart('${p.id}')" class="px-4 py-2 rounded-full bg-[#163056] text-white text-xs font-bold hover:bg-[#0B1B34] transition">+ Carrito</button>
           </div>
         </div>
       `).join("");
