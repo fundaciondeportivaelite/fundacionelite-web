@@ -6,7 +6,7 @@ window.ELITE_CONFIG = {
   ruc: "1793226045001",
   correoOficial: "presidencia@fundacionelite.org",
   whatsappNumero: "593999999999", // Reemplazar al activar el chip oficial
-  googleSheetsWebhookUrl: "",     // <-- PEGA AQUI TU URL DE APPS SCRIPT PARA GUARDAR PEDIDOS 24/7
+  googleSheetsWebhookUrl: "https://script.google.com/macros/s/AKfycbxKWQrrqCVdiHzb6qBJl2g0IQCUNMBhrVeOp38YNaOw0KscBs1laXhPE3v3xNHtfBje/exec",
   banco: {
     titular: "FUNDACIÓN DEPORTIVA ÉLITE",
     entidad: "Cuenta Institucional Fundación Deportiva Élite",
