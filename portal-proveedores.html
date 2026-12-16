@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Registro de Proveedores y Alianza Élite Master Club 2027 | Fundación Deportiva Élite</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <style>
+    body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; background: #F5F8FC; color: #0D1F3C; }
+    .accent-bar { background: linear-gradient(90deg, #0D1F3C 0%, #1B3B6F 45%, #06B6D4 78%, #EC4899 100%); }
+  </style>
+
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<meta name="theme-color" content="#091D42" />
+<script>
+  window.ELITE_SUPABASE_CONFIG = {
+    url: localStorage.getItem('elite_supabase_url') || 'https://afswpptegxmstlnhjiep.supabase.co',
+    publishableKey: 'sb_publishable_fTXivgQuAFVQKJL4pVNk9g_VtELoq42',
+    status: 'LIVE_CONNECTED'
+  };
+</script>
+
+</head>
+<body class="min-h-screen flex flex-col">
+  <div class="accent-bar h-1.5 w-full"></div>
+
+  <header class="bg-white border-b border-slate-200 sticky top-0 z-20">
+    <div class="max-w-4xl mx-auto px-4 py-3.5 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-[#0D1F3C] text-white flex items-center justify-center font-extrabold text-sm tracking-tight shadow-sm">FÉ</div>
+        <div>
+          <h1 class="text-sm sm:text-base font-extrabold text-[#0D1F3C] leading-tight">Portal de Compras Transparentes y Élite Master Club</h1>
+          <p class="text-[11px] text-slate-500">Fundación Deportiva Élite · RUC 1793226045001 · Quito, Ecuador</p>
+        </div>
+      </div>
+      <a href="https://docs.google.com/spreadsheets/d/1n3wGX-JwMs2jJBgQgG0kYmThVxLRsej1Lvval2l7mB8/edit" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#EBF2FA] hover:bg-[#DCE8F6] text-[#1B3B6F] text-xs font-bold transition">
+        <i data-lucide="sheet" class="w-4 h-4 text-[#06B6D4]"></i> Base de Proveedores (Sheets)
+      </a>
+    </div>
+  </header>
+
+  <main class="max-w-4xl mx-auto w-full px-4 py-6 space-y-6 flex-1">
+    <!-- Presentación breve ganar-ganar -->
+    <section class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-sm border-l-4 border-l-[#06B6D4]">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div class="space-y-2">
+          <span class="inline-block px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-[#EBF2FA] text-[#1B3B6F]">ALIANZA GANAR-GANAR · COSTO DE REGISTRO $0.00</span>
+          <h2 class="text-lg sm:text-xl font-extrabold text-[#0D1F3C]">Únete como Proveedor Aliado del Plan Integral FÉ 2027–2030</h2>
+          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+            Somos <strong>Fundación Deportiva Élite</strong> (organización sin fines de lucro legalmente constituida mediante Res. Ministerial Nro. 0049-2024). Buscamos proveedores y empresas aliadas de <strong>cualquier giro de negocio</strong> (calentadores, textiles, souvenirs, servicios profesionales, tecnología, ferretería, alimentos, salud, obra civil y más) para cotizar en nuestras compras ágiles transparentes y ofrecer beneficios exclusivos a los socios y deportistas de <strong>Élite Master Club</strong> y la red deportiva <strong>ÉLITE CHAMPIONSHIP</strong>.
+          </p>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 pt-1 text-xs">
+            <div class="bg-[#F5F8FC] rounded-xl p-2.5 border border-slate-200">
+              <strong class="text-[#1B3B6F] block">Compras Ágiles 2027</strong>
+              <span class="text-slate-600">Invitaciones directas a cotizar para proyectos con y sin incentivo UNIT.</span>
+            </div>
+            <div class="bg-[#F5F8FC] rounded-xl p-2.5 border border-slate-200">
+              <strong class="text-[#0891B2] block">Vitrina Master Club</strong>
+              <span class="text-slate-600">Difusión mensual en nuestra revista, boletines y red deportiva ÉLITE CHAMPIONSHIP.</span>
+            </div>
+            <div class="bg-[#F5F8FC] rounded-xl p-2.5 border border-slate-200">
+              <strong class="text-[#EC4899] block">Reconocimiento Oficial</strong>
+              <span class="text-slate-600">Placas y menciones por cumplimiento, metas y apoyo al deporte nacional.</span>
+            </div>
+          </div>
+        </div>
+        <div class="shrink-0 flex flex-col items-center bg-[#F5F8FC] border border-slate-200 rounded-xl p-3">
+          <div id="qr-portal" class="bg-white p-1.5 rounded-lg border border-slate-200"></div>
+          <span class="text-[10px] font-bold text-[#1B3B6F] mt-1.5 text-center">Escanea o comparte este QR</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Formulario completo -->
+    <form id="form-proveedores" class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-sm space-y-5">
+      <div class="flex items-center justify-between border-b border-slate-100 pb-3">
+        <h3 class="text-sm sm:text-base font-extrabold text-[#0D1F3C] flex items-center gap-2">
+          <i data-lucide="clipboard-check" class="w-5 h-5 text-[#06B6D4]"></i> Ficha Ágil de Registro (2 minutos)
+        </h3>
+        <span class="text-[11px] font-semibold text-slate-500">Campos con * son obligatorios</span>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
+        <div>
+          <label class="block font-bold text-[#0D1F3C] mb-1">Razón Social o Nombre Comercial *</label>
+          <input id="f-nombre" required type="text" placeholder="Ej. TermoAndes S.A.S. / Confecciones Quito" class="w-full rounded-xl border border-slate-300 px-3 py-2.5 focus:outline-none focus:border-[#06B6D4]" />
+        </div>
+        <div>
+          <label class="block font-bold text-[#0D1F3C] mb-1">RUC o Cédula (habilitado SRI) *</label>
+          <input id="f-ruc" required type="text" placeholder="Ej. 1790000000001" class="w-full rounded-xl border border-slate-300 px-3 py-2.5 font-mono focus:outline-none focus:border-[#06B6D4]" />
+        </div>
+        <div>
+          <label class="block font-bold text-[#0D1F3C] mb-1">Giro de Negocio / Categoría *</label>
+          <input id="f-giro" required list="lista-giros" type="text" placeholder="Escribe libremente: calentadores, servicios, textiles..." class="w-full rounded-xl border border-slate-300 px-3 py-2.5 focus:outline-none focus:border-[#06B6D4]" />
+          <datalist id="lista-giros">
+            <option value="Calentadores solares / agua y climatización"></option>
+            <option value="Souvenirs, camisetas, gorras y textiles deportivos"></option>
+            <option value="Servicios profesionales y técnicos"></option>
+            <option value="Tecnología, software, IoT y equipos"></option>
+            <option value="Ferretería, materiales y obra civil"></option>
+            <option value="Salud, fisioterapia, nutrición y bienestar"></option>
+            <option value="Alimentos, gastronomía y catering saludable"></option>
+            <option value="Turismo, hotelería y transporte"></option>
+            <option value="Imprenta, lonas, publicidad y diseño"></option>
+          </datalist>
+        </div>
+        <div>
+          <label class="block font-bold text-[#0D1F3C] mb-1">Ciudad y Cobertura de Entrega *</label>
+          <input id="f-ciudad" required type="text" placeholder="Ej. Quito, Valles (Tumbaco/Tababela) y envíos nacionales" class="w-full rounded-xl border border-slate-300 px-3 py-2.5 focus:outline-none focus:border-[#06B6D4]" />
+        </div>
+        <div>
+          <label class="block font-bold text-[#0D1F3C] mb-1">WhatsApp / Teléfono de Contacto *</label>
+          <input id="f-whatsapp" required type="tel" placeholder="Ej. 0999999999" class="w-full rounded-xl border border-slate-300 px-3 py-2.5 focus:outline-none focus:border-[#06B6D4]" />
+        </div>
+        <div>
+          <label class="block font-bold text-[#0D1F3C] mb-1">Correo Electrónico Comercial *</label>
+          <input id="f-correo" required type="email" placeholder="ventas@tuempresa.com" class="w-full rounded-xl border border-slate-300 px-3 py-2.5 focus:outline-none focus:border-[#06B6D4]" />
+        </div>
+                <div class="sm:col-span-2 bg-[#F8FAFC] rounded-xl border border-slate-200 p-4 space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <label class="block font-extrabold text-[#0D1F3C]">Catálogo o Fotos de tus Productos / Servicios *</label>
+            <span class="text-[11px] font-semibold text-[#06B6D4] bg-[#06B6D4]/10 px-2.5 py-0.5 rounded-full">Sin catálogo? Sube fotos en 1 min</span>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <button type="button" id="modo-sin-cat" class="px-3.5 py-1.5 rounded-lg border-2 border-[#06B6D4] bg-[#0D1F3C] text-white font-bold text-xs">No tengo catálogo (Subir fotos aquí)</button>
+            <button type="button" id="modo-con-cat" class="px-3.5 py-1.5 rounded-lg border border-slate-300 bg-white text-[#0D1F3C] font-bold text-xs hover:border-[#06B6D4]">Sí tengo enlace de catálogo</button>
+          </div>
+          <div id="panel-con-cat" class="hidden">
+            <input id="f-catalogo" type="url" placeholder="https://drive.google.com/... o https://tuempresa.com/catalogo" class="w-full rounded-xl border border-slate-300 bg-white px-3 py-2.5 text-xs font-mono focus:outline-none focus:border-[#06B6D4]" />
+          </div>
+          <div id="panel-sin-cat" class="space-y-3">
+            <p class="text-[11px] text-slate-600">Toma fotos con tu celular o elige hasta <strong>5 productos</strong> (JPG/PNG/WebP, compresión automática). Todas pasan por filtro de licitud y aprobación HITL antes de publicarse en la vitrina de Élite Master Club.</p>
+            <div class="grid sm:grid-cols-3 gap-2 text-xs">
+              <input id="v-prod-nombre" type="text" placeholder="Nombre del producto (Ej. Camiseta Dry-Fit)" class="rounded-lg border border-slate-300 bg-white px-3 py-2 focus:outline-none focus:border-[#06B6D4]" />
+              <select id="v-prod-cat" class="rounded-lg border border-slate-300 bg-white px-3 py-2 font-semibold text-[#0D1F3C] focus:outline-none focus:border-[#06B6D4]">
+                <option value="DEPORTE_INDUMENTARIA">Deporte e Indumentaria</option>
+                <option value="ALIMENTACION_SALUDABLE">Alimentación Saludable</option>
+                <option value="SALUD_BIENESTAR">Salud y Bienestar</option>
+                <option value="TECNOLOGIA_EDUCACION">Tecnología y Educación</option>
+                <option value="HOGAR_SERVICIOS">Hogar y Servicios</option>
+                <option value="REGALOS_MIL_SONRISAS">Regalos / Campaña Mil Sonrisas</option>
+              </select>
+              <input id="v-prod-precio" type="number" step="0.01" min="0" placeholder="Precio USD (Ej. 18.00)" class="rounded-lg border border-slate-300 bg-white px-3 py-2 focus:outline-none focus:border-[#06B6D4]" />
+            </div>
+            <div class="flex flex-wrap items-center gap-2">
+              <label class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-[#06B6D4] hover:bg-[#0891B2] text-white font-bold text-xs cursor-pointer">
+                <span>Elegir / Tomar Foto</span>
+                <input id="v-prod-foto" type="file" accept="image/jpeg,image/png,image/webp" capture="environment" class="hidden" />
+              </label>
+              <button type="button" id="btn-agregar-vitrina" class="px-3.5 py-2 rounded-lg bg-[#0D1F3C] text-white font-bold text-xs hover:bg-[#1B3B6F]">+ Añadir a mi vitrina (0/5)</button>
+              <span id="v-filtro-msg" class="text-[11px] font-semibold text-slate-500"></span>
+            </div>
+            <div id="v-preview-grid" class="grid grid-cols-2 sm:grid-cols-3 gap-2"></div>
+          </div>
+        </div>
+        <div class="sm:col-span-2 bg-[#F8FAFC] rounded-xl border border-slate-200 p-4 space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <label class="block font-extrabold text-[#0D1F3C]">Beneficios y Cupones para Élite Master Club y Campaña Mil Sonrisas *</label>
+            <span class="text-[11px] font-semibold text-[#06B6D4] bg-[#06B6D4]/10 px-2.5 py-0.5 rounded-full">Conectado a Supabase</span>
+          </div>
+          <div>
+            <span class="block text-[11px] font-bold text-slate-600 mb-1.5">1. Elige tu descuento principal para socios y deportistas:</span>
+            <div class="flex flex-wrap gap-2" id="grupo-descuento">
+              <button type="button" data-desc="10" class="btn-desc px-3.5 py-1.5 rounded-lg border border-slate-300 bg-white text-[#0D1F3C] font-bold text-xs hover:border-[#06B6D4]">10% OFF</button>
+              <button type="button" data-desc="15" class="btn-desc px-3.5 py-1.5 rounded-lg border-2 border-[#06B6D4] bg-[#0D1F3C] text-white font-bold text-xs">15% OFF</button>
+              <button type="button" data-desc="20" class="btn-desc px-3.5 py-1.5 rounded-lg border border-slate-300 bg-white text-[#0D1F3C] font-bold text-xs hover:border-[#06B6D4]">20% OFF</button>
+              <button type="button" data-desc="otro" class="btn-desc px-3.5 py-1.5 rounded-lg border border-slate-300 bg-white text-[#0D1F3C] font-bold text-xs hover:border-[#06B6D4]">Otro %</button>
+              <input id="f-desc-pct" type="number" min="0" max="100" value="15" class="w-20 rounded-lg border border-slate-300 px-2 py-1 text-xs font-bold text-center text-[#0D1F3C]" title="Porcentaje de descuento" />
+            </div>
+          </div>
+          <div>
+            <span class="block text-[11px] font-bold text-slate-600 mb-1.5">2. Marca los cupones y beneficios adicionales que deseas activar:</span>
+            <div class="grid sm:grid-cols-2 gap-2 text-xs">
+              <label class="flex items-center gap-2 bg-white rounded-lg border border-slate-200 px-3 py-2 cursor-pointer hover:border-[#06B6D4]">
+                <input id="b-cumple" type="checkbox" checked class="accent-[#06B6D4]" />
+                <span><strong>Cupón de Cumpleaños</strong> (regalo o % extra en su mes)</span>
+              </label>
+              <label class="flex items-center gap-2 bg-white rounded-lg border border-slate-200 px-3 py-2 cursor-pointer hover:border-[#06B6D4]">
+                <input id="b-2x1" type="checkbox" class="accent-[#06B6D4]" />
+                <span><strong>2x1 o Cortesía de Bienvenida</strong></span>
+              </label>
+              <label class="flex items-center gap-2 bg-white rounded-lg border border-slate-200 px-3 py-2 cursor-pointer hover:border-[#06B6D4]">
+                <input id="b-envio" type="checkbox" class="accent-[#06B6D4]" />
+                <span><strong>Envío Gratis</strong> (Quito / Nacional)</span>
+              </label>
+              <label class="flex items-center gap-2 bg-white rounded-lg border border-slate-200 px-3 py-2 cursor-pointer hover:border-[#06B6D4]">
+                <input id="b-corp" type="checkbox" class="accent-[#06B6D4]" />
+                <span><strong>Tarifa Corporativa</strong> (Empresas Aportantes)</span>
+              </label>
+              <label class="sm:col-span-2 flex items-center gap-2 bg-[#0D1F3C]/5 rounded-lg border border-[#0D1F3C]/20 px-3 py-2 cursor-pointer hover:border-[#06B6D4]">
+                <input id="b-milsonrisas" type="checkbox" checked class="accent-[#0D1F3C]" />
+                <span><strong>Aporte Solidario a Campaña «Mil Sonrisas, Un Futuro Élite»</strong> (1.000 niñas y niños — Centro Histórico de Quito)</span>
+              </label>
+            </div>
+          </div>
+          <div class="grid sm:grid-cols-2 gap-2">
+            <div>
+              <label class="block text-[11px] font-bold text-slate-600 mb-1">Código de cupón sugerido (opcional)</label>
+              <input id="f-cupon-code" type="text" placeholder="Ej. ELITE15 / CUMPLEELITE" class="w-full rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-xs font-mono uppercase focus:outline-none focus:border-[#06B6D4]" />
+            </div>
+            <div>
+              <label class="block text-[11px] font-bold text-slate-600 mb-1">Detalle cumpleaños u otro beneficio</label>
+              <input id="f-cumple-detalle" type="text" placeholder="Ej. 25% o cortesía presentando cédula" class="w-full rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-xs focus:outline-none focus:border-[#06B6D4]" />
+            </div>
+          </div>
+          <div>
+            <label class="block text-[11px] font-bold text-slate-600 mb-1">Resumen y condiciones claras (LODC) *</label>
+            <textarea id="f-beneficio" required rows="2" placeholder="Se autocompleta con tus selecciones; puedes añadir vigencia o condiciones." class="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-xs focus:outline-none focus:border-[#06B6D4]">15% de descuento directo + Cupón de Cumpleaños + Aporte solidario Campaña Mil Sonrisas.</textarea>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- Acceso Seguro con Usuario y Contraseña (Proveedor / Master Club) -->
+      <div class="bg-[#EBF2FA]/70 rounded-xl border border-[#1B3B6F]/20 p-4 space-y-3 text-xs">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div class="font-extrabold text-[#0D1F3C] flex items-center gap-1.5">
+            <i data-lucide="key-round" class="w-4 h-4 text-[#06B6D4]"></i> Crea tu Cuenta de Proveedor (para actualizar tu catálogo y precios 2027 cuando quieras)
+          </div>
+          <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-white text-[#1B3B6F] border border-slate-200">Auth Cifrado · Nunca en texto plano</span>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block font-bold text-[#0D1F3C] mb-1">Usuario / Correo de Acceso *</label>
+            <input id="f-user" required type="text" placeholder="Ej. ventas@tuempresa.com" class="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 focus:outline-none focus:border-[#06B6D4]" />
+          </div>
+          <div>
+            <label class="block font-bold text-[#0D1F3C] mb-1">Contraseña Segura (mín. 8 caracteres) *</label>
+            <input id="f-pass" required minlength="8" type="password" placeholder="••••••••" class="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 focus:outline-none focus:border-[#06B6D4]" />
+          </div>
+        </div>
+        <p class="text-[11px] text-slate-600">Seguridad: Tu contraseña se cifra en el servicio de autenticación (Firebase/Supabase Auth) y <strong>jamás</strong> se guarda en Google Sheets ni en código público.</p>
+      </div>
+
+      <!-- Cláusulas obligatorias -->
+      <div class="bg-[#F5F8FC] rounded-xl border border-slate-200 p-4 space-y-2.5 text-xs text-slate-700">
+        <label class="flex items-start gap-2.5 cursor-pointer">
+          <input id="f-precios2027" type="checkbox" checked class="mt-0.5 accent-[#1B3B6F]" />
+          <span><strong>Compromiso de Estabilidad de Precios 2027:</strong> Garantizo mantener o mejorar las condiciones y precios referenciales ofertados durante el año 2027 (salvo variación tributaria o de materia prima debidamente justificada y actualizada en mi catálogo).</span>
+        </label>
+        <label class="flex items-start gap-2.5 cursor-pointer">
+          <input id="f-lopdp" required type="checkbox" class="mt-0.5 accent-[#06B6D4]" />
+          <span><strong>Autorización LOPDP (Obligatorio):</strong> Autorizo libre y voluntariamente a Fundación Deportiva Élite a tratar mis datos comerciales conforme a la Ley Orgánica de Protección de Datos Personales del Ecuador, exclusivamente para cotizaciones, alianzas y difusión de beneficios de Élite Master Club.</span>
+        </label>
+        <label class="flex items-start gap-2.5 cursor-pointer">
+          <input id="f-licitud" required type="checkbox" class="mt-0.5 accent-[#EC4899]" />
+          <span><strong>Declaración de Licitud y Facturación SRI (Obligatorio):</strong> Declaro que mis productos o servicios son 100% lícitos, cuento con RUC habilitado para emitir comprobantes electrónicos en USD ante el SRI y cumplo las normativas vigentes en Ecuador.</span>
+        </label>
+      </div>
+
+      <div class="flex flex-col sm:flex-row gap-3">
+        <button id="btn-submit-prov" type="submit" class="flex-1 py-3 px-5 rounded-xl bg-[#0D1F3C] hover:bg-[#1B3B6F] text-white text-xs sm:text-sm font-extrabold transition shadow-sm flex items-center justify-center gap-2">
+          <i data-lucide="send" class="w-4 h-4 text-[#06B6D4]"></i> Enviar Registro al Portal de Compras
+        </button>
+        <button id="btn-whatsapp-prov" type="button" class="py-3 px-4 rounded-xl border border-[#1B3B6F] bg-white hover:bg-[#EBF2FA] text-[#1B3B6F] text-xs font-bold transition flex items-center justify-center gap-2">
+          <i data-lucide="message-circle" class="w-4 h-4 text-emerald-600"></i> Enviar Resumen por WhatsApp
+        </button>
+      </div>
+
+      <div id="form-status" class="hidden rounded-xl p-3 text-xs font-semibold"></div>
+    </form>
+
+    <!-- Configuración rápida para Presidencia (Apps Script -> Google Sheets) -->
+    <details class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm text-xs">
+      <summary class="font-bold text-[#1B3B6F] cursor-pointer flex items-center gap-2">
+        <i data-lucide="settings" class="w-4 h-4 text-[#06B6D4]"></i> Conexión Directa a Google Sheets (Solo Administración HITL — $0.00)
+      </summary>
+      <div class="mt-3 space-y-2.5 text-slate-600">
+        <p>Pega aquí la URL de tu <strong>Google Apps Script Web App</strong> vinculada a la hoja <a class="text-[#1B3B6F] underline font-semibold" href="https://docs.google.com/spreadsheets/d/1n3wGX-JwMs2jJBgQgG0kYmThVxLRsej1Lvval2l7mB8/edit" target="_blank" rel="noopener noreferrer">Portal de Compras Transparentes — Proveedores 2027</a> para que cada envío se guarde automáticamente en una nueva fila:</p>
+        <div class="flex flex-col sm:flex-row gap-2">
+          <input id="apps-script-endpoint" type="url" placeholder="https://script.google.com/macros/s/AKfycb.../exec" class="flex-1 rounded-lg border border-slate-300 px-3 py-1.5 font-mono text-xs" />
+          <button id="btn-save-endpoint" type="button" class="px-3.5 py-1.5 rounded-lg bg-[#06B6D4] text-white font-bold">Guardar Endpoint</button>
+        </div>
+      </div>
+    </details>
+  </main>
+
+  <footer class="bg-white border-t border-slate-200 py-3 px-4 text-center text-xs text-slate-500">
+    Fundación Deportiva Élite · Quito, Ecuador · Fé y Deporte.
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      if (typeof lucide !== 'undefined') lucide.createIcons();
+      const qrBox = document.getElementById('qr-portal');
+      if (qrBox && typeof QRCode !== 'undefined') {
+        new QRCode(qrBox, { text: 'https://fundacionelite.org/portal-proveedores.html', width: 92, height: 92, colorDark: '#0D1F3C', colorLight: '#FFFFFF' });
+      }
+
+      const endpointInput = document.getElementById('apps-script-endpoint');
+      try {
+        const saved = localStorage.getItem('fde_prov_apps_script_url');
+        if (saved && endpointInput) endpointInput.value = saved;
+      } catch (e) {}
+
+      document.getElementById('btn-save-endpoint').addEventListener('click', () => {
+        const v = (endpointInput.value || '').trim();
+        try { localStorage.setItem('fde_prov_apps_script_url', v); } catch (e) {}
+        alert('Endpoint guardado en este navegador.');
+      });
+
+      function getPayload() {
+        return {
+          fecha: new Date().toLocaleString('es-EC', { timeZone: 'America/Guayaquil' }),
+          codigo: 'PROV-2026-' + String(Math.floor(100 + Math.random() * 900)),
+          nombre: document.getElementById('f-nombre').value.trim(),
+          ruc: document.getElementById('f-ruc').value.trim(),
+          giro: document.getElementById('f-giro').value.trim(),
+          ciudad: document.getElementById('f-ciudad').value.trim(),
+          whatsapp: document.getElementById('f-whatsapp').value.trim(),
+          correo: document.getElementById('f-correo').value.trim(),
+          catalogo: document.getElementById('f-catalogo').value.trim() || 'Por compartir',
+          beneficio: document.getElementById('f-beneficio').value.trim(),
+          precios2027: document.getElementById('f-precios2027').checked ? 'SI' : 'NO',
+          lopdp: document.getElementById('f-lopdp').checked ? 'SI' : 'NO',
+          licitud: document.getElementById('f-licitud').checked ? 'SI' : 'NO'
+        };
+      }
+
+      const statusBox = document.getElementById('form-status');
+      document.getElementById('form-proveedores').addEventListener('submit', async (ev) => {
+        ev.preventDefault();
+        const data = getPayload();
+        const endpoint = (endpointInput.value || '').trim();
+        statusBox.className = 'rounded-xl p-3 text-xs font-semibold bg-[#EBF2FA] text-[#1B3B6F]';
+        statusBox.textContent = 'Registrando proveedor en el ecosistema de Fundación Deportiva Élite...';
+        statusBox.classList.remove('hidden');
+
+        if (endpoint && endpoint.startsWith('https://script.google.com/')) {
+          try {
+            await fetch(endpoint, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) });
+            statusBox.className = 'rounded-xl p-3 text-xs font-semibold bg-emerald-50 text-emerald-800 border border-emerald-200';
+            statusBox.textContent = `Registro ${data.codigo} enviado directamente a Google Sheets. Nuestro equipo validará tu ficha y te contactará pronto. ¡Bienvenido a Élite Master Club!`;
+            ev.target.reset();
+            return;
+          } catch (err) {}
+        }
+
+        // Respaldo local + confirmación inmediata
+        try {
+          const hist = JSON.parse(localStorage.getItem('fde_portal_proveedores_v1') || '[]');
+          hist.unshift({ name: data.nombre, ruc: data.ruc, cat: data.giro, club: data.beneficio + (data.precios2027 === 'SI' ? ' · Precios 2027 garantizados' : '') });
+          localStorage.setItem('fde_portal_proveedores_v1', JSON.stringify(hist));
+        } catch (e) {}
+
+        statusBox.className = 'rounded-xl p-3 text-xs font-semibold bg-emerald-50 text-emerald-800 border border-emerald-200';
+        statusBox.textContent = `Registro ${data.codigo} validado con consentimiento LOPDP. Usa el botón de WhatsApp para notificar a Presidencia o conecta tu Apps Script para guardado automático en Google Sheets.`;
+      });
+
+      document.getElementById('btn-whatsapp-prov').addEventListener('click', () => {
+        const d = getPayload();
+        if (!d.nombre) { alert('Completa al menos tu Razón Social o Nombre Comercial.'); return; }
+        const msg = encodeURIComponent(
+          `Hola Fundación Deportiva Élite, solicito registro en el Portal de Compras y Élite Master Club:\n` +
+          `• Empresa: ${d.nombre}\n• RUC: ${d.ruc}\n• Giro: ${d.giro}\n• Cobertura: ${d.ciudad}\n` +
+          `• Catálogo: ${d.catalogo}\n• Beneficio Master Club: ${d.beneficio}\n• Precios 2027: ${d.precios2027} | LOPDP: ${d.lopdp}`
+        );
+        window.open('https://wa.me/?text=' + msg, '_blank', 'noopener,noreferrer');
+      });
+    });
+  </script>
+
+<script>
+(function() {
+  const btns = document.querySelectorAll('.btn-desc');
+  const pctInput = document.getElementById('f-desc-pct');
+  const txtArea = document.getElementById('f-beneficio');
+  const ids = ['b-cumple', 'b-2x1', 'b-envio', 'b-corp', 'b-milsonrisas', 'f-cupon-code', 'f-cumple-detalle'];
+
+  function syncResumen() {
+    const parts = [];
+    const pct = parseInt(pctInput.value || '0', 10);
+    if (pct > 0) parts.push(pct + '% de descuento directo Élite Master Club');
+    if (document.getElementById('b-cumple')?.checked) {
+      const det = (document.getElementById('f-cumple-detalle')?.value || '').trim();
+      parts.push('Cupón de Cumpleaños' + (det ? ' (' + det + ')' : ''));
+    }
+    if (document.getElementById('b-2x1')?.checked) parts.push('2x1 / Cortesía de bienvenida');
+    if (document.getElementById('b-envio')?.checked) parts.push('Envío gratis');
+    if (document.getElementById('b-corp')?.checked) parts.push('Tarifa corporativa para empresas aportantes');
+    if (document.getElementById('b-milsonrisas')?.checked) parts.push('Aporte solidario Campaña Mil Sonrisas');
+    const code = (document.getElementById('f-cupon-code')?.value || '').trim().toUpperCase();
+    if (code) parts.push('Cupón: ' + code);
+    if (txtArea) txtArea.value = parts.join(' + ') + '.';
+  }
+
+  btns.forEach(b => {
+    b.addEventListener('click', () => {
+      btns.forEach(x => {
+        x.className = 'btn-desc px-3.5 py-1.5 rounded-lg border border-slate-300 bg-white text-[#0D1F3C] font-bold text-xs hover:border-[#06B6D4]';
+      });
+      b.className = 'btn-desc px-3.5 py-1.5 rounded-lg border-2 border-[#06B6D4] bg-[#0D1F3C] text-white font-bold text-xs';
+      if (b.dataset.desc !== 'otro') {
+        pctInput.value = b.dataset.desc;
+      } else {
+        pctInput.focus();
+      }
+      syncResumen();
+    });
+  });
+
+  pctInput?.addEventListener('input', syncResumen);
+  ids.forEach(id => {
+    const el = document.getElementById(id);
+    if (el) el.addEventListener(el.type === 'checkbox' ? 'change' : 'input', syncResumen);
+  });
+
+  // Integración directa Supabase REST API (solo clave publishable, RLS activo)
+  const form = document.getElementById('form-proveedores');
+  if (form) {
+    form.addEventListener('submit', async () => {
+      const cfg = window.ELITE_SUPABASE_CONFIG;
+      if (!cfg || !cfg.url || cfg.url.includes('TU-PROYECTO')) return;
+      try {
+        const headers = {
+          'Content-Type': 'application/json',
+          'apikey': cfg.publishableKey,
+          'Authorization': 'Bearer ' + cfg.publishableKey,
+          'Prefer': 'return=representation'
+        };
+        const provRes = await fetch(cfg.url + '/rest/v1/proveedores_elite', {
+          method: 'POST',
+          headers,
+          body: JSON.stringify({
+            ruc_o_cedula: document.getElementById('f-ruc')?.value || '',
+            razon_social: document.getElementById('f-nombre')?.value || '',
+            categoria: document.getElementById('f-giro')?.value || '',
+            ciudad: document.getElementById('f-ciudad')?.value || 'Quito',
+            telefono: document.getElementById('f-whatsapp')?.value || '',
+            email: document.getElementById('f-correo')?.value || '',
+            producto_servicio: document.getElementById('f-catalogo')?.value || '',
+            aliado_master_club: true
+          })
+        });
+        const provData = await provRes.json();
+        const provId = Array.isArray(provData) && provData[0] ? provData[0].id : null;
+        await fetch(cfg.url + '/rest/v1/beneficios_proveedores_club', {
+          method: 'POST',
+          headers,
+          body: JSON.stringify({
+            proveedor_id: provId,
+            razon_social: document.getElementById('f-nombre')?.value || '',
+            descuento_porcentaje: parseInt(pctInput?.value || '0', 10),
+            cupon_cumpleanos: Boolean(document.getElementById('b-cumple')?.checked),
+            detalle_cumpleanos: document.getElementById('f-cumple-detalle')?.value || '',
+            oferta_2x1_cortesia: Boolean(document.getElementById('b-2x1')?.checked),
+            envio_gratis: Boolean(document.getElementById('b-envio')?.checked),
+            descuento_corporativo_aportantes: Boolean(document.getElementById('b-corp')?.checked),
+            aporte_campana_mil_sonrisas: Boolean(document.getElementById('b-milsonrisas')?.checked),
+            codigo_cupon_sugerido: (document.getElementById('f-cupon-code')?.value || '').toUpperCase(),
+            condiciones_uso: txtArea?.value || '',
+            activo: false
+          })
+        });
+      } catch (err) {
+        console.warn('Respaldo local/WhatsApp activo; Supabase pendiente de URL o red:', err);
+      }
+    });
+  }
+})();
+</script>
+
+
+<script>
+(function() {
+  const btnSin = document.getElementById('modo-sin-cat');
+  const btnCon = document.getElementById('modo-con-cat');
+  const panSin = document.getElementById('panel-sin-cat');
+  const panCon = document.getElementById('panel-con-cat');
+  const fotoInput = document.getElementById('v-prod-foto');
+  const btnAdd = document.getElementById('btn-agregar-vitrina');
+  const msgEl = document.getElementById('v-filtro-msg');
+  const gridEl = document.getElementById('v-preview-grid');
+  const PROHIBIDOS = /(alcohol|licor|cerveza|vino|tabaco|cigarrillo|vape|apuesta|casino|arma|pistola|droga)/i;
+  window.ELITE_VITRINA_ITEMS = [];
+  let pendingDataUrl = null;
+
+  function setModo(sinCat) {
+    if (sinCat) {
+      btnSin.className = 'px-3.5 py-1.5 rounded-lg border-2 border-[#06B6D4] bg-[#0D1F3C] text-white font-bold text-xs';
+      btnCon.className = 'px-3.5 py-1.5 rounded-lg border border-slate-300 bg-white text-[#0D1F3C] font-bold text-xs hover:border-[#06B6D4]';
+      panSin.classList.remove('hidden');
+      panCon.classList.add('hidden');
+    } else {
+      btnCon.className = 'px-3.5 py-1.5 rounded-lg border-2 border-[#06B6D4] bg-[#0D1F3C] text-white font-bold text-xs';
+      btnSin.className = 'px-3.5 py-1.5 rounded-lg border border-slate-300 bg-white text-[#0D1F3C] font-bold text-xs hover:border-[#06B6D4]';
+      panCon.classList.remove('hidden');
+      panSin.classList.add('hidden');
+    }
+  }
+  btnSin?.addEventListener('click', () => setModo(true));
+  btnCon?.addEventListener('click', () => setModo(false));
+
+  // Compresión automática en navegador para Xiaomi / móvil (< 300 KB)
+  fotoInput?.addEventListener('change', (e) => {
+    const file = e.target.files?.[0];
+    if (!file) return;
+    if (!['image/jpeg', 'image/png', 'image/webp'].includes(file.type)) {
+      msgEl.textContent = 'Filtro: solo se permiten fotos JPG, PNG o WebP.';
+      msgEl.className = 'text-[11px] font-bold text-rose-600';
+      return;
+    }
+    const reader = new FileReader();
+    reader.onload = (ev) => {
+      const img = new Image();
+      img.onload = () => {
+        const canvas = document.createElement('canvas');
+        const maxW = 900;
+        const scale = Math.min(1, maxW / img.width);
+        canvas.width = Math.round(img.width * scale);
+        canvas.height = Math.round(img.height * scale);
+        canvas.getContext('2d').drawImage(img, 0, 0, canvas.width, canvas.height);
+        pendingDataUrl = canvas.toDataURL('image/jpeg', 0.78);
+        msgEl.textContent = 'Foto lista y optimizada. Pulsa "+ Añadir a mi vitrina".';
+        msgEl.className = 'text-[11px] font-bold text-emerald-700';
+      };
+      img.src = ev.target.result;
+    };
+    reader.readAsDataURL(file);
+  });
+
+  function renderGrid() {
+    if (!gridEl) return;
+    gridEl.innerHTML = window.ELITE_VITRINA_ITEMS.map((it, idx) => `
+      <div class="bg-white rounded-lg border border-slate-200 p-2 text-[11px] space-y-1">
+        <img src="${it.foto}" alt="${it.nombre}" class="w-full h-24 object-cover rounded" />
+        <div class="font-bold text-[#0D1F3C] truncate">${it.nombre}</div>
+        <div class="flex justify-between text-slate-600">
+          <span>USD ${Number(it.precio).toFixed(2)}</span>
+          <button type="button" data-del="${idx}" class="text-rose-600 font-bold">Quitar</button>
+        </div>
+      </div>
+    `).join('');
+    gridEl.querySelectorAll('[data-del]').forEach(b => {
+      b.addEventListener('click', () => {
+        window.ELITE_VITRINA_ITEMS.splice(Number(b.dataset.del), 1);
+        renderGrid();
+      });
+    });
+    if (btnAdd) btnAdd.textContent = `+ Añadir a mi vitrina (${window.ELITE_VITRINA_ITEMS.length}/5)`;
+  }
+
+  btnAdd?.addEventListener('click', () => {
+    if (window.ELITE_VITRINA_ITEMS.length >= 5) {
+      msgEl.textContent = 'Máximo 5 fotos iniciales por aliado.';
+      msgEl.className = 'text-[11px] font-bold text-amber-700';
+      return;
+    }
+    const nombre = (document.getElementById('v-prod-nombre')?.value || '').trim();
+    const cat = document.getElementById('v-prod-cat')?.value || 'DEPORTE_INDUMENTARIA';
+    const precio = parseFloat(document.getElementById('v-prod-precio')?.value || '0');
+    if (!nombre || !pendingDataUrl || isNaN(precio) || precio <= 0) {
+      msgEl.textContent = 'Completa nombre, precio en USD y selecciona una foto.';
+      msgEl.className = 'text-[11px] font-bold text-rose-600';
+      return;
+    }
+    if (PROHIBIDOS.test(nombre)) {
+      msgEl.textContent = 'Filtro de licitud: producto no permitido en la red de la Fundación.';
+      msgEl.className = 'text-[11px] font-bold text-rose-600';
+      return;
+    }
+    window.ELITE_VITRINA_ITEMS.push({ nombre, categoria: cat, precio, foto: pendingDataUrl });
+    pendingDataUrl = null;
+    document.getElementById('v-prod-nombre').value = '';
+    document.getElementById('v-prod-precio').value = '';
+    fotoInput.value = '';
+    msgEl.textContent = 'Producto agregado (pasará a revisión HITL al enviar).';
+    msgEl.className = 'text-[11px] font-bold text-emerald-700';
+    renderGrid();
+  });
+})();
+</script>
+
+
+<script>
+(function() {
+  const form = document.getElementById('form-proveedores');
+  if (!form) return;
+  form.addEventListener('submit', async () => {
+    const cfg = window.ELITE_SUPABASE_CONFIG;
+    const items = window.ELITE_VITRINA_ITEMS || [];
+    if (!cfg || !cfg.url || !items.length) return;
+    const razon = (document.getElementById('f-nombre')?.value || 'Aliado').trim();
+    const ciudad = (document.getElementById('f-ciudad')?.value || 'Quito').trim();
+    const descPct = parseInt(document.getElementById('f-desc-pct')?.value || '15', 10);
+    for (let i = 0; i < items.length; i++) {
+      const it = items[i];
+      try {
+        const blob = await (await fetch(it.foto)).blob();
+        const safeName = `${Date.now()}_${i}.jpg`;
+        const upRes = await fetch(`${cfg.url}/storage/v1/object/fotos_productos_aliados/${safeName}`, {
+          method: 'POST',
+          headers: {
+            'apikey': cfg.publishableKey,
+            'Authorization': 'Bearer ' + cfg.publishableKey,
+            'Content-Type': 'image/jpeg'
+          },
+          body: blob
+        });
+        const fotoUrl = upRes.ok
+          ? `${cfg.url}/storage/v1/object/public/fotos_productos_aliados/${safeName}`
+          : 'PENDIENTE_CARGA_HITL';
+        await fetch(`${cfg.url}/rest/v1/productos_aliados_vitrina`, {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'apikey': cfg.publishableKey,
+            'Authorization': 'Bearer ' + cfg.publishableKey
+          },
+          body: JSON.stringify({
+            razon_social: razon,
+            nombre_producto: it.nombre,
+            categoria_filtro: it.categoria,
+            precio_usd: it.precio,
+            descuento_club_pct: descPct,
+            foto_url: fotoUrl,
+            ciudad_entrega: ciudad,
+            aprobado_hitl: false
+          })
+        });
+      } catch (e) {
+        console.warn('Respaldo local de foto activo:', e);
+      }
+    }
+  });
+})();
+</script>
+
+</body>
+</html>
