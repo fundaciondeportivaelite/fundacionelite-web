@@ -1,21 +1,20 @@
 # Fundación Deportiva Élite (Quito, Ecuador)
-> Organización sin fines de lucro constituida bajo Resolución Ministerial Nro. 0049-2024 | RUC: 1793226045001
+> Organización sin fines de lucro (RUC 1793226045001, Res. Ministerial Nro. 0049-2024). Fé y Deporte.
 
-## Identidad Visual Oficial
-Paleta editorial Blanco y Azul y sus tonalidades (70% blanco puro/hielo, 20% azul marino/institucional/cielo, 10% grises azulados).
+## Páginas Principales
+- Inicio: https://fundacionelite.org/index.html
+- 16 Subproyectos (Proyecto Integral FÉ 2027-2030): https://fundacionelite.org/proyectos.html
+- Convenio Único Empresas (Anexo A 150% IR UNIT / Anexo B Directo): https://fundacionelite.org/convenio.html
+- Dona Aquí (Mil Sonrisas + Informe de Impacto verificable): https://fundacionelite.org/dona-aqui.html
+- Panel de Proveedores y Beneficios Élite Master Club: https://fundacionelite.org/portal-proveedores.html
+- Tienda Oficial Élite: https://fundacionelite.org/tienda.html
+- Revista Ejecutiva Corporativa: https://fundacionelite.org/revista.html
 
-## Proyecto Integral FÉ (2027-2030)
-16 subproyectos estructurados en 5 etapas del ciclo de vida, incluyendo el Subproyecto 16: Escuelas Deportivas FÉ.
+## Descubrimiento Agéntico (M2M / A2A)
+- Agentic Card: https://fundacionelite.org/.well-known/agent.json
+- UCP Manifest: https://fundacionelite.org/.well-known/ucp
+- MCP Server Card: https://fundacionelite.org/.well-known/ai-catalog
 
-## Tienda Oficial (https://fundacionelite.org/tienda.html)
-- Kit Exprés SPDP-0055-R (Datos de Salud Ecuador): USD 49.00
-- Auditoría Ética Defensiva por URL (LOFC + LOPDP): USD 79.00
-- Guía Tributaria SRI 2027 (Transporte y Retenciones): USD 19.00
-- Camiseta Oficial Dry-Fit Élite (Blanco / Azul): USD 25.00
-- Termo Térmico Acero Inoxidable 750 ml: USD 22.00
-- Gorra Deportiva Ultraligera Azul Marino: USD 16.00
-- Combo Entrenamiento Élite: USD 54.00
-- Biblia y Devocional Deportivo Ilustrado: USD 12.00
-
-Contacto oficial: fundaciondeportivaelite@gmail.com
-Cierre institucional: Fé y Deporte.
+## Contacto y Derechos LOPDP (Res. SPDP-SPD-2026-0051-R)
+- Correo oficial: presidencia@fundacionelite.org
+- Teléfono: +593 99 876 9339

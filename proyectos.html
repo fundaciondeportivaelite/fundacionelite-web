@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>16 Subproyectos FÉ | Fundación Deportiva Élite</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="theme-color" content="#091D42" />
+<script>
+  window.ELITE_SUPABASE_CONFIG = {
+    url: 'https://afswpptegxmstlnhjiep.supabase.co',
+    publishableKey: 'sb_publishable_fTXivgQuAFVQKJL4pVNk9g_VtELoq42',
+    status: 'LIVE_CONNECTED'
+  };
+  function toggleEliteMenu(force) {
+    const d = document.getElementById('eliteMobDrawer');
+    if (!d) return;
+    if (typeof force === 'boolean') d.classList.toggle('open', force);
+    else d.classList.toggle('open');
+  }
+</script>
+<style id="elite-shared-nav">
+  .elite-nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 60;
+    background: rgba(255,255,255,0.97); backdrop-filter: blur(10px);
+    border-bottom: 1px solid #E2E8F0; padding: 10px 24px;
+    display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+  .elite-nav .nav-links { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+  .elite-nav .nav-links a {
+    text-decoration: none; color: #091D42; font-size: 13.5px; font-weight: 700; transition: color .15s;
+  }
+  .elite-nav .nav-links a:hover { color: #06B6D4; }
+  .elite-nav .nav-links a.nav-cta {
+    background: #091D42; color: #FFFFFF !important; padding: 8px 15px; border-radius: 9px;
+  }
+  .elite-nav .nav-links a.nav-cta:hover { background: #06B6D4; color: #091D42 !important; }
+  .elite-mob-btn {
+    display: none; align-items: center; gap: 6px; background: #091D42; color: #FFFFFF;
+    border: 1.5px solid #06B6D4; border-radius: 10px; padding: 7px 12px;
+    font-weight: 800; font-size: 13px; cursor: pointer;
+  }
+  .elite-mob-drawer {
+    display: none; position: fixed; top: 58px; left: 12px; right: 12px;
+    background: #091D42; border: 1.5px solid #06B6D4; border-radius: 16px;
+    padding: 12px; z-index: 9999; box-shadow: 0 18px 40px rgba(9,29,66,0.4);
+    flex-direction: column; gap: 7px;
+  }
+  .elite-mob-drawer.open { display: flex; }
+  .elite-mob-drawer a {
+    color: #FFFFFF !important; text-decoration: none; font-weight: 700; font-size: 14.5px;
+    padding: 10px 14px; border-radius: 10px; background: rgba(255,255,255,0.08); display: block;
+  }
+  .elite-mob-drawer a.cta-mob { background: #06B6D4; color: #091D42 !important; text-align: center; font-weight: 800; }
+  .elite-quick-strip {
+    display: none; background: #091D42; border-bottom: 2px solid #06B6D4;
+    padding: 8px 10px; gap: 6px; overflow-x: auto; white-space: nowrap;
+    margin-top: 54px; position: sticky; top: 54px; z-index: 55;
+  }
+  .elite-quick-strip a {
+    display: inline-block; color: #FFFFFF; text-decoration: none; font-size: 12px; font-weight: 700;
+    padding: 6px 11px; border-radius: 999px; background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(6,182,212,0.45);
+  }
+  @media (max-width: 920px) {
+    .elite-nav { padding: 10px 14px; }
+    .elite-nav .nav-links { display: none !important; }
+    .elite-mob-btn { display: inline-flex !important; }
+    .elite-quick-strip { display: flex !important; }
+  }
+</style>
+
+  <style>
+    body { margin:0; font-family:'Plus Jakarta Sans',-apple-system,sans-serif; background:#F8FAFC; color:#091D42; }
+    .page-hero { margin-top:58px; background:#091D42; color:#FFFFFF; padding:52px 20px 42px; text-align:center; border-bottom:3px solid #06B6D4; }
+    .page-hero h1 { font-family:'Playfair Display',Georgia,serif; font-size:clamp(28px,5vw,44px); margin:8px 0 10px; }
+    .wrap { max-width:1080px; margin:0 auto; padding:36px 20px 56px; }
+    .filters { display:flex; flex-wrap:wrap; gap:8px; justify-content:center; margin-bottom:24px; }
+    .fbtn { border:1px solid #CBD5E1; background:#FFFFFF; color:#091D42; font-weight:700; font-size:13px; padding:8px 14px; border-radius:999px; cursor:pointer; }
+    .fbtn.active { background:#091D42; color:#FFFFFF; border-color:#06B6D4; }
+    .sp-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:14px; }
+    @media (max-width:920px) { .page-hero { margin-top:0; padding:34px 16px; } }
+  </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "NGO",
+  "name": "Fundación Deportiva Élite",
+  "url": "https://fundacionelite.org",
+  "taxID": "1793226045001",
+  "email": "presidencia@fundacionelite.org",
+  "telephone": "+593998769339",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Quito",
+    "addressCountry": "EC"
+  },
+  "description": "Fundación deportiva sin fines de lucro en Quito, Ecuador. Proyecto Integral FÉ (16 subproyectos), Convenio Único 150% IR, Élite Master Club, ÉLITE CHAMPIONSHIP y Campaña Mil Sonrisas.",
+  "potentialAction": {
+    "@type": "DonateAction",
+    "target": "https://fundacionelite.org/dona-aqui.html",
+    "recipient": {
+      "@type": "NGO",
+      "name": "Fundación Deportiva Élite"
+    }
+  }
+}
+</script>
+</head>
+<body>
+  <nav class="elite-nav">
+  <a class="nav-logo" href="index.html"><img src="data:image/png;base64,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" alt="Fundación Deportiva Élite" style="height:32px;width:auto;display:block;" /></a>
+  <div class="nav-links">
+    <a href="index.html">Inicio</a><a href="proyectos.html" style="color:#06B6D4;font-weight:800;">Proyectos</a><a href="convenio.html">Convenio 150%</a><a href="resultados.html">Resultados</a><a href="portal-proveedores.html">Proveedores</a><a href="revista.html">Revista</a><a href="dona-aqui.html" style="background:#06B6D4;color:#091D42;padding:6px 11px;border-radius:8px;font-weight:800;">Dona Aquí</a><a class="nav-cta" href="tienda.html">Tienda</a>
+  </div>
+  <button id="eliteMobBtn" type="button" class="elite-mob-btn" onclick="toggleEliteMenu()">☰ Menú</button>
+</nav>
+<div class="elite-quick-strip" aria-label="Páginas del sitio">
+  <a href="index.html">Inicio</a><a href="proyectos.html" style="background:#06B6D4;color:#091D42;border-color:#06B6D4;">Proyectos</a><a href="convenio.html">Convenio 150%</a><a href="resultados.html">Resultados</a><a href="portal-proveedores.html">Proveedores</a><a href="revista.html">Revista</a><a href="dona-aqui.html">Dona Aquí</a><a href="tienda.html">Tienda</a>
+</div>
+<div id="eliteMobDrawer" class="elite-mob-drawer" aria-label="Menú móvil">
+  <a href="index.html">Inicio</a><a href="proyectos.html">Proyectos</a><a href="convenio.html">Convenio 150%</a><a href="resultados.html">Resultados</a><a href="portal-proveedores.html">Proveedores</a><a href="revista.html">Revista</a><a href="dona-aqui.html" style="background:#06B6D4;color:#091D42 !important;text-align:center;font-weight:800;">Dona Aquí</a><a class="cta-mob" href="tienda.html" style="background:#1B3B6F;color:#FFFFFF !important;text-align:center;">Tienda Oficial</a>
+</div>
+  <header class="page-hero">
+    <div style="font-size:12px;font-weight:800;letter-spacing:.14em;color:#06B6D4;text-transform:uppercase;">Proyecto Integral FÉ · 2027–2030</div>
+    <h1>16 Subproyectos Formulados al 100%</h1>
+    <p style="max-width:680px;margin:0 auto;color:#CBD5E1;font-size:15px;">Infraestructura deportiva, becas técnicas, salud preventiva y turismo en altura en Quito, con trazabilidad jurídica y NIIF.</p>
+  </header>
+  <main class="wrap">
+    <div class="filters">
+      <button class="fbtn active" onclick="filtrarSP('TODOS', this)">Todos (16)</button>
+      <button class="fbtn" onclick="filtrarSP('Niñez y Adolescencia', this)">Niñez y Adolescencia</button>
+      <button class="fbtn" onclick="filtrarSP('Juventud y Oficio', this)">Juventud y Oficio</button>
+      <button class="fbtn" onclick="filtrarSP('Adultez Activa', this)">Adultez Activa</button>
+      <button class="fbtn" onclick="filtrarSP('Salud y Protección', this)">Salud y Protección</button>
+    </div>
+    <div class="sp-grid" id="spGrid">
+      <div class="sp-card" data-etapa="Niñez y Adolescencia" style="background:#FFFFFF;border:1px solid #E2E8F0;border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:6px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <span style="font-size:11px;font-weight:800;color:#06B6D4;letter-spacing:.08em;">SP-A1</span>
+        <span style="font-size:11px;font-weight:700;background:#F1F5F9;color:#091D42;padding:3px 9px;border-radius:999px;">Anexo A / B</span>
+      </div>
+      <div style="font-weight:800;color:#091D42;font-size:15.5px;line-height:1.3;">Defensa Personal Élite (El Placer Bajo)</div>
+      <div style="font-size:12.5px;color:#64748B;">Niñez y Adolescencia · Formulado al 100%</div>
+    </div>
+<div class="sp-card" data-etapa="Niñez y Adolescencia" style="background:#FFFFFF;border:1px solid #E2E8F0;border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:6px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <span style="font-size:11px;font-weight:800;color:#06B6D4;letter-spacing:.08em;">SP-A2</span>
+        <span style="font-size:11px;font-weight:700;background:#F1F5F9;color:#091D42;padding:3px 9px;border-radius:999px;">Anexo A / B</span>
+      </div>
+      <div style="font-weight:800;color:#091D42;font-size:15.5px;line-height:1.3;">Copa y Festival Navideño Élite</div>
+      <div style="font-size:12.5px;color:#64748B;">Niñez y Adolescencia · Formulado al 100%</div>
+    </div>
+<div class="sp-card" data-etapa="Niñez y Adolescencia" style="background:#FFFFFF;border:1px solid #E2E8F0;border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:6px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <span style="font-size:11px;font-weight:800;color:#06B6D4;letter-spacing:.08em;">SP-01</span>
+        <span style="font-size:11px;font-weight:700;background:#F1F5F9;color:#091D42;padding:3px 9px;border-radius:999px;">Anexo A / B</span>
+      </div>
+      <div style="font-weight:800;color:#091D42;font-size:15.5px;line-height:1.3;">Muros de Escalada Olímpica (IFSC)</div>
+      <div style="font-size:12.5px;color:#64748B;">Niñez y Adolescencia · Formulado al 100%</div>
+    </div>
+<div class="sp-card" data-etapa="Adultez Activa" style="background:#FFFFFF;border:1px solid #E2E8F0;border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:6px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <span style="font-size:11px;font-weight:800;color:#06B6D4;letter-spacing:.08em;">SP-02</span>
+        <span style="font-size:11px;font-weight:700;background:#F1F5F9;color:#091D42;padding:3px 9px;border-radius:999px;">Anexo A / B</span>
+      </div>
+      <div style="font-weight:800;color:#091D42;font-size:15.5px;line-height:1.3;">Corredor Activo El Chaquiñán (IoT)</div>
+      <div style="font-size:12.5px;color:#64748B;">Adultez Activa · Formulado al 100%</div>
+    </div>
+<div class="sp-card" data-etapa="Niñez y Adolescencia" style="background:#FFFFFF;border:1px solid #E2E8F0;border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:6px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <span style="font-size:11px;font-weight:800;color:#06B6D4;letter-spacing:.08em;">SP-03</span>
+        <span style="font-size:11px;font-weight:700;background:#F1F5F9;color:#091D42;padding:3px 9px;border-radius:999px;">Anexo A / B</span>
+      </div>
+      <div style="font-weight:800;color:#091D42;font-size:15.5px;line-height:1.3;">Complejo Acuático Marcia Garzón</div>
+      <div style="font-size:12.5px;color:#64748B;">Niñez y Adolescencia · Formulado al 100%</div>
+    </div>
+<div class="sp-card" data-etapa="Salud y Protección" style="background:#FFFFFF;border:1px solid #E2E8F0;border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:6px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <span style="font-size:11px;font-weight:800;color:#06B6D4;letter-spacing:.08em;">SP-04</span>
+        <span style="font-size:11px;font-weight:700;background:#F1F5F9;color:#091D42;padding:3px 9px;border-radius:999px;">Anexo B Directo</span>
+      </div>
+      <div style="font-weight:800;color:#091D42;font-size:15.5px;line-height:1.3;">Centro Integral FÉ (Rehabilitación)</div>
+      <div style="font-size:12.5px;color:#64748B;">Salud y Protección · Formulado al 100%</div>
+    </div>
+<div class="sp-card" data-etapa="Adultez Activa" style="background:#FFFFFF;border:1px solid #E2E8F0;border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:6px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <span style="font-size:11px;font-weight:800;color:#06B6D4;letter-spacing:.08em;">SP-05</span>
+        <span style="font-size:11px;font-weight:700;background:#F1F5F9;color:#091D42;padding:3px 9px;border-radius:999px;">Anexo A / B</span>
+      </div>
+      <div style="font-weight:800;color:#091D42;font-size:15.5px;line-height:1.3;">Circuito Pirámides (Eventos)</div>
+      <div style="font-size:12.5px;color:#64748B;">Adultez Activa · Formulado al 100%</div>
+    </div>
+<div class="sp-card" data-etapa="Juventud y Oficio" style="background:#FFFFFF;border:1px solid #E2E8F0;border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:6px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <span style="font-size:11px;font-weight:800;color:#06B6D4;letter-spacing:.08em;">SP-06</span>
+        <span style="font-size:11px;font-weight:700;background:#F1F5F9;color:#091D42;padding:3px 9px;border-radius:999px;">Anexo A / B</span>
+      </div>
+      <div style="font-weight:800;color:#091D42;font-size:15.5px;line-height:1.3;">Centro de Estudios Rey David (Becas)</div>
+      <div style="font-size:12.5px;color:#64748B;">Juventud y Oficio · Formulado al 100%</div>
+    </div>
+<div class="sp-card" data-etapa="Niñez y Adolescencia" style="background:#FFFFFF;border:1px solid #E2E8F0;border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:6px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <span style="font-size:11px;font-weight:800;color:#06B6D4;letter-spacing:.08em;">SP-07</span>
+        <span style="font-size:11px;font-weight:700;background:#F1F5F9;color:#091D42;padding:3px 9px;border-radius:999px;">Anexo A / B</span>
+      </div>
+      <div style="font-weight:800;color:#091D42;font-size:15.5px;line-height:1.3;">Polígono de Tiro Olímpico (ISSF)</div>
+      <div style="font-size:12.5px;color:#64748B;">Niñez y Adolescencia · Formulado al 100%</div>
+    </div>
+<div class="sp-card" data-etapa="Adultez Activa" style="background:#FFFFFF;border:1px solid #E2E8F0;border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:6px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <span style="font-size:11px;font-weight:800;color:#06B6D4;letter-spacing:.08em;">SP-08</span>
+        <span style="font-size:11px;font-weight:700;background:#F1F5F9;color:#091D42;padding:3px 9px;border-radius:999px;">Anexo A / B</span>
+      </div>
+      <div style="font-weight:800;color:#091D42;font-size:15.5px;line-height:1.3;">Rutas Senderismo IoT en Páramos</div>
+      <div style="font-size:12.5px;color:#64748B;">Adultez Activa · Formulado al 100%</div>
+    </div>
+<div class="sp-card" data-etapa="Juventud y Oficio" style="background:#FFFFFF;border:1px solid #E2E8F0;border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:6px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <span style="font-size:11px;font-weight:800;color:#06B6D4;letter-spacing:.08em;">SP-09</span>
+        <span style="font-size:11px;font-weight:700;background:#F1F5F9;color:#091D42;padding:3px 9px;border-radius:999px;">Anexo A / B</span>
+      </div>
+      <div style="font-weight:800;color:#091D42;font-size:15.5px;line-height:1.3;">Turismo Deportivo Quito Altitude Hub</div>
+      <div style="font-size:12.5px;color:#64748B;">Juventud y Oficio · Formulado al 100%</div>
+    </div>
+<div class="sp-card" data-etapa="Salud y Protección" style="background:#FFFFFF;border:1px solid #E2E8F0;border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:6px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <span style="font-size:11px;font-weight:800;color:#06B6D4;letter-spacing:.08em;">SP-10</span>
+        <span style="font-size:11px;font-weight:700;background:#F1F5F9;color:#091D42;padding:3px 9px;border-radius:999px;">Anexo B Directo</span>
+      </div>
+      <div style="font-weight:800;color:#091D42;font-size:15.5px;line-height:1.3;">Prevención y Emergencia (<10 min)</div>
+      <div style="font-size:12.5px;color:#64748B;">Salud y Protección · Formulado al 100%</div>
+    </div>
+<div class="sp-card" data-etapa="Niñez y Adolescencia" style="background:#FFFFFF;border:1px solid #E2E8F0;border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:6px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <span style="font-size:11px;font-weight:800;color:#06B6D4;letter-spacing:.08em;">SP-11</span>
+        <span style="font-size:11px;font-weight:700;background:#F1F5F9;color:#091D42;padding:3px 9px;border-radius:999px;">Anexo A / B</span>
+      </div>
+      <div style="font-weight:800;color:#091D42;font-size:15.5px;line-height:1.3;">Home School / Academia Aprende Élite</div>
+      <div style="font-size:12.5px;color:#64748B;">Niñez y Adolescencia · Formulado al 100%</div>
+    </div>
+<div class="sp-card" data-etapa="Salud y Protección" style="background:#FFFFFF;border:1px solid #E2E8F0;border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:6px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <span style="font-size:11px;font-weight:800;color:#06B6D4;letter-spacing:.08em;">SP-12</span>
+        <span style="font-size:11px;font-weight:700;background:#F1F5F9;color:#091D42;padding:3px 9px;border-radius:999px;">Anexo B Directo</span>
+      </div>
+      <div style="font-weight:800;color:#091D42;font-size:15.5px;line-height:1.3;">Walipinis y Bio-Refinería EPS (DGAC)</div>
+      <div style="font-size:12.5px;color:#64748B;">Salud y Protección · Formulado al 100%</div>
+    </div>
+<div class="sp-card" data-etapa="Juventud y Oficio" style="background:#FFFFFF;border:1px solid #E2E8F0;border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:6px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <span style="font-size:11px;font-weight:800;color:#06B6D4;letter-spacing:.08em;">SP-15</span>
+        <span style="font-size:11px;font-weight:700;background:#F1F5F9;color:#091D42;padding:3px 9px;border-radius:999px;">Anexo B Directo</span>
+      </div>
+      <div style="font-weight:800;color:#091D42;font-size:15.5px;line-height:1.3;">Escuela-Taller Mecánica y Eléctrica EV</div>
+      <div style="font-size:12.5px;color:#64748B;">Juventud y Oficio · Formulado al 100%</div>
+    </div>
+<div class="sp-card" data-etapa="Niñez y Adolescencia" style="background:#FFFFFF;border:1px solid #E2E8F0;border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:6px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <span style="font-size:11px;font-weight:800;color:#06B6D4;letter-spacing:.08em;">SP-16</span>
+        <span style="font-size:11px;font-weight:700;background:#F1F5F9;color:#091D42;padding:3px 9px;border-radius:999px;">Anexo A / B</span>
+      </div>
+      <div style="font-weight:800;color:#091D42;font-size:15.5px;line-height:1.3;">Escuelas Deportivas FÉ y Red Talentos</div>
+      <div style="font-size:12.5px;color:#64748B;">Niñez y Adolescencia · Formulado al 100%</div>
+    </div>
+    </div>
+    <div style="margin-top:36px;background:#091D42;color:#FFFFFF;border-radius:16px;padding:28px 24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;">
+      <div>
+        <div style="font-size:11px;font-weight:800;color:#06B6D4;text-transform:uppercase;letter-spacing:.1em;">Ecosistema Digital</div>
+        <h2 style="font-family:'Playfair Display',Georgia,serif;margin:4px 0 6px;font-size:24px;">ÉLITE CHAMPIONSHIP y Élite Master Club</h2>
+        <p style="margin:0;color:#CBD5E1;font-size:14px;max-width:600px;">Vitrina segura de talentos deportivos con Escudo NNA (FirmaEC) y red de beneficios exclusivos para deportistas, familias y aliados.</p>
+      </div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <a href="convenio.html" style="background:#06B6D4;color:#091D42;text-decoration:none;font-weight:800;padding:11px 18px;border-radius:10px;font-size:14px;">Ver Convenio 150% IR</a>
+        <a href="portal-proveedores.html" style="background:rgba(255,255,255,0.12);color:#FFFFFF;border:1px solid rgba(255,255,255,0.3);text-decoration:none;font-weight:700;padding:11px 18px;border-radius:10px;font-size:14px;">Panel Proveedores</a>
+      </div>
+    </div>
+  </main>
+  
+
+
+<footer style="background:#091D42;color:#CBD5E1;padding:34px 20px;font-family:'Plus Jakarta Sans',-apple-system,sans-serif;font-size:13px;border-top:2px solid #06B6D4;">
+  <div style="max-width:1080px;margin:0 auto;display:grid;gap:18px;">
+    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;">
+      <div>
+        <strong style="color:#FFFFFF;font-size:14.5px;">Fundación Deportiva Élite</strong> · RUC 1793226045001 · Res. Ministerial Nro. 0049-2024<br/>
+        Quito, Ecuador · presidencia@fundacionelite.org · 0998769339 · <em>Fé y Deporte.</em>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
+        <span style="font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#06B6D4;">Síguenos:</span>
+        <a href="https://www.instagram.com/elitefundacionec/" target="_blank" rel="noopener" style="background:rgba(255,255,255,0.1);color:#FFFFFF;text-decoration:none;padding:6px 11px;border-radius:8px;font-weight:700;font-size:12px;">Instagram</a>
+        <a href="https://www.tiktok.com/@elitefundacionec" target="_blank" rel="noopener" style="background:rgba(255,255,255,0.1);color:#FFFFFF;text-decoration:none;padding:6px 11px;border-radius:8px;font-weight:700;font-size:12px;">TikTok</a>
+        <a href="https://www.facebook.com/elitefundacionec" target="_blank" rel="noopener" style="background:rgba(255,255,255,0.1);color:#FFFFFF;text-decoration:none;padding:6px 11px;border-radius:8px;font-weight:700;font-size:12px;">Facebook</a>
+        <a href="https://www.youtube.com/@elitefundacionec" target="_blank" rel="noopener" style="background:rgba(255,255,255,0.1);color:#FFFFFF;text-decoration:none;padding:6px 11px;border-radius:8px;font-weight:700;font-size:12px;">YouTube</a>
+        <a href="https://wa.me/593998769339" target="_blank" rel="noopener" style="background:#06B6D4;color:#091D42;text-decoration:none;padding:6px 11px;border-radius:8px;font-weight:800;font-size:12px;">WhatsApp</a>
+      </div>
+    </div>
+    <div style="border-top:1px solid rgba(255,255,255,0.12);padding-top:14px;display:flex;flex-wrap:wrap;gap:14px;font-size:12.5px;">
+      <a href="index.html" style="color:#FFFFFF;text-decoration:none;">Inicio</a>
+      <a href="proyectos.html" style="color:#FFFFFF;text-decoration:none;">Proyectos</a>
+      <a href="convenio.html" style="color:#FFFFFF;text-decoration:none;">Convenio 150%</a>
+      <a href="resultados.html" style="color:#06B6D4;text-decoration:none;font-weight:800;">Fundación por Resultados</a>
+      <a href="portal-proveedores.html" style="color:#FFFFFF;text-decoration:none;">Proveedores</a>
+      <a href="revista.html" style="color:#FFFFFF;text-decoration:none;">Revista</a>
+      <a href="dona-aqui.html" style="color:#FFFFFF;text-decoration:none;">Dona Aquí</a>
+      <a href="tienda.html" style="color:#FFFFFF;text-decoration:none;">Tienda Oficial</a>
+    </div>
+  </div>
+</footer>
+
+
+
+  <script>
+    function filtrarSP(etapa, btn) {
+      document.querySelectorAll('.fbtn').forEach(b => b.classList.remove('active'));
+      if (btn) btn.classList.add('active');
+      document.querySelectorAll('.sp-card').forEach(c => {
+        c.style.display = (etapa === 'TODOS' || c.dataset.etapa === etapa) ? 'flex' : 'none';
+      });
+    }
+  </script>
+</body>
+</html>
