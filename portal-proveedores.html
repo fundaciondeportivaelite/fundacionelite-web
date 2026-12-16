@@ -116,6 +116,35 @@
   }
 }
 </script>
+
+<style id="elite-4d-style">
+  /* 4D Reading Progress Bar */
+  #elite-4d-progress { position:fixed; top:0; left:0; height:3px; width:0%; background:linear-gradient(90deg,#091D42,#06B6D4); z-index:9999; transition:width 0.12s linear; pointer-events:none; }
+  /* 4D Perspective & Micro-Depth Cards */
+  .prod, .card, .project-card, .kpi, .pillar, .elite-4d-card, .sub-card {
+    transform-style: preserve-3d;
+    transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease, border-color 0.3s ease;
+    will-change: transform;
+  }
+  .prod:hover, .card:hover, .project-card:hover, .kpi:hover, .pillar:hover, .sub-card:hover {
+    box-shadow: 0 20px 40px rgba(9, 29, 66, 0.12), 0 0 0 1px rgba(6, 182, 212, 0.28);
+  }
+  /* 4D Scroll Reveal */
+  .e4d-reveal { opacity:0; transform:translateY(22px) scale(0.985); transition:opacity 0.65s cubic-bezier(0.22,1,0.36,1), transform 0.65s cubic-bezier(0.22,1,0.36,1); }
+  .e4d-reveal.e4d-in { opacity:1; transform:translateY(0) scale(1); }
+  /* 4D Subtle Cyan Shimmer Line on Hero */
+  .hero::before, .store-hero::before {
+    content:""; position:absolute; top:0; left:-40%; width:40%; height:2px;
+    background:linear-gradient(90deg,transparent,#06B6D4,transparent);
+    z-index:5; animation:e4dBeam 5.5s ease-in-out infinite; pointer-events:none;
+  }
+  @keyframes e4dBeam { 0%{left:-40%;opacity:0;} 20%{opacity:0.95;} 80%{opacity:0.95;} 100%{left:110%;opacity:0;} }
+  @media (prefers-reduced-motion: reduce) {
+    .e4d-reveal { opacity:1; transform:none; transition:none; }
+    .hero::before, .store-hero::before { animation:none; }
+  }
+</style>
+
 </head>
 <body class="min-h-screen flex flex-col">
   <div class="accent-bar h-1.5 w-full"></div>
@@ -127,11 +156,16 @@
   </div>
   <button id="eliteMobBtn" type="button" class="elite-mob-btn" onclick="toggleEliteMenu()">☰ Menú</button>
 </nav>
-<div class="elite-quick-strip" aria-label="Páginas del sitio">
-  <a href="index.html">Inicio</a><a href="proyectos.html">Proyectos</a><a href="convenio.html">Convenio 150%</a><a href="resultados.html">Resultados</a><a href="portal-proveedores.html" style="background:#06B6D4;color:#091D42;border-color:#06B6D4;">Proveedores</a><a href="revista.html">Revista</a><a href="dona-aqui.html">Dona Aquí</a><a href="tienda.html">Tienda</a>
-</div>
+<div class="elite-quick-strip" aria-label="Páginas del sitio"><a href="index.html">Inicio</a><a href="proyectos.html">Proyectos</a><a href="convenio.html">Convenio 150%</a><a href="resultados.html">Resultados</a><a href="portal-proveedores.html" style="background:#06B6D4;color:#091D42;border-color:#06B6D4;font-weight:800;">Proveedores</a><a href="revista.html">Revista</a><a href="dona-aqui.html">Dona Aquí</a><a href="tienda.html">Tienda</a></div>
 <div id="eliteMobDrawer" class="elite-mob-drawer" aria-label="Menú móvil">
-  <a href="index.html">Inicio</a><a href="proyectos.html">Proyectos</a><a href="convenio.html">Convenio 150%</a><a href="resultados.html">Resultados</a><a href="portal-proveedores.html">Proveedores</a><a href="revista.html">Revista</a><a href="dona-aqui.html" style="background:#06B6D4;color:#091D42 !important;text-align:center;font-weight:800;">Dona Aquí</a><a class="cta-mob" href="tienda.html" style="background:#1B3B6F;color:#FFFFFF !important;text-align:center;">Tienda Oficial</a>
+  <a href="index.html">Inicio</a>
+  <a href="proyectos.html">16 Subproyectos FÉ</a>
+  <a href="convenio.html">Convenio Empresas (150% IR)</a>
+  <a href="resultados.html">Fundación por Resultados</a>
+  <a href="portal-proveedores.html" style="background:#06B6D4;color:#091D42;font-weight:800;">Portal Proveedores y Beneficios</a>
+  <a href="revista.html">Revista Ejecutiva</a>
+  <a href="dona-aqui.html">Dona Aquí</a>
+  <a href="tienda.html">Tienda Oficial Élite</a>
 </div>
   <section style="margin-top:58px;background:#091D42;color:#FFFFFF;padding:30px 20px;border-bottom:3px solid #06B6D4;">
     <div style="max-width:900px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;">
@@ -414,14 +448,14 @@
       </div>
     </div>
     <div style="border-top:1px solid rgba(255,255,255,0.12);padding-top:14px;display:flex;flex-wrap:wrap;gap:14px;font-size:12.5px;">
-      <a href="index.html" style="color:#FFFFFF;text-decoration:none;">Inicio</a>
-      <a href="proyectos.html" style="color:#FFFFFF;text-decoration:none;">Proyectos</a>
-      <a href="convenio.html" style="color:#FFFFFF;text-decoration:none;">Convenio 150%</a>
-      <a href="resultados.html" style="color:#06B6D4;text-decoration:none;font-weight:800;">Fundación por Resultados</a>
-      <a href="portal-proveedores.html" style="color:#FFFFFF;text-decoration:none;">Proveedores</a>
-      <a href="revista.html" style="color:#FFFFFF;text-decoration:none;">Revista</a>
-      <a href="dona-aqui.html" style="color:#FFFFFF;text-decoration:none;">Dona Aquí</a>
-      <a href="tienda.html" style="color:#FFFFFF;text-decoration:none;">Tienda Oficial</a>
+      <a href="index.html" style="color:#FFFFFF;text-decoration:none;font-weight:600;">Inicio</a>
+      <a href="proyectos.html" style="color:#FFFFFF;text-decoration:none;font-weight:600;">Proyectos</a>
+      <a href="convenio.html" style="color:#FFFFFF;text-decoration:none;font-weight:600;">Convenio 150%</a>
+      <a href="resultados.html" style="color:#FFFFFF;text-decoration:none;font-weight:600;">Fundación por Resultados</a>
+      <a href="portal-proveedores.html" style="color:#06B6D4;text-decoration:none;font-weight:800;">Proveedores</a>
+      <a href="revista.html" style="color:#FFFFFF;text-decoration:none;font-weight:600;">Revista</a>
+      <a href="dona-aqui.html" style="color:#FFFFFF;text-decoration:none;font-weight:600;">Dona Aquí</a>
+      <a href="tienda.html" style="color:#FFFFFF;text-decoration:none;font-weight:600;">Tienda Oficial</a>
     </div>
   </div>
 </footer>
@@ -771,6 +805,50 @@
       }
     }
   });
+})();
+</script>
+
+
+<script id="elite-4d-script">
+(function(){
+  if (!document.getElementById('elite-4d-progress')) {
+    const bar = document.createElement('div');
+    bar.id = 'elite-4d-progress';
+    document.body.appendChild(bar);
+    window.addEventListener('scroll', () => {
+      const h = document.documentElement;
+      const pct = (h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight)) * 100;
+      bar.style.width = Math.min(100, Math.max(0, pct)) + '%';
+    }, { passive: true });
+  }
+  // 4D Scroll Reveal
+  const els = document.querySelectorAll('section, .prod, .card, .project-card, .sub-card');
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('e4d-in'); io.unobserve(e.target); } });
+    }, { threshold: 0.06 });
+    els.forEach(el => {
+      if (el.getBoundingClientRect().top > window.innerHeight * 0.92) {
+        el.classList.add('e4d-reveal');
+        io.observe(el);
+      }
+    });
+  }
+  // 4D Subtle Interactive Perspective Tilt on desktop pointers
+  if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    document.addEventListener('mousemove', (e) => {
+      const card = e.target.closest('.prod, .project-card, .sub-card');
+      if (!card) return;
+      const r = card.getBoundingClientRect();
+      const x = (e.clientX - r.left) / r.width - 0.5;
+      const y = (e.clientY - r.top) / r.height - 0.5;
+      card.style.transform = `perspective(900px) rotateX(${(-y * 4.5).toFixed(2)}deg) rotateY(${(x * 4.5).toFixed(2)}deg) translateY(-4px)`;
+    });
+    document.addEventListener('mouseout', (e) => {
+      const card = e.target.closest('.prod, .project-card, .sub-card');
+      if (card && !card.contains(e.relatedTarget)) card.style.transform = '';
+    });
+  }
 })();
 </script>
 
