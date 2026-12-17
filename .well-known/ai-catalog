@@ -1,0 +1,36 @@
+{
+  "mcp_version": "2026-07-28",
+  "organization": "Fundación Deportiva Élite",
+  "server_card": {
+    "mode": "read_only_public_catalog",
+    "authentication": "none_for_public_discovery",
+    "human_approval_required_for_writes": true,
+    "resources": [
+      {
+        "id": "proyectos-fe",
+        "title": "16 Subproyectos Proyecto Integral FÉ",
+        "url": "https://fundacionelite.org/proyectos.html"
+      },
+      {
+        "id": "convenio-unico",
+        "title": "Convenio Único Integral 150% IR",
+        "url": "https://fundacionelite.org/convenio.html"
+      },
+      {
+        "id": "dona-aqui",
+        "title": "Donación Rápida e Informe de Impacto",
+        "url": "https://fundacionelite.org/dona-aqui.html"
+      },
+      {
+        "id": "tienda-oficial",
+        "title": "Tienda Oficial Élite",
+        "url": "https://fundacionelite.org/tienda.html"
+      },
+      {
+        "id": "panel-proveedores",
+        "title": "Panel de Proveedores Élite Master Club",
+        "url": "https://fundacionelite.org/portal-proveedores.html"
+      }
+    ]
+  }
+}

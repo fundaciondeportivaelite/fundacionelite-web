@@ -1,32 +1,46 @@
 {
-  "schema_version": "1.0",
-  "name": "Fundación Deportiva Élite — Agente Institucional y Tienda Legal",
-  "description": "Portal oficial de Fundación Deportiva Élite (Quito, Ecuador, RUC 1793226045001). Información verificada del Proyecto Integral FÉ (16 subproyectos), convenios con/sin incentivo tributario 150% IR y catálogo legal de productos y servicios intangibles.",
+  "name": "Fundación Deportiva Élite",
+  "description": "Organización sin fines de lucro en Quito, Ecuador (RUC 1793226045001, Res. Ministerial Nro. 0049-2024). Ejecuta el Proyecto Integral FÉ (16 subproyectos), Convenio Único Integral (150% IR UNIT y aportes directos), Élite Master Club, ÉLITE CHAMPIONSHIP y Campaña Mil Sonrisas.",
   "url": "https://fundacionelite.org",
+  "version": "2026.12",
   "provider": {
     "organization": "Fundación Deportiva Élite",
-    "ruc": "1793226045001",
-    "legal_resolution": "Resolución Ministerial Nro. 0049-2024",
-    "location": "Quito, Ecuador",
-    "email": "presidencia@fundacionelite.org"
+    "url": "https://fundacionelite.org",
+    "contact": "presidencia@fundacionelite.org"
   },
   "capabilities": {
-    "human_in_the_loop_required": true,
-    "autonomous_payments": false,
-    "sri_electronic_invoicing": true,
-    "sabbath_rest_utc_minus_5": "Friday 18:30 to Saturday 18:30"
+    "streaming": false,
+    "pushNotifications": false,
+    "humanInTheLoop": true
   },
+  "protocols": [
+    "A2A",
+    "MCP-2026-07-28",
+    "UCP",
+    "Schema.org"
+  ],
   "endpoints": {
-    "homepage": "https://fundacionelite.org/",
-    "store_catalog": "https://fundacionelite.org/tienda.html",
-    "llms_index": "https://fundacionelite.org/llms.txt"
+    "home": "https://fundacionelite.org/index.html",
+    "projects": "https://fundacionelite.org/proyectos.html",
+    "corporate_agreement": "https://fundacionelite.org/convenio.html",
+    "donate": "https://fundacionelite.org/dona-aqui.html",
+    "suppliers": "https://fundacionelite.org/portal-proveedores.html",
+    "store": "https://fundacionelite.org/tienda.html",
+    "magazine": "https://fundacionelite.org/revista.html",
+    "ucp": "https://fundacionelite.org/.well-known/ucp",
+    "ai_catalog": "https://fundacionelite.org/.well-known/ai-catalog",
+    "llms": "https://fundacionelite.org/llms.txt"
   },
-  "compliance": [
-    "LODC Ecuador",
-    "LOPDP",
-    "SPDP-SPD-2026-0055-R",
-    "LOFC 2026",
-    "NIIF",
-    "SRI"
-  ]
+  "compliance": {
+    "jurisdiction": "Ecuador",
+    "laws": [
+      "LOPDP",
+      "Res. SPDP-SPD-2026-0051-R",
+      "LOFC",
+      "LODEFR 2026",
+      "SRI",
+      "NIIF"
+    ],
+    "zero_egress_policy": true
+  }
 }

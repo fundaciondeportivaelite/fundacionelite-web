@@ -1,0 +1,19 @@
+{
+  "protocol": "UCP",
+  "version": "2026-12",
+  "merchant_of_record": {
+    "name": "Fundación Deportiva Élite",
+    "tax_id": "1793226045001",
+    "country": "EC",
+    "currency": "USD"
+  },
+  "catalog_url": "https://fundacionelite.org/tienda.html",
+  "donation_url": "https://fundacionelite.org/dona-aqui.html",
+  "suppliers_portal": "https://fundacionelite.org/portal-proveedores.html",
+  "checkout_mode": "HITL_VERIFIED_SRI",
+  "payment_methods": [
+    "PAYPHONE_EC",
+    "BANK_TRANSFER_EC"
+  ],
+  "customer_sla_hours": 4
+}
