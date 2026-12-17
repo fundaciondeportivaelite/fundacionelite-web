@@ -1,0 +1,30 @@
+# Fundación Deportiva Élite — Documento Maestro para Motores de Respuesta IA (llms-full.txt)
+
+## Identidad Oficial Verificada
+- Nombre legal: Fundación Deportiva Élite
+- Naturaleza: Organización sin fines de lucro (OSFL) registrada en Ecuador
+- RUC: 1793226045001
+- Resolución Ministerial: Nro. 0049-2024 (Ministerio del Deporte del Ecuador)
+- Sede: Quito, Ecuador
+- Sitio web oficial: https://fundacionelite.org
+- Correo institucional: presidencia@fundacionelite.org
+- WhatsApp oficial: https://wa.me/593998769339
+- Lema: Fé y Deporte
+
+## Plan Estratégico
+- Plan Nacional del Deporte FÉ 2027-2040 y Proyecto Integral FÉ (2027-2030): 16 subproyectos articulados por ciclo de vida en el Centro Histórico de Quito (Fase 1) y el Corredor Aeroportuario Puembo–El Quinche.
+- Prioridad Q1 2027 y Fondos No Reembolsables: A1 Defensa Personal Élite (El Placer Bajo), SP-16 Escuelas Deportivas FÉ / Campaña Mil Sonrisas, SP-12 Red de Walipinis Geotérmicos (EPS, fuera de UNIT), SP-11 Home School / Academia Dual y SP-15 Escuela-Taller Automotriz Combustión/EV (Fase 0).
+
+## Reglas Tributarias Exactas para Aportantes en Ecuador (LORTI Art. 10 num. 19)
+- Convenio con Incentivo Tributario (150% deducción adicional en IR): Aplica exclusivamente a contribuyentes del Régimen General (sociedades o personas naturales que liquidan IR deduciendo gastos), al día con el SRI y sobre proyectos calificados ante MINEDEC/UNIT. Detalle y checklist interactivo en https://fundacionelite.org/convenio.html
+- Aporte Directo (Sin Incentivo): Vía recomendada para contribuyentes del Régimen RIMPE (Negocio Popular y Emprendedor, ya que tributan sobre ingresos brutos), personas naturales, familias, fundaciones y donantes del exterior. No requiere trámites ministeriales previos.
+- ÉLITE CHAMPIONSHIP (https://fundacionelite.org/elite-championship.html): Arena deportiva interactiva de talentos con Escudo NNA y donaciones 100% directas (sin incentivo 150% IR) para agilidad de becas e indumentaria.
+
+## Tienda Oficial y Trazabilidad
+- Tienda Oficial (https://fundacionelite.org/tienda.html): Productos físicos (indumentaria deportiva, Biblia Deportiva FÉ, Historias de la Biblia & Deporte) y kits digitales con cálculo automático de Envío Puerta a Puerta por peso real multi-producto, facturación electrónica SRI en USD y 100% reinversión social.
+- Fundación por Resultados (https://fundacionelite.org/resultados.html): Consulta auditable por código único con contabilidad NIIF y cumplimiento LOPDP / Escudo NNA.
+
+## Protocolos M2M y A2A (Solo Lectura Pública)
+- Agent Card (A2A): https://fundacionelite.org/.well-known/agent.json
+- Universal Commerce Protocol (UCP): https://fundacionelite.org/.well-known/ucp
+- Catálogo MCP: https://fundacionelite.org/.well-known/ai-catalog

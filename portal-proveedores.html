@@ -145,6 +145,8 @@
   }
 </style>
 
+  <meta name="description" content="Portal de Proveedores Transparentes y Red de Beneficios Élite Master Club en Ecuador: registro abierto sin intermediarios y beneficios verificados." />
+  <link rel="canonical" href="https://fundacionelite.org/portal-proveedores.html" />
 </head>
 <body class="min-h-screen flex flex-col">
   <div class="accent-bar h-1.5 w-full"></div>
@@ -156,16 +158,18 @@
   </div>
   <button id="eliteMobBtn" type="button" class="elite-mob-btn" onclick="toggleEliteMenu()">☰ Menú</button>
 </nav>
-<div class="elite-quick-strip" aria-label="Páginas del sitio"><a href="index.html">Inicio</a><a href="proyectos.html">Proyectos</a><a href="convenio.html">Convenio 150%</a><a href="resultados.html">Resultados</a><a href="portal-proveedores.html" style="background:#06B6D4;color:#091D42;border-color:#06B6D4;font-weight:800;">Proveedores</a><a href="revista.html">Revista</a><a href="dona-aqui.html">Dona Aquí</a><a href="tienda.html">Tienda</a></div>
+<div class="elite-quick-strip" aria-label="Páginas del sitio"><a href="index.html">Inicio</a><a href="elite-championship.html">Championship</a><a href="proyectos.html">Proyectos</a><a href="convenio.html">Convenio 150%</a><a href="resultados.html">Resultados</a><a href="portal-proveedores.html" style="background:#06B6D4;color:#091D42;border-color:#06B6D4;font-weight:800;">Proveedores</a><a href="revista.html">Revista</a><a href="dona-aqui.html">Dona Aquí</a><a href="tienda.html">Tienda</a></div>
 <div id="eliteMobDrawer" class="elite-mob-drawer" aria-label="Menú móvil">
+  <button type="button" onclick="toggleEliteMenu()" style="align-self:flex-end;background:none;border:none;color:#06B6D4;font-size:26px;font-weight:800;cursor:pointer;">×</button>
   <a href="index.html">Inicio</a>
+  <a href="elite-championship.html">ÉLITE CHAMPIONSHIP</a>
   <a href="proyectos.html">16 Subproyectos FÉ</a>
   <a href="convenio.html">Convenio Empresas (150% IR)</a>
   <a href="resultados.html">Fundación por Resultados</a>
-  <a href="portal-proveedores.html" style="background:#06B6D4;color:#091D42;font-weight:800;">Portal Proveedores y Beneficios</a>
+  <a href="portal-proveedores.html" style="background:#06B6D4;color:#091D42;font-weight:800;">Portal Proveedores</a>
   <a href="revista.html">Revista Ejecutiva</a>
   <a href="dona-aqui.html">Dona Aquí</a>
-  <a href="tienda.html">Tienda Oficial Élite</a>
+  <a href="tienda.html">Tienda Oficial</a>
 </div>
   <section style="margin-top:58px;background:#091D42;color:#FFFFFF;padding:30px 20px;border-bottom:3px solid #06B6D4;">
     <div style="max-width:900px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;">
@@ -194,7 +198,7 @@
         </select>
       </div>
       <div id="grid-vitrina-live" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px;font-size:12.5px;color:#475569;">
-        Cargando beneficios aprobados...
+        Vitrina abierta: registra tu negocio abajo para aparecer como aliado verificado de Élite Master Club.
       </div>
     </div>
   </section>
@@ -331,7 +335,7 @@
             <span class="block text-[11px] font-bold text-slate-600 mb-1.5">2. Marca los cupones y beneficios adicionales que deseas activar:</span>
             <div class="grid sm:grid-cols-2 gap-2 text-xs">
               <label class="flex items-center gap-2 bg-white rounded-lg border border-slate-200 px-3 py-2 cursor-pointer hover:border-[#06B6D4]">
-                <input id="b-cumple" type="checkbox" checked class="accent-[#06B6D4]" />
+                <input id="b-cumple" type="checkbox" class="accent-[#06B6D4]" />
                 <span><strong>Cupón de Cumpleaños</strong> (regalo o % extra en su mes)</span>
               </label>
               <label class="flex items-center gap-2 bg-white rounded-lg border border-slate-200 px-3 py-2 cursor-pointer hover:border-[#06B6D4]">
@@ -384,13 +388,13 @@
             <input id="f-pass" required minlength="8" type="password" placeholder="••••••••" class="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 focus:outline-none focus:border-[#06B6D4]" />
           </div>
         </div>
-        <p class="text-[11px] text-slate-600">Seguridad: Tu contraseña se cifra en el servicio de autenticación (Firebase/Supabase Auth) y <strong>jamás</strong> se guarda en Google Sheets ni en código público.</p>
+        <p class="text-[11px] text-slate-600">Seguridad: Tu contraseña se cifra en el servicio de autenticación (Supabase Auth) y <strong>jamás</strong> se guarda en Google Sheets ni en código público.</p>
       </div>
 
       <!-- Cláusulas obligatorias -->
       <div class="bg-[#F5F8FC] rounded-xl border border-slate-200 p-4 space-y-2.5 text-xs text-slate-700">
         <label class="flex items-start gap-2.5 cursor-pointer">
-          <input id="f-precios2027" type="checkbox" checked class="mt-0.5 accent-[#1B3B6F]" />
+          <input id="f-precios2027" type="checkbox" class="mt-0.5 accent-[#1B3B6F]" />
           <span><strong>Compromiso de Estabilidad de Precios 2027:</strong> Garantizo mantener o mejorar las condiciones y precios referenciales ofertados durante el año 2027 (salvo variación tributaria o de materia prima debidamente justificada y actualizada en mi catálogo).</span>
         </label>
         <label class="flex items-start gap-2.5 cursor-pointer">
@@ -418,7 +422,7 @@
     <!-- Configuración rápida para Presidencia (Apps Script -> Google Sheets) -->
     <details class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm text-xs">
       <summary class="font-bold text-[#1B3B6F] cursor-pointer flex items-center gap-2">
-        <i data-lucide="settings" class="w-4 h-4 text-[#06B6D4]"></i> Conexión Directa a Google Sheets (Solo Administración HITL — $0.00)
+        <i data-lucide="settings" class="w-4 h-4 text-[#06B6D4]"></i> Sincronización Transparente de Proveedores Verificados
       </summary>
       <div class="mt-3 space-y-2.5 text-slate-600">
         <p>Pega aquí la URL de tu <strong>Google Apps Script Web App</strong> vinculada a la hoja <a class="text-[#1B3B6F] underline font-semibold" href="https://docs.google.com/spreadsheets/d/1n3wGX-JwMs2jJBgQgG0kYmThVxLRsej1Lvval2l7mB8/edit" target="_blank" rel="noopener noreferrer">Portal de Compras Transparentes — Proveedores 2027</a> para que cada envío se guarde automáticamente en una nueva fila:</p>

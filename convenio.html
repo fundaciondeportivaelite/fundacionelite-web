@@ -139,6 +139,9 @@
   }
 </style>
 
+  <meta name="description" content="Convenio Único Integral Fundación Deportiva Élite: checklist tributario Ecuador 150% IR (Régimen General UNIT) vs. Aporte Directo (RIMPE, personas y exterior)." />
+  <link rel="canonical" href="https://fundacionelite.org/convenio.html" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Quién puede aplicar a la deducción adicional del 150% del Impuesto a la Renta por auspicio deportivo en Ecuador?", "acceptedAnswer": {"@type": "Answer", "text": "Conforme al Art. 10 numeral 19 de la LORTI y la normativa del SRI/MINEDEC, aplica a contribuyentes del Régimen General (sociedades o personas naturales que liquidan IR deduciendo gastos), al día con sus obligaciones tributarias, que auspicien un proyecto previamente calificado y certificado en la plataforma UNIT."}}, {"@type": "Question", "name": "¿Pueden los contribuyentes en Régimen RIMPE aplicar al incentivo del 150% de IR?", "acceptedAnswer": {"@type": "Answer", "text": "No. El Régimen RIMPE (Negocio Popular y Emprendedor) tributa sobre ingresos brutos y no contempla deducción de gastos en su tabla RIMPE. Para contribuyentes RIMPE, personas naturales, familias y donantes del exterior, la vía correcta es el Aporte Directo (Sin Incentivo), sin trámites ministeriales previos."}}]}</script>
 </head>
 <body>
   <nav class="elite-nav">
@@ -146,18 +149,20 @@
   <div class="nav-links">
     <a href="index.html">Inicio</a><a href="proyectos.html">Proyectos</a><a href="convenio.html" style="color:#06B6D4;font-weight:800;">Convenio 150%</a><a href="resultados.html">Resultados</a><a href="portal-proveedores.html">Proveedores</a><a href="revista.html">Revista</a><a href="dona-aqui.html" style="background:#06B6D4;color:#091D42;padding:6px 11px;border-radius:8px;font-weight:800;">Dona Aquí</a><a class="nav-cta" href="tienda.html">Tienda</a>
   </div>
-  <button id="eliteMobBtn" type="button" class="elite-mob-btn" onclick="toggleEliteMenu()">☰ Menú</button>
+  <button id="eliteMobBtn" type="button" class="elite-mob-btn" onclick="toggleEliteMenu()">☰ Menú</button></div>
 </nav>
-<div class="elite-quick-strip" aria-label="Páginas del sitio"><a href="index.html">Inicio</a><a href="proyectos.html">Proyectos</a><a href="convenio.html" style="background:#06B6D4;color:#091D42;border-color:#06B6D4;font-weight:800;">Convenio 150%</a><a href="resultados.html">Resultados</a><a href="portal-proveedores.html">Proveedores</a><a href="revista.html">Revista</a><a href="dona-aqui.html">Dona Aquí</a><a href="tienda.html">Tienda</a></div>
+<div class="elite-quick-strip" aria-label="Páginas del sitio"><a href="index.html">Inicio</a><a href="elite-championship.html">Championship</a><a href="proyectos.html">Proyectos</a><a href="convenio.html" style="background:#06B6D4;color:#091D42;border-color:#06B6D4;font-weight:800;">Convenio 150%</a><a href="resultados.html">Resultados</a><a href="portal-proveedores.html">Proveedores</a><a href="revista.html">Revista</a><a href="dona-aqui.html">Dona Aquí</a><a href="tienda.html">Tienda</a></div>
 <div id="eliteMobDrawer" class="elite-mob-drawer" aria-label="Menú móvil">
+  <button type="button" onclick="toggleEliteMenu()" style="align-self:flex-end;background:none;border:none;color:#06B6D4;font-size:26px;font-weight:800;cursor:pointer;">×</button>
   <a href="index.html">Inicio</a>
+  <a href="elite-championship.html">ÉLITE CHAMPIONSHIP</a>
   <a href="proyectos.html">16 Subproyectos FÉ</a>
   <a href="convenio.html" style="background:#06B6D4;color:#091D42;font-weight:800;">Convenio Empresas (150% IR)</a>
   <a href="resultados.html">Fundación por Resultados</a>
-  <a href="portal-proveedores.html">Portal Proveedores y Beneficios</a>
+  <a href="portal-proveedores.html">Portal Proveedores</a>
   <a href="revista.html">Revista Ejecutiva</a>
   <a href="dona-aqui.html">Dona Aquí</a>
-  <a href="tienda.html">Tienda Oficial Élite</a>
+  <a href="tienda.html">Tienda Oficial</a>
 </div>
   <header class="page-hero">
     <div style="font-size:12px;font-weight:800;letter-spacing:.14em;color:#06B6D4;text-transform:uppercase;">Alianzas Corporativas · Ecuador</div>
@@ -185,7 +190,7 @@
       </div>
       <div style="margin-top:14px;">
         <label style="font-size:13px;font-weight:700;">Monto anual de aporte (USD): <span id="lblMonto" style="color:#06B6D4;">USD 10.000</span></label>
-        <input id="rngMonto" type="range" min="500" max="100000" step="500" value="10000" style="width:100%;margin-top:8px;accent-color:#06B6D4;" oninput="calcFiscal()" />
+        <input id="rngMonto" type="range" min="1" max="100000" step="500" value="10000" style="width:100%;margin-top:8px;accent-color:#06B6D4;" oninput="calcFiscal()" />
       </div>
       <div class="kpi-row">
         <div class="kpi"><span style="font-size:12px;color:#64748B;">Aporte Anual</span><b id="kAporte">USD 10.000</b></div>
@@ -213,12 +218,75 @@
         <input id="c-lopdp" required type="checkbox" style="margin-top:2px;accent-color:#06B6D4;" />
         <span><strong>LOPDP Ecuador:</strong> Autorizo a Fundación Deportiva Élite (RUC 1793226045001) a tratar estos datos únicamente para coordinar la reunión y el Convenio Único. Derechos ARCO+ y portabilidad (Res. SPDP-SPD-2026-0051-R): <strong>presidencia@fundacionelite.org</strong>.</span>
       </label>
-      <button type="submit" style="background:#091D42;color:#FFFFFF;border:none;border-radius:10px;padding:12px 18px;font-weight:800;font-size:14.5px;cursor:pointer;">Agendar y recibir Convenio Único</button>
+      <input id="c-horario" type="text" placeholder="Día y hora preferida para reunión de 15 min (Ej. Jueves 10:00)" style="width:100%;padding:10px 12px;border:1px solid #CBD5E1;border-radius:10px;font-size:13.5px;margin-bottom:10px;" />
+        <div style="display:flex;flex-wrap:wrap;gap:10px;"><button type="button" onclick="window.print()" style="background:#F1F5F9;color:#091D42;border:1px solid #CBD5E1;border-radius:10px;padding:10px 16px;font-weight:800;font-size:13px;cursor:pointer;">🖨️ Guardar Ficha Convenio (PDF)</button><button type="submit" style="background:#091D42;color:#FFFFFF;border:none;border-radius:10px;padding:12px 18px;font-weight:800;font-size:14.5px;cursor:pointer;">Agendar y recibir Convenio Único</button>
       <div id="c-estado" style="font-size:13px;font-weight:700;min-height:18px;"></div>
     </form>
   </main>
   
 
+
+
+
+
+
+<section id="checklist-aportantes" style="max-width:1060px;margin:28px auto;padding:26px 24px;background:#FFFFFF;border:1px solid #CBD5E1;border-top:4px solid #06B6D4;border-radius:16px;font-family:'Plus Jakarta Sans',-apple-system,sans-serif;">
+  <div style="font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#06B6D4;">Guía Legal Rápida (LORTI Art. 10 num. 19 · SRI Ecuador)</div>
+  <h2 style="margin:4px 0 8px;font-size:22px;color:#091D42;">Checklist: ¿Quién puede aportar con 150% IR y quién con Aporte Directo?</h2>
+  <p style="margin:0 0 18px;font-size:13.5px;color:#475569;line-height:1.55;">Verifica en segundos cuál modalidad te conviene según tu régimen tributario en el Ecuador (y recuerda: en <strong>ÉLITE CHAMPIONSHIP</strong> todos los aportes son directos y sin trámites previos).</p>
+
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px;margin-bottom:18px;">
+    <!-- Columna 1: Anexo A 150% IR -->
+    <div style="background:#F8FAFC;border:1.5px solid #091D42;border-radius:14px;padding:18px;">
+      <div style="font-size:11px;font-weight:800;color:#06B6D4;text-transform:uppercase;letter-spacing:.1em;">Anexo A · Con Incentivo Tributario</div>
+      <h3 style="margin:4px 0 10px;font-size:18px;color:#091D42;">Deducción Adicional 150% IR</h3>
+      <ul style="list-style:none;display:grid;gap:8px;font-size:13px;color:#334155;">
+        <li>✅ <strong>Régimen General de Impuesto a la Renta:</strong> Empresas (sociedades) o personas naturales que liquidan IR deduciendo gastos.</li>
+        <li>⚠️ <strong>Nota clave RIMPE:</strong> El <em>Régimen RIMPE</em> (Negocio Popular y Emprendedor) tributa sobre <strong>ingresos brutos</strong> y <strong>no deduce gastos</strong> en su tabla RIMPE; por ello el incentivo 150% aplica al <strong>Régimen General</strong> (o rentas gravadas en Régimen General).</li>
+        <li>✅ <strong>Al día con el SRI:</strong> Cumplimiento tributario vigente y RUC activo.</li>
+        <li>✅ <strong>Proyecto Calificado (UNIT):</strong> Aporte destinado a un proyecto deportivo calificado y certificado ante la autoridad deportiva nacional.</li>
+        <li>✅ <strong>Respaldo documental:</strong> Convenio firmado, comprobante de aporte y Certificación oficial para tu declaración de IR.</li>
+      </ul>
+    </div>
+
+    <!-- Columna 2: Anexo B Aporte Directo -->
+    <div style="background:#FFFFFF;border:1.5px solid #06B6D4;border-radius:14px;padding:18px;">
+      <div style="font-size:11px;font-weight:800;color:#091D42;text-transform:uppercase;letter-spacing:.1em;">Anexo B · Sin Incentivo Tributario (y ÉLITE CHAMPIONSHIP)</div>
+      <h3 style="margin:4px 0 10px;font-size:18px;color:#091D42;">Aporte Directo / Donación Rápida</h3>
+      <ul style="list-style:none;display:grid;gap:8px;font-size:13px;color:#334155;">
+        <li>✅ <strong>¡Solo querer aportar!</strong> Abierto a <strong>personas naturales, Régimen RIMPE (Negocio Popular o Emprendedor)</strong>, familias, profesionales, empresas y donantes del exterior.</li>
+        <li>✅ <strong>Cero trámites previos:</strong> No requiere calificación ministerial ni esperas de proyecto.</li>
+        <li>✅ <strong>Desde cualquier monto:</strong> Ideal para impulsar atletas en <strong>ÉLITE CHAMPIONSHIP</strong>, becas rápidas, uniformes y <em>Mil Sonrisas</em>.</li>
+        <li>✅ <strong>Transparencia total:</strong> Comprobante auditable NIIF y seguimiento en vivo en <a href="resultados.html" style="color:#06B6D4;font-weight:800;">Fundación por Resultados</a>.</li>
+      </ul>
+      <div style="margin-top:14px;">
+        <a href="dona-aqui.html" style="display:inline-block;background:#06B6D4;color:#091D42;text-decoration:none;padding:9px 15px;border-radius:9px;font-weight:800;font-size:13px;">❤️ Ir a Donación Directa Rápida →</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mini Verificador Interactivo en 2 clics -->
+  <div style="background:#091D42;color:#FFFFFF;border-radius:12px;padding:16px 18px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;">
+    <div style="font-size:13px;font-weight:700;">¿Cuál te conviene hoy? Elige tu perfil:</div>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;">
+      <button type="button" onclick="recomendarModalidad('GENERAL')" style="background:#06B6D4;color:#091D42;border:none;border-radius:8px;padding:8px 13px;font-weight:800;font-size:12.5px;cursor:pointer;">Soy Empresa / Régimen General</button>
+      <button type="button" onclick="recomendarModalidad('RIMPE')" style="background:#FFFFFF;color:#091D42;border:none;border-radius:8px;padding:8px 13px;font-weight:800;font-size:12.5px;cursor:pointer;">Soy RIMPE / Persona / Exterior</button>
+    </div>
+    <div id="rec-mod-msg" style="width:100%;font-size:12.5px;color:#06B6D4;font-weight:700;display:none;"></div>
+  </div>
+</section>
+<script id="checklist-convenio-js">
+function recomendarModalidad(tipo) {
+  const el = document.getElementById('rec-mod-msg');
+  if (!el) return;
+  el.style.display = 'block';
+  if (tipo === 'GENERAL') {
+    el.innerHTML = '✓ Te conviene <strong>Anexo A (150% IR)</strong> si aportas a un proyecto calificado UNIT (ahorro fiscal de hasta 62,5% en IR), o <strong>Anexo B</strong> si deseas activar apoyo inmediato hoy.';
+  } else {
+    el.innerHTML = '✓ Te conviene <strong>Anexo B (Aporte Directo)</strong>: al estar en RIMPE, ser persona natural o aportar desde el exterior no necesitas trámites previos y tu aporte llega directo a los deportistas o a ÉLITE CHAMPIONSHIP. <a href="dona-aqui.html" style="color:#FFFFFF;text-decoration:underline;">Ir a Dona Aquí →</a>';
+  }
+}
+</script>
 
 <footer style="background:#091D42;color:#CBD5E1;padding:34px 20px;font-family:'Plus Jakarta Sans',-apple-system,sans-serif;font-size:13px;border-top:2px solid #06B6D4;">
   <div style="max-width:1080px;margin:0 auto;display:grid;gap:18px;">

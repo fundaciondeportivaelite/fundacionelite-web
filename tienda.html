@@ -65,6 +65,8 @@
     @media (max-width:920px) { .grid { grid-template-columns:repeat(2,1fr); } }
     @media (max-width:620px) { .grid { grid-template-columns:1fr; } .nav-links a { display:none; } }
     input[type="checkbox"] { width: auto !important; }
+
+  footer { padding-bottom: 92px !important; }
 </style>
 
 <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -219,6 +221,8 @@
   }
 </style>
 
+  <link rel="canonical" href="https://fundacionelite.org/tienda.html" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿La Tienda Oficial de Fundación Deportiva Élite realiza envíos a todo Ecuador y al exterior?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Ofrece Envío Puerta a Puerta calculado automáticamente por peso real multi-producto hacia Quito, valles, provincias del Ecuador, Galápagos aéreo y envíos internacionales, con facturación electrónica SRI en USD y 100% de reinversión social."}}]}</script>
 </head>
 <body>
 
@@ -241,7 +245,7 @@
     </div>
   </nav>
 
-<div class="elite-quick-strip" aria-label="Accesos rápidos móvil"><a href="index.html">Inicio</a><a href="proyectos.html">Proyectos</a><a href="convenio.html">Convenio 150%</a><a href="resultados.html">Resultados</a><a href="portal-proveedores.html">Proveedores</a><a href="revista.html">Revista</a><a href="dona-aqui.html">Dona Aquí</a><a href="tienda.html" style="background:#06B6D4;color:#091D42;border-color:#06B6D4;font-weight:800;">Tienda</a></div>
+<div class="elite-quick-strip" aria-label="Accesos rápidos móvil"><a href="index.html">Inicio</a><a href="elite-championship.html">Championship</a><a href="proyectos.html">Proyectos</a><a href="convenio.html">Convenio 150%</a><a href="resultados.html">Resultados</a><a href="portal-proveedores.html">Proveedores</a><a href="revista.html">Revista</a><a href="dona-aqui.html">Dona Aquí</a><a href="tienda.html" style="background:#06B6D4;color:#091D42;border-color:#06B6D4;font-weight:800;">Tienda</a></div>
 
 
   <section class="store-hero">
@@ -650,14 +654,16 @@ document.addEventListener('DOMContentLoaded', () => {
   </script>
 
 <div id="eliteMobDrawer" class="elite-mob-drawer" aria-label="Menú móvil">
+  <button type="button" onclick="toggleEliteMenu()" style="align-self:flex-end;background:none;border:none;color:#06B6D4;font-size:26px;font-weight:800;cursor:pointer;">×</button>
   <a href="index.html">Inicio</a>
+  <a href="elite-championship.html">ÉLITE CHAMPIONSHIP</a>
   <a href="proyectos.html">16 Subproyectos FÉ</a>
   <a href="convenio.html">Convenio Empresas (150% IR)</a>
   <a href="resultados.html">Fundación por Resultados</a>
-  <a href="portal-proveedores.html">Portal Proveedores y Beneficios</a>
+  <a href="portal-proveedores.html">Portal Proveedores</a>
   <a href="revista.html">Revista Ejecutiva</a>
   <a href="dona-aqui.html">Dona Aquí</a>
-  <a href="tienda.html" style="background:#06B6D4;color:#091D42;font-weight:800;">Tienda Oficial Élite</a>
+  <a href="tienda.html" style="background:#06B6D4;color:#091D42;font-weight:800;">Tienda Oficial</a>
 </div>
 <script>
 function toggleEliteMenu(force) {
@@ -1238,6 +1244,112 @@ window.capturarUbicacionMaps = function() {
     setInterval(actualizarBarraAcompanamiento, 900);
   });
   setTimeout(() => { inyectarControlesMultiProducto(); actualizarBarraAcompanamiento(); }, 350);
+})();
+</script>
+
+
+<script id="elite-fantasma-qa-fixes">
+(function(){
+  // Sync header #cartCount, drawer #cartItems, checkout and companion bar on EVERY action
+  function syncAllCartViews() {
+    if (typeof cart === 'undefined') return;
+    const totalQty = cart.reduce((acc, i) => acc + (parseInt(i.qty || 1, 10)), 0);
+    const badge = document.getElementById('cartCount');
+    if (badge) badge.textContent = String(totalQty);
+    if (typeof renderCart === 'function') renderCart();
+    if (typeof actualizarTotalesTienda === 'function') actualizarTotalesTienda();
+    actualizarBarraAcompanamientoPro();
+  }
+
+  window.actualizarBarraAcompanamientoPro = function() {
+    const bar = document.getElementById('elite-companion-bar');
+    if (!bar || typeof cart === 'undefined') return;
+    if (!cart.length) { bar.style.display = 'none'; return; }
+    let qty = 0, peso = 0, sub = 0;
+    cart.forEach(i => {
+      const ref = (typeof PRODUCTS !== 'undefined') ? PRODUCTS.find(p => p.id === i.id) : null;
+      qty += i.qty;
+      sub += (ref ? ref.price : i.price) * i.qty;
+      peso += (ref ? (ref.weightKg || 0) : 0) * i.qty;
+    });
+    const elQ = document.getElementById('cmp-qty');
+    const elP = document.getElementById('cmp-peso');
+    const elS = document.getElementById('cmp-sub');
+    const tip = document.getElementById('cmp-tip');
+    if (elQ) elQ.textContent = qty + (qty === 1 ? ' artículo' : ' artículos');
+    if (elP) elP.textContent = peso.toFixed(2) + ' kg';
+    if (elS) elS.textContent = '$' + sub.toFixed(2);
+    const sel = document.getElementById('tp-envio');
+    const zona = sel ? sel.value : 'QUITO_URBANO';
+    const isExt = zona.startsWith('EXTERIOR_');
+    const baseKg = isExt ? 1.0 : 2.0;
+    if (tip) {
+      if (peso === 0) {
+        tip.textContent = '✨ Todos tus productos son digitales: envío automático $0.00.';
+      } else if (peso < baseKg) {
+        tip.textContent = `💡 Aún tienes ${(baseKg - peso).toFixed(2)} kg libres en tu tramo base (${baseKg.toFixed(0)} kg).`;
+      } else {
+        tip.textContent = `📦 Envío ${isExt ? 'internacional' : 'puerta a puerta'} calculado por peso real (${peso.toFixed(2)} kg).`;
+      }
+    }
+    bar.style.display = 'flex';
+  };
+
+  window.actualizarBarraAcompanamiento = window.actualizarBarraAcompanamientoPro;
+
+  // Fix Finalizar button scroll reliably
+  window.irAlCheckoutUnificado = function() {
+    const drawer = document.getElementById('cartDrawer');
+    if (drawer) drawer.classList.remove('open');
+    const sec = document.getElementById('pasarela-unificada-tienda');
+    if (sec) {
+      const y = sec.getBoundingClientRect().top + window.pageYOffset - 78;
+      window.scrollTo({ top: Math.max(0, y), behavior: 'smooth' });
+      setTimeout(() => {
+        const inp = document.getElementById('tp-ruc') || document.getElementById('tp-nombre');
+        if (inp) inp.focus({ preventScroll: true });
+      }, 600);
+    }
+  };
+
+  // Wrap agregarMultiplesAlCarrito & removeFromCart / removeItem so header counter always syncs
+  const _origAddM = window.agregarMultiplesAlCarrito;
+  window.agregarMultiplesAlCarrito = function(sku) {
+    if (typeof _origAddM === 'function') _origAddM(sku);
+    syncAllCartViews();
+  };
+
+  ['removeItem', 'removeFromCart', 'changeQty', 'updateQty'].forEach(fnName => {
+    if (typeof window[fnName] === 'function') {
+      const orig = window[fnName];
+      window[fnName] = function() {
+        const r = orig.apply(this, arguments);
+        syncAllCartViews();
+        return r;
+      };
+    }
+  });
+
+  // Also sync whenever shipping zone changes or clicks occur inside cartDrawer
+  document.addEventListener('change', (e) => {
+    if (e.target && e.target.id === 'tp-envio') syncAllCartViews();
+  });
+  document.addEventListener('click', (e) => {
+    if (e.target && e.target.closest('#cartDrawer')) setTimeout(syncAllCartViews, 50);
+  });
+
+  // Fix card weight pill layout cleanly
+  setTimeout(() => {
+    document.querySelectorAll('#prodGrid .prod').forEach(card => {
+      card.querySelectorAll('div').forEach(d => {
+        if (d.textContent.includes('Peso:') && d.style.display === 'flex') {
+          d.style.flexWrap = 'wrap';
+          d.style.gap = '6px';
+        }
+      });
+    });
+    syncAllCartViews();
+  }, 450);
 })();
 </script>
 
